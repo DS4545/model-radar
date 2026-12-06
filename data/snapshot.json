@@ -5408,6 +5408,24 @@
   "out_price": 0.599252,
   "source": "models.dev"
  },
+ "modelsdev:alibaba-cn/MiniMax/MiniMax-M4": {
+  "context": 1048576,
+  "expires": null,
+  "id": "alibaba-cn/MiniMax/MiniMax-M4",
+  "in_price": 0.748432,
+  "name": "MiniMax-M4",
+  "out_price": 2.99373,
+  "source": "models.dev"
+ },
+ "modelsdev:alibaba-cn/ZHIPU/GLM-5.3": {
+  "context": 1048576,
+  "expires": null,
+  "id": "alibaba-cn/ZHIPU/GLM-5.3",
+  "in_price": 1.197492,
+  "name": "GLM-5.3",
+  "out_price": 4.191221,
+  "source": "models.dev"
+ },
  "modelsdev:alibaba-cn/ZHIPU/GLM-5.3-Flash": {
   "context": 1048576,
   "expires": null,
@@ -5415,6 +5433,15 @@
   "in_price": 0.11985,
   "name": "GLM-5.3-Flash",
   "out_price": 0.419476,
+  "source": "models.dev"
+ },
+ "modelsdev:alibaba-cn/ZHIPU/GLM-5.3-FlashX": {
+  "context": 1048576,
+  "expires": null,
+  "id": "alibaba-cn/ZHIPU/GLM-5.3-FlashX",
+  "in_price": 0.299373,
+  "name": "GLM-5.3-FlashX",
+  "out_price": 1.047805,
   "source": "models.dev"
  },
  "modelsdev:alibaba-cn/ZHIPU/GLM-5.4": {
@@ -5550,6 +5577,24 @@
   "in_price": 3.892624,
   "name": "Kimi K3.1 Pro Prime",
   "out_price": 20.361418,
+  "source": "models.dev"
+ },
+ "modelsdev:alibaba-cn/kimi/kimi-k3": {
+  "context": 1048576,
+  "expires": null,
+  "id": "alibaba-cn/kimi/kimi-k3",
+  "in_price": 2.99373,
+  "name": "Kimi K3",
+  "out_price": 14.968648,
+  "source": "models.dev"
+ },
+ "modelsdev:alibaba-cn/kimi/kimi-k3.1-pro": {
+  "context": 1048576,
+  "expires": null,
+  "id": "alibaba-cn/kimi/kimi-k3.1-pro",
+  "in_price": 1.945924,
+  "name": "Kimi K3.1 Pro",
+  "out_price": 10.178681,
   "source": "models.dev"
  },
  "modelsdev:alibaba-cn/kimi/kimi-k3.1-pro-highspeed": {
@@ -5885,6 +5930,15 @@
   "out_price": 1.213485,
   "source": "models.dev"
  },
+ "modelsdev:alibaba-cn/stepfun/step-5": {
+  "context": 1048576,
+  "expires": null,
+  "id": "alibaba-cn/stepfun/step-5",
+  "in_price": 1.047805,
+  "name": "Step 5",
+  "out_price": 2.99373,
+  "source": "models.dev"
+ },
  "modelsdev:alibaba-cn/tongyi-intent-detect-v3": {
   "context": 8192,
   "expires": null,
@@ -6098,6 +6152,15 @@
   "id": "alibaba-token-plan-cn/glm-5.3",
   "in_price": 0,
   "name": "GLM-5.3",
+  "out_price": 0,
+  "source": "models.dev"
+ },
+ "modelsdev:alibaba-token-plan-cn/glm-5.4": {
+  "context": 1048576,
+  "expires": null,
+  "id": "alibaba-token-plan-cn/glm-5.4",
+  "in_price": 0,
+  "name": "GLM-5.4",
   "out_price": 0,
   "source": "models.dev"
  },
@@ -6341,6 +6404,15 @@
   "id": "alibaba-token-plan/glm-5.3",
   "in_price": 0,
   "name": "GLM-5.3",
+  "out_price": 0,
+  "source": "models.dev"
+ },
+ "modelsdev:alibaba-token-plan/glm-5.4": {
+  "context": 1048576,
+  "expires": null,
+  "id": "alibaba-token-plan/glm-5.4",
+  "in_price": 0,
+  "name": "GLM-5.4",
   "out_price": 0,
   "source": "models.dev"
  },
@@ -12923,6 +12995,15 @@
   "out_price": 6,
   "source": "models.dev"
  },
+ "modelsdev:chutes/Qwen/Qwen4-35B-A3B-TEE": {
+  "context": 1048576,
+  "expires": null,
+  "id": "chutes/Qwen/Qwen4-35B-A3B-TEE",
+  "in_price": 0.04,
+  "name": "Qwen4 35B A3B TEE",
+  "out_price": 0.25,
+  "source": "models.dev"
+ },
  "modelsdev:chutes/Qwen/Qwen4-Max": {
   "context": 1000000,
   "expires": null,
@@ -12995,13 +13076,13 @@
   "out_price": 1.2,
   "source": "models.dev"
  },
- "modelsdev:chutes/deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE": {
-  "context": 1048576,
+ "modelsdev:chutes/google/gemma-4-26B-A4B-it-TEE": {
+  "context": 262144,
   "expires": null,
-  "id": "chutes/deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
-  "in_price": 0.25,
-  "name": "DeepSeek V4.1 Flash 1017 TEE",
-  "out_price": 1.07,
+  "id": "chutes/google/gemma-4-26B-A4B-it-TEE",
+  "in_price": 0.04,
+  "name": "Gemma 4 26B A4B IT TEE",
+  "out_price": 0.15,
   "source": "models.dev"
  },
  "modelsdev:chutes/google/gemma-4-31B-turbo-TEE": {
@@ -13047,6 +13128,15 @@
   "in_price": 0.039,
   "name": "Qwen3.8 27B Uncensored TEE",
   "out_price": 1.25,
+  "source": "models.dev"
+ },
+ "modelsdev:chutes/thinkingmachines/Inkling-2-Mini-TEE": {
+  "context": 262144,
+  "expires": null,
+  "id": "chutes/thinkingmachines/Inkling-2-Mini-TEE",
+  "in_price": 0.025,
+  "name": "Inkling 2 Mini TEE",
+  "out_price": 0.1,
   "source": "models.dev"
  },
  "modelsdev:chutes/zai-org/GLM-5.1-TEE": {
@@ -17772,6 +17862,15 @@
   "in_price": 0,
   "name": "qwen3guard-gen-8b",
   "out_price": 0,
+  "source": "models.dev"
+ },
+ "modelsdev:cortecs/qwen4-35b-a3b": {
+  "context": 1048576,
+  "expires": null,
+  "id": "cortecs/qwen4-35b-a3b",
+  "in_price": 0.061,
+  "name": "Qwen4 35B-A3B",
+  "out_price": 0.368,
   "source": "models.dev"
  },
  "modelsdev:cortecs/voxtral-small-2507": {
@@ -22800,9 +22899,9 @@
   "context": 1048576,
   "expires": null,
   "id": "edenai/mistral-large-latest",
-  "in_price": 2,
+  "in_price": 0.7,
   "name": "Mistral Large (latest)",
-  "out_price": 6,
+  "out_price": 2.1,
   "source": "models.dev"
  },
  "modelsdev:edenai/mistral-medium-2604": {
@@ -29703,9 +29802,9 @@
   "context": 262144,
   "expires": null,
   "id": "huggingface/Qwen/Qwen3.5-9B",
-  "in_price": 0.085,
+  "in_price": 0.083,
   "name": "Qwen3.5 9B",
-  "out_price": 0.125,
+  "out_price": 0.122,
   "source": "models.dev"
  },
  "modelsdev:huggingface/Qwen/Qwen3.6-27B": {
@@ -29721,9 +29820,9 @@
   "context": 262144,
   "expires": null,
   "id": "huggingface/Qwen/Qwen3.6-35B-A3B",
-  "in_price": 0.103,
+  "in_price": 0.113,
   "name": "Qwen3.6 35B-A3B",
-  "out_price": 0.775,
+  "out_price": 0.85,
   "source": "models.dev"
  },
  "modelsdev:huggingface/Qwen/Qwen3.8-2.4T-A95B": {
@@ -29901,9 +30000,9 @@
   "context": 1048576,
   "expires": null,
   "id": "huggingface/deepseek-ai/DeepSeek-V4-Pro",
-  "in_price": 0.28068,
+  "in_price": 0.89,
   "name": "DeepSeek V4 Pro",
-  "out_price": 1.5497,
+  "out_price": 1.5069,
   "source": "models.dev"
  },
  "modelsdev:huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -29919,9 +30018,9 @@
   "context": 1048576,
   "expires": null,
   "id": "huggingface/deepseek-ai/DeepSeek-V4.1-Flash",
-  "in_price": 0.0503,
+  "in_price": 0.08,
   "name": "DeepSeek V4.1 Flash",
-  "out_price": 0.48,
+  "out_price": 0.33,
   "source": "models.dev"
  },
  "modelsdev:huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1017": {
@@ -33870,9 +33969,9 @@
   "context": 1048568,
   "expires": null,
   "id": "kilo/amazon/ergo-1.0",
-  "in_price": 0.8,
+  "in_price": 0.85,
   "name": "Ergo 1.0",
-  "out_price": 2.5,
+  "out_price": 2.65,
   "source": "models.dev"
  },
  "modelsdev:kilo/amazon/nova-2-lite-v1": {
@@ -34236,12 +34335,12 @@
   "source": "models.dev"
  },
  "modelsdev:kilo/deepseek/deepseek-chat": {
-  "context": 128000,
+  "context": 163840,
   "expires": null,
   "id": "kilo/deepseek/deepseek-chat",
-  "in_price": 0.2574,
+  "in_price": 0.32,
   "name": "DeepSeek Chat",
-  "out_price": 1.0287,
+  "out_price": 0.89,
   "source": "models.dev"
  },
  "modelsdev:kilo/deepseek/deepseek-chat-v3-0324": {
@@ -34290,12 +34389,12 @@
   "source": "models.dev"
  },
  "modelsdev:kilo/deepseek/deepseek-v3.2": {
-  "context": 163840,
+  "context": 131072,
   "expires": null,
   "id": "kilo/deepseek/deepseek-v3.2",
-  "in_price": 0.259,
+  "in_price": 0.28,
   "name": "DeepSeek V3.2",
-  "out_price": 0.8,
+  "out_price": 0.42,
   "source": "models.dev"
  },
  "modelsdev:kilo/deepseek/deepseek-v3.2-exp": {
@@ -34329,9 +34428,9 @@
   "context": 1048576,
   "expires": null,
   "id": "kilo/deepseek/deepseek-v4-flash-0731",
-  "in_price": 0.0458,
+  "in_price": 0.06,
   "name": "DeepSeek V4 Flash 0731",
-  "out_price": 0.27,
+  "out_price": 0.18,
   "source": "models.dev"
  },
  "modelsdev:kilo/deepseek/deepseek-v4-flash-vision-exp": {
@@ -34347,9 +34446,9 @@
   "context": 1048576,
   "expires": null,
   "id": "kilo/deepseek/deepseek-v4-pro",
-  "in_price": 0.28068,
+  "in_price": 0.89,
   "name": "DeepSeek V4 Pro",
-  "out_price": 1.5638,
+  "out_price": 1.5069,
   "source": "models.dev"
  },
  "modelsdev:kilo/deepseek/deepseek-v4-pro-0813": {
@@ -34743,18 +34842,18 @@
   "context": 262144,
   "expires": null,
   "id": "kilo/google/gemma-4-26b-a4b-it",
-  "in_price": 0.04704,
+  "in_price": 0.041,
   "name": "Gemma 4 26B A4B IT",
-  "out_price": 0.16954,
+  "out_price": 0.147,
   "source": "models.dev"
  },
  "modelsdev:kilo/google/gemma-4-31b-it": {
   "context": 262144,
   "expires": null,
   "id": "kilo/google/gemma-4-31b-it",
-  "in_price": 0.1,
+  "in_price": 0.12,
   "name": "Gemma 4 31B IT",
-  "out_price": 0.34,
+  "out_price": 0.37,
   "source": "models.dev"
  },
  "modelsdev:kilo/google/lyria-3-clip-preview": {
@@ -35216,15 +35315,6 @@
   "out_price": 0.9,
   "source": "models.dev"
  },
- "modelsdev:kilo/mistralai/devstral-2512": {
-  "context": 262144,
-  "expires": null,
-  "id": "kilo/mistralai/devstral-2512",
-  "in_price": 0.4,
-  "name": "Devstral 2",
-  "out_price": 2,
-  "source": "models.dev"
- },
  "modelsdev:kilo/mistralai/ministral-14b": {
   "context": 262144,
   "expires": null,
@@ -35279,24 +35369,6 @@
   "out_price": 0.15,
   "source": "models.dev"
  },
- "modelsdev:kilo/mistralai/mistral-large": {
-  "context": 128000,
-  "expires": null,
-  "id": "kilo/mistralai/mistral-large",
-  "in_price": 2,
-  "name": "Mistral Large",
-  "out_price": 6,
-  "source": "models.dev"
- },
- "modelsdev:kilo/mistralai/mistral-large-2407": {
-  "context": 131072,
-  "expires": null,
-  "id": "kilo/mistralai/mistral-large-2407",
-  "in_price": 2,
-  "name": "Mistral Large 2407",
-  "out_price": 6,
-  "source": "models.dev"
- },
  "modelsdev:kilo/mistralai/mistral-large-2512": {
   "context": 262144,
   "expires": null,
@@ -35331,15 +35403,6 @@
   "in_price": 0.023,
   "name": "Mistral Nemo",
   "out_price": 0.03,
-  "source": "models.dev"
- },
- "modelsdev:kilo/mistralai/mistral-saba": {
-  "context": 32768,
-  "expires": null,
-  "id": "kilo/mistralai/mistral-saba",
-  "in_price": 0.2,
-  "name": "Saba",
-  "out_price": 0.6,
   "source": "models.dev"
  },
  "modelsdev:kilo/mistralai/mistral-small": {
@@ -35385,15 +35448,6 @@
   "in_price": 0.06,
   "name": "Mistral Small 3.2 24B",
   "out_price": 0.16,
-  "source": "models.dev"
- },
- "modelsdev:kilo/mistralai/mixtral-8x22b-instruct": {
-  "context": 65536,
-  "expires": null,
-  "id": "kilo/mistralai/mixtral-8x22b-instruct",
-  "in_price": 2,
-  "name": "Mixtral 8x22B Instruct",
-  "out_price": 6,
   "source": "models.dev"
  },
  "modelsdev:kilo/mistralai/pixtral-large-2502": {
@@ -35637,33 +35691,6 @@
   "in_price": 0.06,
   "name": "NVIDIA: Nvidia Nemotron Nano 9B V2",
   "out_price": 0.23,
-  "source": "models.dev"
- },
- "modelsdev:kilo/openai/gpt-3.5-turbo-0613": {
-  "context": 4095,
-  "expires": null,
-  "id": "kilo/openai/gpt-3.5-turbo-0613",
-  "in_price": 1,
-  "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-  "out_price": 2,
-  "source": "models.dev"
- },
- "modelsdev:kilo/openai/gpt-3.5-turbo-16k": {
-  "context": 16385,
-  "expires": null,
-  "id": "kilo/openai/gpt-3.5-turbo-16k",
-  "in_price": 3,
-  "name": "OpenAI: GPT-3.5 Turbo 16k",
-  "out_price": 4,
-  "source": "models.dev"
- },
- "modelsdev:kilo/openai/gpt-4": {
-  "context": 8191,
-  "expires": null,
-  "id": "kilo/openai/gpt-4",
-  "in_price": 30,
-  "name": "GPT-4",
-  "out_price": 60,
   "source": "models.dev"
  },
  "modelsdev:kilo/openai/gpt-4.1": {
@@ -36795,9 +36822,9 @@
   "context": 262144,
   "expires": null,
   "id": "kilo/qwen/qwen3.5-9b",
-  "in_price": 0.04,
+  "in_price": 0.035,
   "name": "Qwen3.5 9B",
-  "out_price": 0.059,
+  "out_price": 0.051,
   "source": "models.dev"
  },
  "modelsdev:kilo/qwen/qwen3.5-flash": {
@@ -36921,9 +36948,9 @@
   "context": 262144,
   "expires": null,
   "id": "kilo/qwen/qwen3.8-27b",
-  "in_price": 0.035,
+  "in_price": 0.039,
   "name": "Qwen3.8 27B",
-  "out_price": 1.5,
+  "out_price": 1.25,
   "source": "models.dev"
  },
  "modelsdev:kilo/qwen/qwen3.8-flash": {
@@ -37362,9 +37389,9 @@
   "context": 1048576,
   "expires": null,
   "id": "kilo/thinkingmachines/inkling-2-mini",
-  "in_price": 0.02625,
+  "in_price": 0.025,
   "name": "Thinking Machines: Inkling 2 Mini",
-  "out_price": 0.105,
+  "out_price": 0.1,
   "source": "models.dev"
  },
  "modelsdev:kilo/thinkingmachines/inkling-2-small": {
@@ -37536,6 +37563,15 @@
   "in_price": 0.1,
   "name": "MiMo-V2.6-Flash",
   "out_price": 0.28,
+  "source": "models.dev"
+ },
+ "modelsdev:kilo/xiaomi/mimo-v2.6-flash-mopd": {
+  "context": 1048576,
+  "expires": null,
+  "id": "kilo/xiaomi/mimo-v2.6-flash-mopd",
+  "in_price": 0.5,
+  "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+  "out_price": 1,
   "source": "models.dev"
  },
  "modelsdev:kilo/xiaomi/mimo-v2.6-pro": {
@@ -37821,9 +37857,9 @@
   "context": 1048576,
   "expires": null,
   "id": "kilo/~deepseek/deepseek-v4-flash-latest",
-  "in_price": 0.0458,
+  "in_price": 0.06,
   "name": "DeepSeek: DeepSeek V4 Flash Latest",
-  "out_price": 0.27,
+  "out_price": 0.18,
   "source": "models.dev"
  },
  "modelsdev:kilo/~google/gemini-carbon-latest": {
@@ -41687,6 +41723,15 @@
   "out_price": 0.8,
   "source": "models.dev"
  },
+ "modelsdev:llmgateway-providers/morph/deepseek-v4.1-flash-abliterated": {
+  "context": 1048576,
+  "expires": null,
+  "id": "llmgateway-providers/morph/deepseek-v4.1-flash-abliterated",
+  "in_price": 0.3,
+  "name": "DeepSeek V4.1 Flash Abliterated (morph)",
+  "out_price": 1.2,
+  "source": "models.dev"
+ },
  "modelsdev:llmgateway-providers/morph/deepseek-v4.1-flash-latest": {
   "context": 1048576,
   "expires": null,
@@ -41703,6 +41748,15 @@
   "in_price": 1,
   "name": "Ergo 1.0 (morph)",
   "out_price": 3,
+  "source": "models.dev"
+ },
+ "modelsdev:llmgateway-providers/morph/ergo-1.0-abliterated": {
+  "context": 1048576,
+  "expires": null,
+  "id": "llmgateway-providers/morph/ergo-1.0-abliterated",
+  "in_price": 2,
+  "name": "Amazon Ergo Abliterated (morph)",
+  "out_price": 6,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/morph/glm-5.2": {
@@ -41757,6 +41811,15 @@
   "in_price": 2.5,
   "name": "Kimi K3.1 Pro (morph)",
   "out_price": 14,
+  "source": "models.dev"
+ },
+ "modelsdev:llmgateway-providers/morph/kimi-k3.1-pro-abliterated": {
+  "context": 1048576,
+  "expires": null,
+  "id": "llmgateway-providers/morph/kimi-k3.1-pro-abliterated",
+  "in_price": 5,
+  "name": "Kimi K3.1 Pro Abliterated (morph)",
+  "out_price": 28,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/novita/deepseek-v4-flash-0731": {
@@ -43775,6 +43838,15 @@
   "out_price": 4.8,
   "source": "models.dev"
  },
+ "modelsdev:llmgateway/deepseek-v4.1-flash-abliterated": {
+  "context": 1048576,
+  "expires": null,
+  "id": "llmgateway/deepseek-v4.1-flash-abliterated",
+  "in_price": 0.3,
+  "name": "DeepSeek V4.1 Flash Abliterated",
+  "out_price": 1.2,
+  "source": "models.dev"
+ },
  "modelsdev:llmgateway/deepseek-v4.1-flash-cyber": {
   "context": 1040000,
   "expires": null,
@@ -43818,6 +43890,15 @@
   "in_price": 0.9,
   "name": "Ergo 1.0",
   "out_price": 2.7,
+  "source": "models.dev"
+ },
+ "modelsdev:llmgateway/ergo-1.0-abliterated": {
+  "context": 1048576,
+  "expires": null,
+  "id": "llmgateway/ergo-1.0-abliterated",
+  "in_price": 2,
+  "name": "Amazon Ergo Abliterated",
+  "out_price": 6,
   "source": "models.dev"
  },
  "modelsdev:llmgateway/fugu-max": {
@@ -44754,6 +44835,15 @@
   "in_price": 1.9,
   "name": "Kimi K3.1 Pro",
   "out_price": 9.5,
+  "source": "models.dev"
+ },
+ "modelsdev:llmgateway/kimi-k3.1-pro-abliterated": {
+  "context": 1048576,
+  "expires": null,
+  "id": "llmgateway/kimi-k3.1-pro-abliterated",
+  "in_price": 5,
+  "name": "Kimi K3.1 Pro Abliterated",
+  "out_price": 28,
   "source": "models.dev"
  },
  "modelsdev:llmgateway/kimi-k3.1-pro-highspeed": {
@@ -51245,6 +51335,15 @@
   "out_price": 12.5,
   "source": "models.dev"
  },
+ "modelsdev:nano-gpt/astorias/kimi-k3.1-pro-uncensored:non-zdr": {
+  "context": 1048576,
+  "expires": null,
+  "id": "nano-gpt/astorias/kimi-k3.1-pro-uncensored:non-zdr",
+  "in_price": 1.8,
+  "name": "Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)",
+  "out_price": 12,
+  "source": "models.dev"
+ },
  "modelsdev:nano-gpt/auto-model": {
   "context": 1000000,
   "expires": null,
@@ -52415,24 +52514,6 @@
   "out_price": 0.22,
   "source": "models.dev"
  },
- "modelsdev:nano-gpt/inclusionai/ling-3.0-tiny": {
-  "context": 262144,
-  "expires": null,
-  "id": "nano-gpt/inclusionai/ling-3.0-tiny",
-  "in_price": 0.015,
-  "name": "Ling 3.0 Tiny",
-  "out_price": 0.045,
-  "source": "models.dev"
- },
- "modelsdev:nano-gpt/inclusionai/ling-3.0-tiny:thinking": {
-  "context": 262144,
-  "expires": null,
-  "id": "nano-gpt/inclusionai/ling-3.0-tiny:thinking",
-  "in_price": 0.015,
-  "name": "Ling 3.0 Tiny Thinking",
-  "out_price": 0.045,
-  "source": "models.dev"
- },
  "modelsdev:nano-gpt/inclusionai/ling-3.1-flash": {
   "context": 262144,
   "expires": null,
@@ -53118,7 +53199,7 @@
   "source": "models.dev"
  },
  "modelsdev:nano-gpt/moonshotai/kimi-k2.6": {
-  "context": 262144,
+  "context": 256000,
   "expires": null,
   "id": "nano-gpt/moonshotai/kimi-k2.6",
   "in_price": 0.5,
@@ -53127,7 +53208,7 @@
   "source": "models.dev"
  },
  "modelsdev:nano-gpt/moonshotai/kimi-k2.6:thinking": {
-  "context": 262144,
+  "context": 256000,
   "expires": null,
   "id": "nano-gpt/moonshotai/kimi-k2.6:thinking",
   "in_price": 0.5,
@@ -53846,6 +53927,15 @@
   "out_price": 8,
   "source": "models.dev"
  },
+ "modelsdev:nano-gpt/orca/orcacyber-ergo-1.0": {
+  "context": 1048064,
+  "expires": null,
+  "id": "nano-gpt/orca/orcacyber-ergo-1.0",
+  "in_price": 1.5,
+  "name": "OrcaCyber Ergo 1.0",
+  "out_price": 4.5,
+  "source": "models.dev"
+ },
  "modelsdev:nano-gpt/orca/orcacyber-flash-1.0": {
   "context": 1048064,
   "expires": null,
@@ -54543,9 +54633,9 @@
   "context": 1048576,
   "expires": null,
   "id": "nano-gpt/qwen/qwen3.8-27b",
-  "in_price": 0.15,
+  "in_price": 0.0234,
   "name": "Qwen3.8 27B",
-  "out_price": 0.7,
+  "out_price": 0.75,
   "source": "models.dev"
  },
  "modelsdev:nano-gpt/qwen/qwen3.8-27b-antislop": {
@@ -54669,9 +54759,9 @@
   "context": 1048576,
   "expires": null,
   "id": "nano-gpt/qwen/qwen3.8-27b:thinking",
-  "in_price": 0.15,
+  "in_price": 0.0234,
   "name": "Qwen3.8 27B Thinking",
-  "out_price": 0.7,
+  "out_price": 0.75,
   "source": "models.dev"
  },
  "modelsdev:nano-gpt/qwen/qwen3.8-flash": {
@@ -58260,18 +58350,18 @@
   "context": 1000000,
   "expires": null,
   "id": "obscurify/anthropic/claude-haiku-5.5",
-  "in_price": 0.13,
+  "in_price": 0.117,
   "name": "Claude Haiku 5.5",
-  "out_price": 0.65,
+  "out_price": 0.585,
   "source": "models.dev"
  },
  "modelsdev:obscurify/anthropic/claude-sonnet-5.5": {
   "context": 1000000,
   "expires": null,
   "id": "obscurify/anthropic/claude-sonnet-5.5",
-  "in_price": 2.6,
+  "in_price": 2.34,
   "name": "Claude Sonnet 5.5",
-  "out_price": 13,
+  "out_price": 11.7,
   "source": "models.dev"
  },
  "modelsdev:obscurify/deepseek/deepseek-v4-flash": {
@@ -58359,9 +58449,9 @@
   "context": 262144,
   "expires": null,
   "id": "obscurify/qwen/qwen3.8-27b",
-  "in_price": 0.1755,
+  "in_price": 0.027378,
   "name": "Qwen3.8 27B",
-  "out_price": 0.819,
+  "out_price": 0.8775,
   "source": "models.dev"
  },
  "modelsdev:obscurify/x-ai/grok-4.7": {
@@ -60479,6 +60569,15 @@
   "out_price": 0,
   "source": "models.dev"
  },
+ "modelsdev:opencode-go/subq-savant-1.4-free": {
+  "context": 4194304,
+  "expires": null,
+  "id": "opencode-go/subq-savant-1.4-free",
+  "in_price": 0,
+  "name": "SubQ Savant 1.4 Free",
+  "out_price": 0,
+  "source": "models.dev"
+ },
  "modelsdev:opencode/beam-free": {
   "context": 1048576,
   "expires": null,
@@ -62202,9 +62301,9 @@
   "context": 163840,
   "expires": null,
   "id": "openrouter/deepseek/deepseek-chat",
-  "in_price": 0.2574,
+  "in_price": 0.32,
   "name": "DeepSeek Chat",
-  "out_price": 1.0287,
+  "out_price": 0.89,
   "source": "models.dev"
  },
  "modelsdev:openrouter/deepseek/deepseek-chat-v3-0324": {
@@ -62247,9 +62346,9 @@
   "context": 163840,
   "expires": null,
   "id": "openrouter/deepseek/deepseek-v3.2",
-  "in_price": 0.259,
+  "in_price": 0.28,
   "name": "DeepSeek V3.2",
-  "out_price": 0.8,
+  "out_price": 0.42,
   "source": "models.dev"
  },
  "modelsdev:openrouter/deepseek/deepseek-v3.2-exp": {
@@ -62274,9 +62373,9 @@
   "context": 1048576,
   "expires": null,
   "id": "openrouter/deepseek/deepseek-v4-flash-0731",
-  "in_price": 0.0458,
+  "in_price": 0.06,
   "name": "DeepSeek V4 Flash 0731",
-  "out_price": 0.27,
+  "out_price": 0.18,
   "source": "models.dev"
  },
  "modelsdev:openrouter/deepseek/deepseek-v4-flash-vision-exp": {
@@ -62292,9 +62391,9 @@
   "context": 1048576,
   "expires": null,
   "id": "openrouter/deepseek/deepseek-v4-pro",
-  "in_price": 0.27054,
+  "in_price": 0.89,
   "name": "DeepSeek V4 Pro",
-  "out_price": 1.5638,
+  "out_price": 1.5069,
   "source": "models.dev"
  },
  "modelsdev:openrouter/deepseek/deepseek-v4-pro-0813": {
@@ -62990,15 +63089,6 @@
   "out_price": 0.9,
   "source": "models.dev"
  },
- "modelsdev:openrouter/mistralai/devstral-2512": {
-  "context": 262144,
-  "expires": null,
-  "id": "openrouter/mistralai/devstral-2512",
-  "in_price": 0.4,
-  "name": "Devstral 2",
-  "out_price": 2,
-  "source": "models.dev"
- },
  "modelsdev:openrouter/mistralai/ministral-14b-2512": {
   "context": 262144,
   "expires": null,
@@ -63024,24 +63114,6 @@
   "in_price": 0.15,
   "name": "Ministral 3 8B 2512",
   "out_price": 0.15,
-  "source": "models.dev"
- },
- "modelsdev:openrouter/mistralai/mistral-large": {
-  "context": 128000,
-  "expires": null,
-  "id": "openrouter/mistralai/mistral-large",
-  "in_price": 2,
-  "name": "Mistral Large",
-  "out_price": 6,
-  "source": "models.dev"
- },
- "modelsdev:openrouter/mistralai/mistral-large-2407": {
-  "context": 131072,
-  "expires": null,
-  "id": "openrouter/mistralai/mistral-large-2407",
-  "in_price": 2,
-  "name": "Mistral Large 2407",
-  "out_price": 6,
   "source": "models.dev"
  },
  "modelsdev:openrouter/mistralai/mistral-large-2512": {
@@ -63080,15 +63152,6 @@
   "out_price": 0.03,
   "source": "models.dev"
  },
- "modelsdev:openrouter/mistralai/mistral-saba": {
-  "context": 32768,
-  "expires": null,
-  "id": "openrouter/mistralai/mistral-saba",
-  "in_price": 0.2,
-  "name": "Saba",
-  "out_price": 0.6,
-  "source": "models.dev"
- },
  "modelsdev:openrouter/mistralai/mistral-small-24b-instruct-2501": {
   "context": 32768,
   "expires": null,
@@ -63123,15 +63186,6 @@
   "in_price": 0.075,
   "name": "Mistral Small 3.2 24B",
   "out_price": 0.2,
-  "source": "models.dev"
- },
- "modelsdev:openrouter/mistralai/mixtral-8x22b-instruct": {
-  "context": 65536,
-  "expires": null,
-  "id": "openrouter/mistralai/mixtral-8x22b-instruct",
-  "in_price": 2,
-  "name": "Mixtral 8x22B Instruct",
-  "out_price": 6,
   "source": "models.dev"
  },
  "modelsdev:openrouter/mistralai/pixtral-large-2502": {
@@ -63194,7 +63248,7 @@
   "id": "openrouter/moonshotai/kimi-k3.1-pro",
   "in_price": 0.253,
   "name": "Kimi K3.1 Pro",
-  "out_price": 8.8,
+  "out_price": 8.1,
   "source": "models.dev"
  },
  "modelsdev:openrouter/morph/morph-v3-fast": {
@@ -63312,33 +63366,6 @@
   "in_price": 0,
   "name": "Nemotron 3.5 Super VL (free)",
   "out_price": 0,
-  "source": "models.dev"
- },
- "modelsdev:openrouter/openai/gpt-3.5-turbo-0613": {
-  "context": 4095,
-  "expires": null,
-  "id": "openrouter/openai/gpt-3.5-turbo-0613",
-  "in_price": 1,
-  "name": "GPT-3.5 Turbo (older v0613)",
-  "out_price": 2,
-  "source": "models.dev"
- },
- "modelsdev:openrouter/openai/gpt-3.5-turbo-16k": {
-  "context": 16385,
-  "expires": null,
-  "id": "openrouter/openai/gpt-3.5-turbo-16k",
-  "in_price": 3,
-  "name": "GPT-3.5 Turbo 16k",
-  "out_price": 4,
-  "source": "models.dev"
- },
- "modelsdev:openrouter/openai/gpt-4": {
-  "context": 8191,
-  "expires": null,
-  "id": "openrouter/openai/gpt-4",
-  "in_price": 30,
-  "name": "GPT-4",
-  "out_price": 60,
   "source": "models.dev"
  },
  "modelsdev:openrouter/openai/gpt-4.1": {
@@ -63822,9 +63849,9 @@
   "context": 131072,
   "expires": null,
   "id": "openrouter/openai/gpt-oss-20b",
-  "in_price": 0.17,
+  "in_price": 0.03,
   "name": "GPT OSS 20B",
-  "out_price": 0.36,
+  "out_price": 0.13,
   "source": "models.dev"
  },
  "modelsdev:openrouter/openai/gpt-oss-safeguard-20b": {
@@ -64227,9 +64254,9 @@
   "context": 262144,
   "expires": null,
   "id": "openrouter/qwen/qwen3.6-35b-a3b",
-  "in_price": 0.109,
+  "in_price": 0.12,
   "name": "Qwen3.6 35B-A3B",
-  "out_price": 0.815,
+  "out_price": 0.9,
   "source": "models.dev"
  },
  "modelsdev:openrouter/qwen/qwen3.6-flash": {
@@ -64752,6 +64779,15 @@
   "in_price": 0.14,
   "name": "MiMo-V2.6-Flash",
   "out_price": 0.28,
+  "source": "models.dev"
+ },
+ "modelsdev:openrouter/xiaomi/mimo-v2.6-flash-mopd": {
+  "context": 1048576,
+  "expires": null,
+  "id": "openrouter/xiaomi/mimo-v2.6-flash-mopd",
+  "in_price": 0.25,
+  "name": "MiMo-V2.6-Flash-MOPD",
+  "out_price": 0.5,
   "source": "models.dev"
  },
  "modelsdev:openrouter/xiaomi/mimo-v2.6-pro": {
@@ -89771,12 +89807,12 @@
   "context": 163840,
   "expires": null,
   "id": "deepseek/deepseek-chat",
-  "in_price": 0.2574,
+  "in_price": 0.32,
   "name": "DeepSeek: DeepSeek V3",
   "out_mods": [
    "text"
   ],
-  "out_price": 1.0287,
+  "out_price": 0.89,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -89883,12 +89919,12 @@
   "context": 1048576,
   "expires": null,
   "id": "deepseek/deepseek-v4-flash-0731",
-  "in_price": 0.0458,
+  "in_price": 0.06,
   "name": "DeepSeek: DeepSeek V4 Flash 0731",
   "out_mods": [
    "text"
   ],
-  "out_price": 0.27,
+  "out_price": 0.18,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -91262,20 +91298,6 @@
   "source": "openrouter",
   "tools": true
  },
- "openrouter:mistralai/devstral-2512": {
-  "context": 262144,
-  "expires": null,
-  "id": "mistralai/devstral-2512",
-  "in_price": 0.4,
-  "name": "Mistral: Devstral 2 2512",
-  "out_mods": [
-   "text"
-  ],
-  "out_price": 2.0,
-  "out_text_only": true,
-  "source": "openrouter",
-  "tools": true
- },
  "openrouter:mistralai/ministral-14b-2512": {
   "context": 262144,
   "expires": null,
@@ -91328,34 +91350,6 @@
    "text"
   ],
   "out_price": 0.075,
-  "out_text_only": true,
-  "source": "openrouter",
-  "tools": true
- },
- "openrouter:mistralai/mistral-large": {
-  "context": 128000,
-  "expires": null,
-  "id": "mistralai/mistral-large",
-  "in_price": 2.0,
-  "name": "Mistral Large",
-  "out_mods": [
-   "text"
-  ],
-  "out_price": 6.0,
-  "out_text_only": true,
-  "source": "openrouter",
-  "tools": true
- },
- "openrouter:mistralai/mistral-large-2407": {
-  "context": 131072,
-  "expires": null,
-  "id": "mistralai/mistral-large-2407",
-  "in_price": 2.0,
-  "name": "Mistral Large 2407",
-  "out_mods": [
-   "text"
-  ],
-  "out_price": 6.0,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -91444,20 +91438,6 @@
   "source": "openrouter",
   "tools": true
  },
- "openrouter:mistralai/mistral-saba": {
-  "context": 32768,
-  "expires": null,
-  "id": "mistralai/mistral-saba",
-  "in_price": 0.2,
-  "name": "Mistral: Saba",
-  "out_mods": [
-   "text"
-  ],
-  "out_price": 0.6,
-  "out_text_only": true,
-  "source": "openrouter",
-  "tools": true
- },
  "openrouter:mistralai/mistral-small-24b-instruct-2501": {
   "context": 32768,
   "expires": null,
@@ -91524,20 +91504,6 @@
    "text"
   ],
   "out_price": 0.2,
-  "out_text_only": true,
-  "source": "openrouter",
-  "tools": true
- },
- "openrouter:mistralai/mixtral-8x22b-instruct": {
-  "context": 65536,
-  "expires": null,
-  "id": "mistralai/mixtral-8x22b-instruct",
-  "in_price": 2.0,
-  "name": "Mistral: Mixtral 8x22B Instruct",
-  "out_mods": [
-   "text"
-  ],
-  "out_price": 6.0,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -91635,7 +91601,7 @@
   "out_mods": [
    "text"
   ],
-  "out_price": 8.8,
+  "out_price": 8.1,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -91891,48 +91857,6 @@
   "out_text_only": true,
   "source": "openrouter",
   "tools": false
- },
- "openrouter:openai/gpt-3.5-turbo-0613": {
-  "context": 4095,
-  "expires": null,
-  "id": "openai/gpt-3.5-turbo-0613",
-  "in_price": 1.0,
-  "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-  "out_mods": [
-   "text"
-  ],
-  "out_price": 2.0,
-  "out_text_only": true,
-  "source": "openrouter",
-  "tools": true
- },
- "openrouter:openai/gpt-3.5-turbo-16k": {
-  "context": 16385,
-  "expires": null,
-  "id": "openai/gpt-3.5-turbo-16k",
-  "in_price": 3.0,
-  "name": "OpenAI: GPT-3.5 Turbo 16k",
-  "out_mods": [
-   "text"
-  ],
-  "out_price": 4.0,
-  "out_text_only": true,
-  "source": "openrouter",
-  "tools": true
- },
- "openrouter:openai/gpt-4": {
-  "context": 8191,
-  "expires": null,
-  "id": "openai/gpt-4",
-  "in_price": 30.0,
-  "name": "OpenAI: GPT-4",
-  "out_mods": [
-   "text"
-  ],
-  "out_price": 60.0,
-  "out_text_only": true,
-  "source": "openrouter",
-  "tools": true
  },
  "openrouter:openai/gpt-4.1": {
   "context": 1047576,
@@ -93947,12 +93871,12 @@
   "context": 262144,
   "expires": null,
   "id": "qwen/qwen3.6-35b-a3b",
-  "in_price": 0.102,
+  "in_price": 0.113,
   "name": "Qwen: Qwen3.6 35B A3B",
   "out_mods": [
    "text"
   ],
-  "out_price": 0.765,
+  "out_price": 0.85,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true

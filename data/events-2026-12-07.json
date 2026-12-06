@@ -1,0 +1,992 @@
+[
+ {
+  "date": "2026-12-07",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-5",
+  "source": "openrouter",
+  "model": "openai/gpt-5",
+  "name": "OpenAI: GPT-5",
+  "detail": "retires in 4 days (2026-12-11)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-5-image",
+  "source": "openrouter",
+  "model": "openai/gpt-5-image",
+  "name": "OpenAI: GPT-5 Image",
+  "detail": "retires in 4 days (2026-12-11)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-5-mini",
+  "source": "openrouter",
+  "model": "openai/gpt-5-mini",
+  "name": "OpenAI: GPT-5 Mini",
+  "detail": "retires in 4 days (2026-12-11)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-5-mini:batch",
+  "source": "openrouter",
+  "model": "openai/gpt-5-mini:batch",
+  "name": "OpenAI: GPT-5 Mini (batch)",
+  "detail": "retires in 4 days (2026-12-11)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-5-nano",
+  "source": "openrouter",
+  "model": "openai/gpt-5-nano",
+  "name": "OpenAI: GPT-5 Nano",
+  "detail": "retires in 4 days (2026-12-11)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-5-nano:batch",
+  "source": "openrouter",
+  "model": "openai/gpt-5-nano:batch",
+  "name": "OpenAI: GPT-5 Nano (batch)",
+  "detail": "retires in 4 days (2026-12-11)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-5-pro",
+  "source": "openrouter",
+  "model": "openai/gpt-5-pro",
+  "name": "OpenAI: GPT-5 Pro",
+  "detail": "retires in 4 days (2026-12-11)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-5-pro:batch",
+  "source": "openrouter",
+  "model": "openai/gpt-5-pro:batch",
+  "name": "OpenAI: GPT-5 Pro (batch)",
+  "detail": "retires in 4 days (2026-12-11)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-5:batch",
+  "source": "openrouter",
+  "model": "openai/gpt-5:batch",
+  "name": "OpenAI: GPT-5 (batch)",
+  "detail": "retires in 4 days (2026-12-11)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/o3",
+  "source": "openrouter",
+  "model": "openai/o3",
+  "name": "OpenAI: o3",
+  "detail": "retires in 4 days (2026-12-11)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/o3-pro",
+  "source": "openrouter",
+  "model": "openai/o3-pro",
+  "name": "OpenAI: o3 Pro",
+  "detail": "retires in 4 days (2026-12-11)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/o3:batch",
+  "source": "openrouter",
+  "model": "openai/o3:batch",
+  "name": "OpenAI: o3 (batch)",
+  "detail": "retires in 4 days (2026-12-11)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:chutes/deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
+  "source": "models.dev",
+  "model": "chutes/deepseek-ai/DeepSeek-V4.1-Flash-1017-TEE",
+  "name": "DeepSeek V4.1 Flash 1017 TEE",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:kilo/mistralai/devstral-2512",
+  "source": "models.dev",
+  "model": "kilo/mistralai/devstral-2512",
+  "name": "Devstral 2",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404 \u2014 also on 2 other listings"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:kilo/mistralai/mistral-large",
+  "source": "models.dev",
+  "model": "kilo/mistralai/mistral-large",
+  "name": "Mistral Large",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404 \u2014 also on 2 other listings"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:kilo/mistralai/mistral-large-2407",
+  "source": "models.dev",
+  "model": "kilo/mistralai/mistral-large-2407",
+  "name": "Mistral Large 2407",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404 \u2014 also on 2 other listings"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:kilo/mistralai/mistral-saba",
+  "source": "models.dev",
+  "model": "kilo/mistralai/mistral-saba",
+  "name": "Saba",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404 \u2014 also on 2 other listings"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:kilo/mistralai/mixtral-8x22b-instruct",
+  "source": "models.dev",
+  "model": "kilo/mistralai/mixtral-8x22b-instruct",
+  "name": "Mixtral 8x22B Instruct",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404 \u2014 also on 2 other listings"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:kilo/openai/gpt-3.5-turbo-0613",
+  "source": "models.dev",
+  "model": "kilo/openai/gpt-3.5-turbo-0613",
+  "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404 \u2014 also on 2 other listings"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:kilo/openai/gpt-3.5-turbo-16k",
+  "source": "models.dev",
+  "model": "kilo/openai/gpt-3.5-turbo-16k",
+  "name": "OpenAI: GPT-3.5 Turbo 16k",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404 \u2014 also on 2 other listings"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:kilo/openai/gpt-4",
+  "source": "models.dev",
+  "model": "kilo/openai/gpt-4",
+  "name": "GPT-4",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404 \u2014 also on 2 other listings"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:nano-gpt/inclusionai/ling-3.0-tiny",
+  "source": "models.dev",
+  "model": "nano-gpt/inclusionai/ling-3.0-tiny",
+  "name": "Ling 3.0 Tiny",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:nano-gpt/inclusionai/ling-3.0-tiny:thinking",
+  "source": "models.dev",
+  "model": "nano-gpt/inclusionai/ling-3.0-tiny:thinking",
+  "name": "Ling 3.0 Tiny Thinking",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "context_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/deepseek/deepseek-v3.2",
+  "source": "models.dev",
+  "model": "kilo/deepseek/deepseek-v3.2",
+  "name": "DeepSeek V3.2",
+  "detail": "context 163,840 \u2192 131,072 tokens"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "context_change",
+  "weight": 2,
+  "key": "modelsdev:nano-gpt/moonshotai/kimi-k2.6",
+  "source": "models.dev",
+  "model": "nano-gpt/moonshotai/kimi-k2.6",
+  "name": "Kimi K2.6",
+  "detail": "context 262,144 \u2192 256,000 tokens"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "context_change",
+  "weight": 2,
+  "key": "modelsdev:nano-gpt/moonshotai/kimi-k2.6:thinking",
+  "source": "models.dev",
+  "model": "nano-gpt/moonshotai/kimi-k2.6:thinking",
+  "name": "Kimi K2.6 Thinking",
+  "detail": "context 262,144 \u2192 256,000 tokens"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/mistral-large-latest",
+  "source": "models.dev",
+  "model": "edenai/mistral-large-latest",
+  "name": "Mistral Large (latest)",
+  "detail": "input $2/M \u2192 $0.7/M (-65%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/mistral-large-latest",
+  "source": "models.dev",
+  "model": "edenai/mistral-large-latest",
+  "name": "Mistral Large (latest)",
+  "detail": "output $6/M \u2192 $2.1/M (-65%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/Qwen/Qwen3.5-9B",
+  "source": "models.dev",
+  "model": "huggingface/Qwen/Qwen3.5-9B",
+  "name": "Qwen3.5 9B",
+  "detail": "input $0.085/M \u2192 $0.083/M (-2%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/Qwen/Qwen3.5-9B",
+  "source": "models.dev",
+  "model": "huggingface/Qwen/Qwen3.5-9B",
+  "name": "Qwen3.5 9B",
+  "detail": "output $0.125/M \u2192 $0.122/M (-2%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/Qwen/Qwen3.6-35B-A3B",
+  "source": "models.dev",
+  "model": "huggingface/Qwen/Qwen3.6-35B-A3B",
+  "name": "Qwen3.6 35B-A3B",
+  "detail": "input $0.103/M \u2192 $0.113/M (+10%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/Qwen/Qwen3.6-35B-A3B",
+  "source": "models.dev",
+  "model": "huggingface/Qwen/Qwen3.6-35B-A3B",
+  "name": "Qwen3.6 35B-A3B",
+  "detail": "output $0.775/M \u2192 $0.85/M (+10%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/deepseek-ai/DeepSeek-V4-Pro",
+  "source": "models.dev",
+  "model": "huggingface/deepseek-ai/DeepSeek-V4-Pro",
+  "name": "DeepSeek V4 Pro",
+  "detail": "input $0.28068/M \u2192 $0.89/M (+217%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/deepseek-ai/DeepSeek-V4-Pro",
+  "source": "models.dev",
+  "model": "huggingface/deepseek-ai/DeepSeek-V4-Pro",
+  "name": "DeepSeek V4 Pro",
+  "detail": "output $1.5497/M \u2192 $1.5069/M (-3%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/deepseek-ai/DeepSeek-V4.1-Flash",
+  "source": "models.dev",
+  "model": "huggingface/deepseek-ai/DeepSeek-V4.1-Flash",
+  "name": "DeepSeek V4.1 Flash",
+  "detail": "input $0.0503/M \u2192 $0.08/M (+59%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/deepseek-ai/DeepSeek-V4.1-Flash",
+  "source": "models.dev",
+  "model": "huggingface/deepseek-ai/DeepSeek-V4.1-Flash",
+  "name": "DeepSeek V4.1 Flash",
+  "detail": "output $0.48/M \u2192 $0.33/M (-31%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/amazon/ergo-1.0",
+  "source": "models.dev",
+  "model": "kilo/amazon/ergo-1.0",
+  "name": "Ergo 1.0",
+  "detail": "input $0.8/M \u2192 $0.85/M (+6%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/amazon/ergo-1.0",
+  "source": "models.dev",
+  "model": "kilo/amazon/ergo-1.0",
+  "name": "Ergo 1.0",
+  "detail": "output $2.5/M \u2192 $2.65/M (+6%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/deepseek/deepseek-chat",
+  "source": "models.dev",
+  "model": "kilo/deepseek/deepseek-chat",
+  "name": "DeepSeek Chat",
+  "detail": "input $0.2574/M \u2192 $0.32/M (+24%) \u2014 also on 2 other listings"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/deepseek/deepseek-chat",
+  "source": "models.dev",
+  "model": "kilo/deepseek/deepseek-chat",
+  "name": "DeepSeek Chat",
+  "detail": "output $1.0287/M \u2192 $0.89/M (-13%) \u2014 also on 2 other listings"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/deepseek/deepseek-v3.2",
+  "source": "models.dev",
+  "model": "kilo/deepseek/deepseek-v3.2",
+  "name": "DeepSeek V3.2",
+  "detail": "input $0.259/M \u2192 $0.28/M (+8%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/deepseek/deepseek-v3.2",
+  "source": "models.dev",
+  "model": "kilo/deepseek/deepseek-v3.2",
+  "name": "DeepSeek V3.2",
+  "detail": "output $0.8/M \u2192 $0.42/M (-48%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/deepseek/deepseek-v4-flash-0731",
+  "source": "models.dev",
+  "model": "kilo/deepseek/deepseek-v4-flash-0731",
+  "name": "DeepSeek V4 Flash 0731",
+  "detail": "input $0.0458/M \u2192 $0.06/M (+31%) \u2014 also on 2 other listings"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/deepseek/deepseek-v4-flash-0731",
+  "source": "models.dev",
+  "model": "kilo/deepseek/deepseek-v4-flash-0731",
+  "name": "DeepSeek V4 Flash 0731",
+  "detail": "output $0.27/M \u2192 $0.18/M (-33%) \u2014 also on 2 other listings"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/deepseek/deepseek-v4-pro",
+  "source": "models.dev",
+  "model": "kilo/deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro",
+  "detail": "input $0.28068/M \u2192 $0.89/M (+217%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/deepseek/deepseek-v4-pro",
+  "source": "models.dev",
+  "model": "kilo/deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro",
+  "detail": "output $1.5638/M \u2192 $1.5069/M (-4%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/google/gemma-4-26b-a4b-it",
+  "source": "models.dev",
+  "model": "kilo/google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B IT",
+  "detail": "input $0.04704/M \u2192 $0.041/M (-13%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/google/gemma-4-26b-a4b-it",
+  "source": "models.dev",
+  "model": "kilo/google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B IT",
+  "detail": "output $0.16954/M \u2192 $0.147/M (-13%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/google/gemma-4-31b-it",
+  "source": "models.dev",
+  "model": "kilo/google/gemma-4-31b-it",
+  "name": "Gemma 4 31B IT",
+  "detail": "input $0.1/M \u2192 $0.12/M (+20%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/google/gemma-4-31b-it",
+  "source": "models.dev",
+  "model": "kilo/google/gemma-4-31b-it",
+  "name": "Gemma 4 31B IT",
+  "detail": "output $0.34/M \u2192 $0.37/M (+9%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/qwen/qwen3.5-9b",
+  "source": "models.dev",
+  "model": "kilo/qwen/qwen3.5-9b",
+  "name": "Qwen3.5 9B",
+  "detail": "input $0.04/M \u2192 $0.035/M (-12%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/qwen/qwen3.5-9b",
+  "source": "models.dev",
+  "model": "kilo/qwen/qwen3.5-9b",
+  "name": "Qwen3.5 9B",
+  "detail": "output $0.059/M \u2192 $0.051/M (-14%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/qwen/qwen3.8-27b",
+  "source": "models.dev",
+  "model": "kilo/qwen/qwen3.8-27b",
+  "name": "Qwen3.8 27B",
+  "detail": "input $0.035/M \u2192 $0.039/M (+11%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/qwen/qwen3.8-27b",
+  "source": "models.dev",
+  "model": "kilo/qwen/qwen3.8-27b",
+  "name": "Qwen3.8 27B",
+  "detail": "output $1.5/M \u2192 $1.25/M (-17%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/thinkingmachines/inkling-2-mini",
+  "source": "models.dev",
+  "model": "kilo/thinkingmachines/inkling-2-mini",
+  "name": "Thinking Machines: Inkling 2 Mini",
+  "detail": "input $0.02625/M \u2192 $0.025/M (-5%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/thinkingmachines/inkling-2-mini",
+  "source": "models.dev",
+  "model": "kilo/thinkingmachines/inkling-2-mini",
+  "name": "Thinking Machines: Inkling 2 Mini",
+  "detail": "output $0.105/M \u2192 $0.1/M (-5%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/~deepseek/deepseek-v4-flash-latest",
+  "source": "models.dev",
+  "model": "kilo/~deepseek/deepseek-v4-flash-latest",
+  "name": "DeepSeek: DeepSeek V4 Flash Latest",
+  "detail": "input $0.0458/M \u2192 $0.06/M (+31%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/~deepseek/deepseek-v4-flash-latest",
+  "source": "models.dev",
+  "model": "kilo/~deepseek/deepseek-v4-flash-latest",
+  "name": "DeepSeek: DeepSeek V4 Flash Latest",
+  "detail": "output $0.27/M \u2192 $0.18/M (-33%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:nano-gpt/qwen/qwen3.8-27b",
+  "source": "models.dev",
+  "model": "nano-gpt/qwen/qwen3.8-27b",
+  "name": "Qwen3.8 27B",
+  "detail": "input $0.15/M \u2192 $0.0234/M (-84%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:nano-gpt/qwen/qwen3.8-27b",
+  "source": "models.dev",
+  "model": "nano-gpt/qwen/qwen3.8-27b",
+  "name": "Qwen3.8 27B",
+  "detail": "output $0.7/M \u2192 $0.75/M (+7%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:nano-gpt/qwen/qwen3.8-27b:thinking",
+  "source": "models.dev",
+  "model": "nano-gpt/qwen/qwen3.8-27b:thinking",
+  "name": "Qwen3.8 27B Thinking",
+  "detail": "input $0.15/M \u2192 $0.0234/M (-84%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:nano-gpt/qwen/qwen3.8-27b:thinking",
+  "source": "models.dev",
+  "model": "nano-gpt/qwen/qwen3.8-27b:thinking",
+  "name": "Qwen3.8 27B Thinking",
+  "detail": "output $0.7/M \u2192 $0.75/M (+7%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:obscurify/anthropic/claude-haiku-5.5",
+  "source": "models.dev",
+  "model": "obscurify/anthropic/claude-haiku-5.5",
+  "name": "Claude Haiku 5.5",
+  "detail": "input $0.13/M \u2192 $0.117/M (-10%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:obscurify/anthropic/claude-haiku-5.5",
+  "source": "models.dev",
+  "model": "obscurify/anthropic/claude-haiku-5.5",
+  "name": "Claude Haiku 5.5",
+  "detail": "output $0.65/M \u2192 $0.585/M (-10%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:obscurify/anthropic/claude-sonnet-5.5",
+  "source": "models.dev",
+  "model": "obscurify/anthropic/claude-sonnet-5.5",
+  "name": "Claude Sonnet 5.5",
+  "detail": "input $2.6/M \u2192 $2.34/M (-10%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:obscurify/anthropic/claude-sonnet-5.5",
+  "source": "models.dev",
+  "model": "obscurify/anthropic/claude-sonnet-5.5",
+  "name": "Claude Sonnet 5.5",
+  "detail": "output $13/M \u2192 $11.7/M (-10%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:obscurify/qwen/qwen3.8-27b",
+  "source": "models.dev",
+  "model": "obscurify/qwen/qwen3.8-27b",
+  "name": "Qwen3.8 27B",
+  "detail": "input $0.1755/M \u2192 $0.027378/M (-84%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:obscurify/qwen/qwen3.8-27b",
+  "source": "models.dev",
+  "model": "obscurify/qwen/qwen3.8-27b",
+  "name": "Qwen3.8 27B",
+  "detail": "output $0.819/M \u2192 $0.8775/M (+7%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/deepseek/deepseek-v4-pro",
+  "source": "models.dev",
+  "model": "openrouter/deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro",
+  "detail": "input $0.27054/M \u2192 $0.89/M (+229%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/moonshotai/kimi-k3.1-pro",
+  "source": "models.dev",
+  "model": "openrouter/moonshotai/kimi-k3.1-pro",
+  "name": "Kimi K3.1 Pro",
+  "detail": "output $8.8/M \u2192 $8.1/M (-8%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/openai/gpt-oss-20b",
+  "source": "models.dev",
+  "model": "openrouter/openai/gpt-oss-20b",
+  "name": "GPT OSS 20B",
+  "detail": "input $0.17/M \u2192 $0.03/M (-82%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/openai/gpt-oss-20b",
+  "source": "models.dev",
+  "model": "openrouter/openai/gpt-oss-20b",
+  "name": "GPT OSS 20B",
+  "detail": "output $0.36/M \u2192 $0.13/M (-64%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/qwen/qwen3.6-35b-a3b",
+  "source": "models.dev",
+  "model": "openrouter/qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B-A3B",
+  "detail": "input $0.109/M \u2192 $0.12/M (+10%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/qwen/qwen3.6-35b-a3b",
+  "source": "models.dev",
+  "model": "openrouter/qwen/qwen3.6-35b-a3b",
+  "name": "Qwen3.6 35B-A3B",
+  "detail": "output $0.815/M \u2192 $0.9/M (+10%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "openrouter:qwen/qwen3.6-35b-a3b",
+  "source": "openrouter",
+  "model": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen: Qwen3.6 35B A3B",
+  "detail": "input $0.102/M \u2192 $0.113/M (+11%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "openrouter:qwen/qwen3.6-35b-a3b",
+  "source": "openrouter",
+  "model": "qwen/qwen3.6-35b-a3b",
+  "name": "Qwen: Qwen3.6 35B A3B",
+  "detail": "output $0.765/M \u2192 $0.85/M (+11%)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:alibaba-cn/MiniMax/MiniMax-M4",
+  "source": "models.dev",
+  "model": "alibaba-cn/MiniMax/MiniMax-M4",
+  "name": "MiniMax-M4",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:alibaba-cn/ZHIPU/GLM-5.3",
+  "source": "models.dev",
+  "model": "alibaba-cn/ZHIPU/GLM-5.3",
+  "name": "GLM-5.3",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:alibaba-cn/ZHIPU/GLM-5.3-FlashX",
+  "source": "models.dev",
+  "model": "alibaba-cn/ZHIPU/GLM-5.3-FlashX",
+  "name": "GLM-5.3-FlashX",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:alibaba-cn/kimi/kimi-k3",
+  "source": "models.dev",
+  "model": "alibaba-cn/kimi/kimi-k3",
+  "name": "Kimi K3",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:alibaba-cn/kimi/kimi-k3.1-pro",
+  "source": "models.dev",
+  "model": "alibaba-cn/kimi/kimi-k3.1-pro",
+  "name": "Kimi K3.1 Pro",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:alibaba-cn/stepfun/step-5",
+  "source": "models.dev",
+  "model": "alibaba-cn/stepfun/step-5",
+  "name": "Step 5",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:alibaba-token-plan-cn/glm-5.4",
+  "source": "models.dev",
+  "model": "alibaba-token-plan-cn/glm-5.4",
+  "name": "GLM-5.4",
+  "detail": "appeared in the catalog (free)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:alibaba-token-plan/glm-5.4",
+  "source": "models.dev",
+  "model": "alibaba-token-plan/glm-5.4",
+  "name": "GLM-5.4",
+  "detail": "appeared in the catalog (free)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:chutes/Qwen/Qwen4-35B-A3B-TEE",
+  "source": "models.dev",
+  "model": "chutes/Qwen/Qwen4-35B-A3B-TEE",
+  "name": "Qwen4 35B A3B TEE",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:chutes/google/gemma-4-26B-A4B-it-TEE",
+  "source": "models.dev",
+  "model": "chutes/google/gemma-4-26B-A4B-it-TEE",
+  "name": "Gemma 4 26B A4B IT TEE",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:chutes/thinkingmachines/Inkling-2-Mini-TEE",
+  "source": "models.dev",
+  "model": "chutes/thinkingmachines/Inkling-2-Mini-TEE",
+  "name": "Inkling 2 Mini TEE",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:cortecs/qwen4-35b-a3b",
+  "source": "models.dev",
+  "model": "cortecs/qwen4-35b-a3b",
+  "name": "Qwen4 35B-A3B",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:kilo/xiaomi/mimo-v2.6-flash-mopd",
+  "source": "models.dev",
+  "model": "kilo/xiaomi/mimo-v2.6-flash-mopd",
+  "name": "Xiaomi: MiMo-V2.6-Flash-MOPD",
+  "detail": "appeared in the catalog \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:llmgateway-providers/morph/deepseek-v4.1-flash-abliterated",
+  "source": "models.dev",
+  "model": "llmgateway-providers/morph/deepseek-v4.1-flash-abliterated",
+  "name": "DeepSeek V4.1 Flash Abliterated (morph)",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:llmgateway-providers/morph/ergo-1.0-abliterated",
+  "source": "models.dev",
+  "model": "llmgateway-providers/morph/ergo-1.0-abliterated",
+  "name": "Amazon Ergo Abliterated (morph)",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:llmgateway-providers/morph/kimi-k3.1-pro-abliterated",
+  "source": "models.dev",
+  "model": "llmgateway-providers/morph/kimi-k3.1-pro-abliterated",
+  "name": "Kimi K3.1 Pro Abliterated (morph)",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:llmgateway/deepseek-v4.1-flash-abliterated",
+  "source": "models.dev",
+  "model": "llmgateway/deepseek-v4.1-flash-abliterated",
+  "name": "DeepSeek V4.1 Flash Abliterated",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:llmgateway/ergo-1.0-abliterated",
+  "source": "models.dev",
+  "model": "llmgateway/ergo-1.0-abliterated",
+  "name": "Amazon Ergo Abliterated",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:llmgateway/kimi-k3.1-pro-abliterated",
+  "source": "models.dev",
+  "model": "llmgateway/kimi-k3.1-pro-abliterated",
+  "name": "Kimi K3.1 Pro Abliterated",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:nano-gpt/astorias/kimi-k3.1-pro-uncensored:non-zdr",
+  "source": "models.dev",
+  "model": "nano-gpt/astorias/kimi-k3.1-pro-uncensored:non-zdr",
+  "name": "Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:nano-gpt/orca/orcacyber-ergo-1.0",
+  "source": "models.dev",
+  "model": "nano-gpt/orca/orcacyber-ergo-1.0",
+  "name": "OrcaCyber Ergo 1.0",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:opencode-go/subq-savant-1.4-free",
+  "source": "models.dev",
+  "model": "opencode-go/subq-savant-1.4-free",
+  "name": "SubQ Savant 1.4 Free",
+  "detail": "appeared in the catalog (free)"
+ },
+ {
+  "date": "2026-12-07",
+  "kind": "context_change",
+  "weight": 1,
+  "key": "modelsdev:kilo/deepseek/deepseek-chat",
+  "source": "models.dev",
+  "model": "kilo/deepseek/deepseek-chat",
+  "name": "DeepSeek Chat",
+  "detail": "context 128,000 \u2192 163,840 tokens"
+ }
+]
