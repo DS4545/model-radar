@@ -4274,15 +4274,6 @@
   "out_price": 0.1587,
   "source": "models.dev"
  },
- "modelsdev:aimlapi/mancer/weaver": {
-  "context": 8000,
-  "expires": null,
-  "id": "aimlapi/mancer/weaver",
-  "in_price": 0.7935,
-  "name": "Weaver (alpha)",
-  "out_price": 1.058,
-  "source": "models.dev"
- },
  "modelsdev:aimlapi/meta-llama/Llama-3.3-70B-Instruct-Turbo": {
   "context": 128000,
   "expires": null,
@@ -4337,15 +4328,6 @@
   "out_price": 0.9522,
   "source": "models.dev"
  },
- "modelsdev:aimlapi/mistralai/devstral-2512": {
-  "context": 262144,
-  "expires": null,
-  "id": "aimlapi/mistralai/devstral-2512",
-  "in_price": 0.46552,
-  "name": "Devstral 2 2512",
-  "out_price": 2.3276,
-  "source": "models.dev"
- },
  "modelsdev:aimlapi/mistralai/ministral-14b-2512": {
   "context": 262144,
   "expires": null,
@@ -4371,24 +4353,6 @@
   "in_price": 0.3174,
   "name": "Ministral 3 8B 2512",
   "out_price": 0.3174,
-  "source": "models.dev"
- },
- "modelsdev:aimlapi/mistralai/mistral-large": {
-  "context": 128000,
-  "expires": null,
-  "id": "aimlapi/mistralai/mistral-large",
-  "in_price": 2.116,
-  "name": "Large",
-  "out_price": 6.348,
-  "source": "models.dev"
- },
- "modelsdev:aimlapi/mistralai/mistral-large-2407": {
-  "context": 131072,
-  "expires": null,
-  "id": "aimlapi/mistralai/mistral-large-2407",
-  "in_price": 2.116,
-  "name": "Large 2407",
-  "out_price": 6.348,
   "source": "models.dev"
  },
  "modelsdev:aimlapi/mistralai/mistral-medium-3-5": {
@@ -4778,15 +4742,6 @@
   "out_price": 0.3174,
   "source": "models.dev"
  },
- "modelsdev:aimlapi/openai/o3-pro": {
-  "context": 200000,
-  "expires": null,
-  "id": "aimlapi/openai/o3-pro",
-  "in_price": 21.16,
-  "name": "o3 Pro",
-  "out_price": 84.64,
-  "source": "models.dev"
- },
  "modelsdev:aimlapi/perceptron/perceptron-mk1.5": {
   "context": 36864,
   "expires": null,
@@ -4904,15 +4859,6 @@
   "out_price": 0.31211,
   "source": "models.dev"
  },
- "modelsdev:aimlapi/tencent/hy3": {
-  "context": 262144,
-  "expires": null,
-  "id": "aimlapi/tencent/hy3",
-  "in_price": 0.2116,
-  "name": "Hy3",
-  "out_price": 0.8464,
-  "source": "models.dev"
- },
  "modelsdev:aimlapi/thedrummer/cydonia-24b-v4.1": {
   "context": 131072,
   "expires": null,
@@ -4958,15 +4904,6 @@
   "out_price": 1.52352,
   "source": "models.dev"
  },
- "modelsdev:aimlapi/unbiased/pareto": {
-  "context": 262144,
-  "expires": null,
-  "id": "aimlapi/unbiased/pareto",
-  "in_price": 2.645,
-  "name": "Pareto",
-  "out_price": 7.935,
-  "source": "models.dev"
- },
  "modelsdev:aimlapi/upstage/solar-pro4": {
   "context": 524288,
   "expires": null,
@@ -4992,15 +4929,6 @@
   "in_price": 1.25,
   "name": "Grok 4 Fast Non-Reasoning",
   "out_price": 2.5,
-  "source": "models.dev"
- },
- "modelsdev:aimlapi/xiaomi/mimo-v2.5": {
-  "context": 1000000,
-  "expires": null,
-  "id": "aimlapi/xiaomi/mimo-v2.5",
-  "in_price": 0.14812,
-  "name": "MiMo V2.5",
-  "out_price": 0.29624,
   "source": "models.dev"
  },
  "modelsdev:aimlapi/z-ai/glm-4.5v": {
@@ -5597,6 +5525,15 @@
   "out_price": 3.851,
   "source": "models.dev"
  },
+ "modelsdev:alibaba-cn/glm-5.2-fast-preview": {
+  "context": 1000000,
+  "expires": null,
+  "id": "alibaba-cn/glm-5.2-fast-preview",
+  "in_price": 2.2,
+  "name": "GLM-5.2 Fast Preview",
+  "out_price": 7.702,
+  "source": "models.dev"
+ },
  "modelsdev:alibaba-cn/glm-5.3": {
   "context": 1000000,
   "expires": null,
@@ -5997,36 +5934,36 @@
   "context": 163840,
   "expires": null,
   "id": "alibaba-cn/siliconflow/deepseek-r1-0528",
-  "in_price": 0.5,
+  "in_price": 0.59686,
   "name": "siliconflow/deepseek-r1-0528",
-  "out_price": 2.18,
+  "out_price": 2.387441,
   "source": "models.dev"
  },
  "modelsdev:alibaba-cn/siliconflow/deepseek-v3-0324": {
   "context": 163840,
   "expires": null,
   "id": "alibaba-cn/siliconflow/deepseek-v3-0324",
-  "in_price": 0.25,
+  "in_price": 0.29843,
   "name": "siliconflow/deepseek-v3-0324",
-  "out_price": 1,
+  "out_price": 1.19372,
   "source": "models.dev"
  },
  "modelsdev:alibaba-cn/siliconflow/deepseek-v3.1-terminus": {
   "context": 163840,
   "expires": null,
   "id": "alibaba-cn/siliconflow/deepseek-v3.1-terminus",
-  "in_price": 0.27,
+  "in_price": 0.59686,
   "name": "siliconflow/deepseek-v3.1-terminus",
-  "out_price": 1,
+  "out_price": 1.790581,
   "source": "models.dev"
  },
  "modelsdev:alibaba-cn/siliconflow/deepseek-v3.2": {
   "context": 163840,
   "expires": null,
   "id": "alibaba-cn/siliconflow/deepseek-v3.2",
-  "in_price": 0.27,
+  "in_price": 0.29843,
   "name": "siliconflow/deepseek-v3.2",
-  "out_price": 0.42,
+  "out_price": 0.447645,
   "source": "models.dev"
  },
  "modelsdev:alibaba-cn/stepfun/step-3.7-flash": {
@@ -6080,6 +6017,15 @@
   "id": "alibaba-cn/vanchin/deepseek-v4.1-flash",
   "in_price": 0.299373,
   "name": "vanchin/deepseek-v4.1-flash",
+  "out_price": 1.197492,
+  "source": "models.dev"
+ },
+ "modelsdev:alibaba-cn/vanchin/deepseek-v4.1-flash-1214": {
+  "context": 1048576,
+  "expires": null,
+  "id": "alibaba-cn/vanchin/deepseek-v4.1-flash-1214",
+  "in_price": 0.299373,
+  "name": "vanchin/deepseek-v4.1-flash-1214",
   "out_price": 1.197492,
   "source": "models.dev"
  },
@@ -6251,6 +6197,15 @@
   "id": "alibaba-token-plan-cn/deepseek-v4.1-flash-1017",
   "in_price": 0,
   "name": "DeepSeek V4.1 Flash 1017",
+  "out_price": 0,
+  "source": "models.dev"
+ },
+ "modelsdev:alibaba-token-plan-cn/deepseek-v4.1-flash-1214": {
+  "context": 1000000,
+  "expires": null,
+  "id": "alibaba-token-plan-cn/deepseek-v4.1-flash-1214",
+  "in_price": 0,
+  "name": "DeepSeek V4.1 Flash 1214",
   "out_price": 0,
   "source": "models.dev"
  },
@@ -6515,6 +6470,15 @@
   "out_price": 0,
   "source": "models.dev"
  },
+ "modelsdev:alibaba-token-plan/deepseek-v4.1-flash-1214": {
+  "context": 1000000,
+  "expires": null,
+  "id": "alibaba-token-plan/deepseek-v4.1-flash-1214",
+  "in_price": 0,
+  "name": "DeepSeek V4.1 Flash 1214",
+  "out_price": 0,
+  "source": "models.dev"
+ },
  "modelsdev:alibaba-token-plan/glm-5": {
   "context": 202752,
   "expires": null,
@@ -6749,6 +6713,15 @@
   "out_price": 1.32,
   "source": "models.dev"
  },
+ "modelsdev:alibaba/deepseek-v4.1-flash-1214": {
+  "context": 1000000,
+  "expires": null,
+  "id": "alibaba/deepseek-v4.1-flash-1214",
+  "in_price": 0.3,
+  "name": "DeepSeek V4.1 Flash 1214",
+  "out_price": 1.2,
+  "source": "models.dev"
+ },
  "modelsdev:alibaba/glm-5.2": {
   "context": 1000000,
   "expires": null,
@@ -6756,6 +6729,15 @@
   "in_price": 1.4,
   "name": "GLM-5.2",
   "out_price": 4.4,
+  "source": "models.dev"
+ },
+ "modelsdev:alibaba/glm-5.2-fast-preview": {
+  "context": 1000000,
+  "expires": null,
+  "id": "alibaba/glm-5.2-fast-preview",
+  "in_price": 2.8,
+  "name": "GLM-5.2 Fast Preview",
+  "out_price": 8.8,
   "source": "models.dev"
  },
  "modelsdev:alibaba/glm-5.3-prime": {
@@ -10403,6 +10385,15 @@
   "out_price": 0.51,
   "source": "models.dev"
  },
+ "modelsdev:azure-cognitive-services/deepseek-v4-flash-0731": {
+  "context": 1000000,
+  "expires": null,
+  "id": "azure-cognitive-services/deepseek-v4-flash-0731",
+  "in_price": 0.44,
+  "name": "DeepSeek-V4-Flash-0731",
+  "out_price": 1.32,
+  "source": "models.dev"
+ },
  "modelsdev:azure-cognitive-services/deepseek-v4-pro": {
   "context": 1000000,
   "expires": null,
@@ -10925,6 +10916,15 @@
   "out_price": 2.5,
   "source": "models.dev"
  },
+ "modelsdev:azure-cognitive-services/grok-4.3": {
+  "context": 200000,
+  "expires": null,
+  "id": "azure-cognitive-services/grok-4.3",
+  "in_price": 1.25,
+  "name": "Grok 4.3",
+  "out_price": 2.5,
+  "source": "models.dev"
+ },
  "modelsdev:azure-cognitive-services/grok-4.6": {
   "context": 200000,
   "expires": null,
@@ -11004,6 +11004,33 @@
   "in_price": 0.2,
   "name": "Llama 4 Scout 17B 16E Instruct",
   "out_price": 0.78,
+  "source": "models.dev"
+ },
+ "modelsdev:azure-cognitive-services/mistral-large-3": {
+  "context": 128000,
+  "expires": null,
+  "id": "azure-cognitive-services/mistral-large-3",
+  "in_price": 0.5,
+  "name": "Mistral Large 3",
+  "out_price": 1.5,
+  "source": "models.dev"
+ },
+ "modelsdev:azure-cognitive-services/mistral-large-4-latest": {
+  "context": 128000,
+  "expires": null,
+  "id": "azure-cognitive-services/mistral-large-4-latest",
+  "in_price": 0.7,
+  "name": "Mistral Large 4 (latest)",
+  "out_price": 2.1,
+  "source": "models.dev"
+ },
+ "modelsdev:azure-cognitive-services/mistral-medium-3-5": {
+  "context": 128000,
+  "expires": null,
+  "id": "azure-cognitive-services/mistral-medium-3-5",
+  "in_price": 1.5,
+  "name": "Mistral Medium 3.5",
+  "out_price": 7.5,
   "source": "models.dev"
  },
  "modelsdev:azure-cognitive-services/mistral-small-2503": {
@@ -11292,6 +11319,15 @@
   "in_price": 0.19,
   "name": "DeepSeek-V4-Flash",
   "out_price": 0.51,
+  "source": "models.dev"
+ },
+ "modelsdev:azure/deepseek-v4-flash-0731": {
+  "context": 1000000,
+  "expires": null,
+  "id": "azure/deepseek-v4-flash-0731",
+  "in_price": 0.44,
+  "name": "DeepSeek-V4-Flash-0731",
+  "out_price": 1.32,
   "source": "models.dev"
  },
  "modelsdev:azure/deepseek-v4-pro": {
@@ -11816,6 +11852,15 @@
   "out_price": 2.5,
   "source": "models.dev"
  },
+ "modelsdev:azure/grok-4.3": {
+  "context": 200000,
+  "expires": null,
+  "id": "azure/grok-4.3",
+  "in_price": 1.25,
+  "name": "Grok 4.3",
+  "out_price": 2.5,
+  "source": "models.dev"
+ },
  "modelsdev:azure/grok-4.6": {
   "context": 200000,
   "expires": null,
@@ -11895,6 +11940,33 @@
   "in_price": 0.2,
   "name": "Llama 4 Scout 17B 16E Instruct",
   "out_price": 0.78,
+  "source": "models.dev"
+ },
+ "modelsdev:azure/mistral-large-3": {
+  "context": 128000,
+  "expires": null,
+  "id": "azure/mistral-large-3",
+  "in_price": 0.5,
+  "name": "Mistral Large 3",
+  "out_price": 1.5,
+  "source": "models.dev"
+ },
+ "modelsdev:azure/mistral-large-4-latest": {
+  "context": 128000,
+  "expires": null,
+  "id": "azure/mistral-large-4-latest",
+  "in_price": 0.7,
+  "name": "Mistral Large 4 (latest)",
+  "out_price": 2.1,
+  "source": "models.dev"
+ },
+ "modelsdev:azure/mistral-medium-3-5": {
+  "context": 128000,
+  "expires": null,
+  "id": "azure/mistral-medium-3-5",
+  "in_price": 1.5,
+  "name": "Mistral Medium 3.5",
+  "out_price": 7.5,
   "source": "models.dev"
  },
  "modelsdev:azure/mistral-small-2503": {
@@ -12086,6 +12158,15 @@
   "out_price": 1.2,
   "source": "models.dev"
  },
+ "modelsdev:baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast": {
+  "context": 1048576,
+  "expires": null,
+  "id": "baseten/deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast",
+  "in_price": 0.6,
+  "name": "DeepSeek V4.1 Flash 1214 Fast",
+  "out_price": 2.4,
+  "source": "models.dev"
+ },
  "modelsdev:baseten/deepseek-ai/DeepSeek-V4.1-Flash-Fast": {
   "context": 1048576,
   "expires": null,
@@ -12141,7 +12222,7 @@
   "source": "models.dev"
  },
  "modelsdev:baseten/openai/gpt-oss-120b": {
-  "context": 128072,
+  "context": 131072,
   "expires": null,
   "id": "baseten/openai/gpt-oss-120b",
   "in_price": 0.1,
@@ -13643,15 +13724,6 @@
   "out_price": 4.48,
   "source": "models.dev"
  },
- "modelsdev:cloudflare-ai-gateway/alibaba/qwen3-max": {
-  "context": 262144,
-  "expires": null,
-  "id": "cloudflare-ai-gateway/alibaba/qwen3-max",
-  "in_price": 1.2,
-  "name": "Qwen3 Max",
-  "out_price": 6,
-  "source": "models.dev"
- },
  "modelsdev:cloudflare-ai-gateway/alibaba/qwen3.5-397b-a17b": {
   "context": 262144,
   "expires": null,
@@ -13785,15 +13857,6 @@
   "in_price": 4,
   "name": "Claude Opus 5.5",
   "out_price": 20,
-  "source": "models.dev"
- },
- "modelsdev:cloudflare-ai-gateway/anthropic/claude-sonnet-4.5": {
-  "context": 200000,
-  "expires": null,
-  "id": "cloudflare-ai-gateway/anthropic/claude-sonnet-4.5",
-  "in_price": 3,
-  "name": "Claude Sonnet 4.5 (latest)",
-  "out_price": 15,
   "source": "models.dev"
  },
  "modelsdev:cloudflare-ai-gateway/anthropic/claude-sonnet-4.6": {
@@ -13998,9 +14061,9 @@
   "context": 1048576,
   "expires": null,
   "id": "cloudflare-ai-gateway/meta/muse-ember-1.1",
-  "in_price": 0,
+  "in_price": 0.07,
   "name": "Muse Ember 1.1",
-  "out_price": 0,
+  "out_price": 0.35,
   "source": "models.dev"
  },
  "modelsdev:cloudflare-ai-gateway/meta/muse-spark-1.1": {
@@ -14109,15 +14172,6 @@
   "in_price": 0.4,
   "name": "GPT-4.1 mini",
   "out_price": 1.6,
-  "source": "models.dev"
- },
- "modelsdev:cloudflare-ai-gateway/openai/gpt-4.1-nano": {
-  "context": 1000000,
-  "expires": null,
-  "id": "cloudflare-ai-gateway/openai/gpt-4.1-nano",
-  "in_price": 0.1,
-  "name": "GPT-4.1 nano",
-  "out_price": 0.4,
   "source": "models.dev"
  },
  "modelsdev:cloudflare-ai-gateway/openai/gpt-4o": {
@@ -14298,24 +14352,6 @@
   "in_price": 8,
   "name": "GPT-6.3 Astra",
   "out_price": 40,
-  "source": "models.dev"
- },
- "modelsdev:cloudflare-ai-gateway/openai/o3-mini": {
-  "context": 200000,
-  "expires": null,
-  "id": "cloudflare-ai-gateway/openai/o3-mini",
-  "in_price": 1.1,
-  "name": "o3-mini",
-  "out_price": 4.4,
-  "source": "models.dev"
- },
- "modelsdev:cloudflare-ai-gateway/openai/o4-mini": {
-  "context": 200000,
-  "expires": null,
-  "id": "cloudflare-ai-gateway/openai/o4-mini",
-  "in_price": 1.1,
-  "name": "o4-mini",
-  "out_price": 4.4,
   "source": "models.dev"
  },
  "modelsdev:cloudflare-ai-gateway/particle/particle-1": {
@@ -16448,7 +16484,7 @@
   "id": "concentrate/kimi-k3-1-pro",
   "in_price": 2,
   "name": "Kimi K3.1 Pro",
-  "out_price": 11.2,
+  "out_price": 10,
   "source": "models.dev"
  },
  "modelsdev:concentrate/kimi-k3-1-pro-highspeed": {
@@ -16559,6 +16595,15 @@
   "out_price": 3.1,
   "source": "models.dev"
  },
+ "modelsdev:concentrate/minimax-m4-highspeed": {
+  "context": 1000000,
+  "expires": null,
+  "id": "concentrate/minimax-m4-highspeed",
+  "in_price": 1.6,
+  "name": "MiniMax-M4-Highspeed",
+  "out_price": 6.2,
+  "source": "models.dev"
+ },
  "modelsdev:concentrate/ministral-3-3b": {
   "context": 256000,
   "expires": null,
@@ -16617,9 +16662,9 @@
   "context": 1048576,
   "expires": null,
   "id": "concentrate/muse-ember-1.1",
-  "in_price": 0,
+  "in_price": 0.07,
   "name": "Muse Ember 1.1",
-  "out_price": 0,
+  "out_price": 0.35,
   "source": "models.dev"
  },
  "modelsdev:concentrate/muse-spark-1.1": {
@@ -17049,9 +17094,9 @@
   "context": 1048576,
   "expires": null,
   "id": "concentrate/qwen4-35b-a3b",
-  "in_price": 0.06,
+  "in_price": 0.057,
   "name": "Qwen4 35B-A3B",
-  "out_price": 0.36,
+  "out_price": 0.339,
   "source": "models.dev"
  },
  "modelsdev:concentrate/qwen4-max": {
@@ -17292,9 +17337,9 @@
   "context": 1048576,
   "expires": null,
   "id": "cortecs/deepseek-v4.1-flash-1214",
-  "in_price": 0.336,
+  "in_price": 0.306,
   "name": "DeepSeek V4.1 Flash 1214",
-  "out_price": 1.348,
+  "out_price": 1.225,
   "source": "models.dev"
  },
  "modelsdev:cortecs/devstral-2512": {
@@ -17487,12 +17532,12 @@
   "source": "models.dev"
  },
  "modelsdev:cortecs/glm-5.4": {
-  "context": 1000000,
+  "context": 1048576,
   "expires": null,
   "id": "cortecs/glm-5.4",
-  "in_price": 1.61,
+  "in_price": 1.429,
   "name": "GLM-5.4",
-  "out_price": 5.06,
+  "out_price": 4.492,
   "source": "models.dev"
  },
  "modelsdev:cortecs/gpt-4.1": {
@@ -17675,6 +17720,15 @@
   "out_price": 12.408,
   "source": "models.dev"
  },
+ "modelsdev:cortecs/gpt-6.3-astra": {
+  "context": 1050000,
+  "expires": null,
+  "id": "cortecs/gpt-6.3-astra",
+  "in_price": 9.3,
+  "name": "GPT-6.3 Astra",
+  "out_price": 46.496,
+  "source": "models.dev"
+ },
  "modelsdev:cortecs/gpt-oss-120b": {
   "context": 131000,
   "expires": null,
@@ -17724,18 +17778,18 @@
   "context": 262144,
   "expires": null,
   "id": "cortecs/kimi-k2.6",
-  "in_price": 1.018,
+  "in_price": 0.844,
   "name": "Kimi K2.6",
-  "out_price": 3.574,
+  "out_price": 3.705,
   "source": "models.dev"
  },
  "modelsdev:cortecs/kimi-k2.7-code": {
   "context": 262144,
   "expires": null,
   "id": "cortecs/kimi-k2.7-code",
-  "in_price": 0.643,
+  "in_price": 0.667,
   "name": "Kimi K2.7 Code",
-  "out_price": 3.574,
+  "out_price": 3.705,
   "source": "models.dev"
  },
  "modelsdev:cortecs/kimi-k3": {
@@ -17994,18 +18048,18 @@
   "context": 262144,
   "expires": null,
   "id": "cortecs/orion-plus",
-  "in_price": 0.104,
+  "in_price": 0.107,
   "name": "Orion Plus",
-  "out_price": 0.613,
+  "out_price": 0.635,
   "source": "models.dev"
  },
  "modelsdev:cortecs/orion-pro": {
   "context": 262144,
   "expires": null,
   "id": "cortecs/orion-pro",
-  "in_price": 0.147,
+  "in_price": 0.153,
   "name": "Orion Pro",
-  "out_price": 1.532,
+  "out_price": 1.589,
   "source": "models.dev"
  },
  "modelsdev:cortecs/pixtral-large-2502": {
@@ -18111,9 +18165,9 @@
   "context": 262144,
   "expires": null,
   "id": "cortecs/qwen3.6-35b-a3b",
-  "in_price": 0.104,
+  "in_price": 0.107,
   "name": "Qwen3.6 35B-A3B",
-  "out_price": 0.613,
+  "out_price": 0.635,
   "source": "models.dev"
  },
  "modelsdev:cortecs/qwen3.8-2.4t-a95b": {
@@ -18156,9 +18210,9 @@
   "context": 1048576,
   "expires": null,
   "id": "cortecs/qwen4-35b-a3b",
-  "in_price": 0.055,
+  "in_price": 0.057,
   "name": "Qwen4 35B-A3B",
-  "out_price": 0.333,
+  "out_price": 0.345,
   "source": "models.dev"
  },
  "modelsdev:cortecs/voxtral-small-2507": {
@@ -19617,6 +19671,24 @@
   "in_price": 0.5,
   "name": "Llama-3.3-70B-Instruct",
   "out_price": 1.5,
+  "source": "models.dev"
+ },
+ "modelsdev:databricks/databricks-qwen3-next-80b-a3b-instruct": {
+  "context": 262144,
+  "expires": null,
+  "id": "databricks/databricks-qwen3-next-80b-a3b-instruct",
+  "in_price": 0.15,
+  "name": "Qwen3-Next 80B-A3B Instruct",
+  "out_price": 1.2,
+  "source": "models.dev"
+ },
+ "modelsdev:databricks/databricks-qwen35-122b-a10b": {
+  "context": 262144,
+  "expires": null,
+  "id": "databricks/databricks-qwen35-122b-a10b",
+  "in_price": 0.22,
+  "name": "Qwen3.5 122B-A10B",
+  "out_price": 2.2,
   "source": "models.dev"
  },
  "modelsdev:databricks/system.ai.claude-fable-5-2": {
@@ -22671,7 +22743,7 @@
   "source": "models.dev"
  },
  "modelsdev:edenai/gpt-6-luna-healthcare": {
-  "context": 1050000,
+  "context": 922000,
   "expires": null,
   "id": "edenai/gpt-6-luna-healthcare",
   "in_price": 0.1,
@@ -22716,7 +22788,7 @@
   "source": "models.dev"
  },
  "modelsdev:edenai/gpt-6.1-terra-healthcare": {
-  "context": 1050000,
+  "context": 922000,
   "expires": null,
   "id": "edenai/gpt-6.1-terra-healthcare",
   "in_price": 1,
@@ -22770,7 +22842,7 @@
   "source": "models.dev"
  },
  "modelsdev:edenai/gpt-6.3-astra-healthcare": {
-  "context": 1050000,
+  "context": 922000,
   "expires": null,
   "id": "edenai/gpt-6.3-astra-healthcare",
   "in_price": 8,
@@ -22998,9 +23070,9 @@
   "context": 262144,
   "expires": null,
   "id": "edenai/kimi-k2.6",
-  "in_price": 0.64524,
+  "in_price": 0.64398,
   "name": "Kimi K2.6",
-  "out_price": 3.226198,
+  "out_price": 3.2199,
   "source": "models.dev"
  },
  "modelsdev:edenai/kimi-k2.7-code": {
@@ -23250,9 +23322,9 @@
   "context": 100000,
   "expires": null,
   "id": "edenai/ministral-3-14b-instruct-2512",
-  "in_price": 0.32262,
+  "in_price": 0.32199,
   "name": "Ministral 3 14B",
-  "out_price": 0.43016,
+  "out_price": 0.42932,
   "source": "models.dev"
  },
  "modelsdev:edenai/ministral-3b-2512": {
@@ -23637,9 +23709,9 @@
   "context": 262144,
   "expires": null,
   "id": "edenai/qwen3-coder-next",
-  "in_price": 0.16131,
+  "in_price": 0.160995,
   "name": "Qwen3 Coder Next",
-  "out_price": 0.86032,
+  "out_price": 0.85864,
   "source": "models.dev"
  },
  "modelsdev:edenai/qwen3-max": {
@@ -23907,9 +23979,9 @@
   "context": 1048576,
   "expires": null,
   "id": "edenai/~deepseek-flash-latest",
-  "in_price": 0.045,
-  "name": "DeepSeek Flash Latest (DeepSeek V4.1 Flash 1017)",
-  "out_price": 0.27,
+  "in_price": 0.098,
+  "name": "DeepSeek Flash Latest (DeepSeek V4.1 Flash 1214)",
+  "out_price": 0.294,
   "source": "models.dev"
  },
  "modelsdev:edenai/~deepseek-pro-latest": {
@@ -23930,6 +24002,15 @@
   "out_price": 0.18,
   "source": "models.dev"
  },
+ "modelsdev:edenai/~gemini-carbon-latest": {
+  "context": 1048576,
+  "expires": null,
+  "id": "edenai/~gemini-carbon-latest",
+  "in_price": 4,
+  "name": "Gemini Carbon Latest (Gemini 4 Carbon)",
+  "out_price": 20,
+  "source": "models.dev"
+ },
  "modelsdev:edenai/~gemini-flash-latest": {
   "context": 1048576,
   "expires": null,
@@ -23937,6 +24018,24 @@
   "in_price": 1.5,
   "name": "Gemini Flash Latest (Gemini 4 Hydrogen)",
   "out_price": 7.5,
+  "source": "models.dev"
+ },
+ "modelsdev:edenai/~gemini-hydrogen-latest": {
+  "context": 1048576,
+  "expires": null,
+  "id": "edenai/~gemini-hydrogen-latest",
+  "in_price": 1.5,
+  "name": "Gemini Hydrogen Latest (Gemini 4 Hydrogen)",
+  "out_price": 7.5,
+  "source": "models.dev"
+ },
+ "modelsdev:edenai/~gemini-neon-latest": {
+  "context": 1048576,
+  "expires": null,
+  "id": "edenai/~gemini-neon-latest",
+  "in_price": 3,
+  "name": "Gemini Neon Latest (Gemini 4 Neon)",
+  "out_price": 15,
   "source": "models.dev"
  },
  "modelsdev:edenai/~gemini-pro-latest": {
@@ -23961,18 +24060,18 @@
   "context": 1048576,
   "expires": null,
   "id": "edenai/~glm-latest",
-  "in_price": 0.2,
-  "name": "GLM Latest (GLM-5.3)",
-  "out_price": 0.64,
+  "in_price": 1.3,
+  "name": "GLM Latest (GLM-5.4)",
+  "out_price": 4,
   "source": "models.dev"
  },
  "modelsdev:edenai/~gpt-astra-latest": {
   "context": 1050000,
   "expires": null,
   "id": "edenai/~gpt-astra-latest",
-  "in_price": 10,
-  "name": "GPT Astra Latest (GPT-6 Astra)",
-  "out_price": 50,
+  "in_price": 8,
+  "name": "GPT Astra Latest (GPT-6.3 Astra)",
+  "out_price": 40,
   "source": "models.dev"
  },
  "modelsdev:edenai/~gpt-luna-latest": {
@@ -23998,7 +24097,7 @@
   "expires": null,
   "id": "edenai/~gpt-sol-latest",
   "in_price": 2,
-  "name": "GPT Sol Latest (GPT-6.1 Sol)",
+  "name": "GPT Sol Latest (GPT-6.2 Sol)",
   "out_price": 10,
   "source": "models.dev"
  },
@@ -24027,6 +24126,15 @@
   "in_price": 2.85,
   "name": "Kimi Latest (Kimi K3)",
   "out_price": 14.25,
+  "source": "models.dev"
+ },
+ "modelsdev:edenai/~kimi-pro-latest": {
+  "context": 1048576,
+  "expires": null,
+  "id": "edenai/~kimi-pro-latest",
+  "in_price": 1.837,
+  "name": "Kimi Pro Latest (Kimi K3.1 Pro)",
+  "out_price": 9.611,
   "source": "models.dev"
  },
  "modelsdev:empiriolabs/deepseek-v4-1-flash-1017": {
@@ -25802,6 +25910,15 @@
   "out_price": 0.9,
   "source": "models.dev"
  },
+ "modelsdev:fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot": {
+  "context": 1048576,
+  "expires": null,
+  "id": "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
+  "in_price": 0.075,
+  "name": "DeepSeek V4.1 Flash 1214 Spot",
+  "out_price": 0.3,
+  "source": "models.dev"
+ },
  "modelsdev:fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast": {
   "context": 1048576,
   "expires": null,
@@ -25818,6 +25935,15 @@
   "in_price": 0.1875,
   "name": "DeepSeek V4.1 Flash 1214 (US)",
   "out_price": 0.75,
+  "source": "models.dev"
+ },
+ "modelsdev:fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot": {
+  "context": 1048576,
+  "expires": null,
+  "id": "fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-us-spot",
+  "in_price": 0.09375,
+  "name": "DeepSeek V4.1 Flash 1214 Spot (US)",
+  "out_price": 0.375,
   "source": "models.dev"
  },
  "modelsdev:fireworks-ai/accounts/fireworks/routers/deepseek-v4p1-flash-spot": {
@@ -26819,15 +26945,6 @@
   "out_price": 70,
   "source": "models.dev"
  },
- "modelsdev:github-copilot/claude-fable-5": {
-  "context": 1000000,
-  "expires": null,
-  "id": "github-copilot/claude-fable-5",
-  "in_price": 10,
-  "name": "Claude Fable 5",
-  "out_price": 50,
-  "source": "models.dev"
- },
  "modelsdev:github-copilot/claude-fable-5.1": {
   "context": 1000000,
   "expires": null,
@@ -26907,24 +27024,6 @@
   "in_price": 2,
   "name": "Claude Sonnet 5.5",
   "out_price": 10,
-  "source": "models.dev"
- },
- "modelsdev:github-copilot/gemini-3.8-flash": {
-  "context": 1000000,
-  "expires": null,
-  "id": "github-copilot/gemini-3.8-flash",
-  "in_price": 0.75,
-  "name": "Gemini 3.8 Flash",
-  "out_price": 3.75,
-  "source": "models.dev"
- },
- "modelsdev:github-copilot/gemini-4-argon": {
-  "context": 1048576,
-  "expires": null,
-  "id": "github-copilot/gemini-4-argon",
-  "in_price": 4,
-  "name": "Gemini 4 Argon",
-  "out_price": 20,
   "source": "models.dev"
  },
  "modelsdev:github-copilot/gemini-4-carbon": {
@@ -27071,15 +27170,6 @@
   "out_price": 6,
   "source": "models.dev"
  },
- "modelsdev:github-copilot/grok-4.6": {
-  "context": 500000,
-  "expires": null,
-  "id": "github-copilot/grok-4.6",
-  "in_price": 2,
-  "name": "Grok 4.6",
-  "out_price": 6,
-  "source": "models.dev"
- },
  "modelsdev:github-copilot/grok-4.7": {
   "context": 500000,
   "expires": null,
@@ -27096,6 +27186,15 @@
   "in_price": 3,
   "name": "Kimi K3",
   "out_price": 15,
+  "source": "models.dev"
+ },
+ "modelsdev:github-copilot/kimi-k3.1-pro": {
+  "context": 1048576,
+  "expires": null,
+  "id": "github-copilot/kimi-k3.1-pro",
+  "in_price": 2,
+  "name": "Kimi K3.1 Pro",
+  "out_price": 10,
   "source": "models.dev"
  },
  "modelsdev:github-copilot/mai-code-1.1-flash": {
@@ -30243,9 +30342,9 @@
   "context": 1048576,
   "expires": null,
   "id": "huggingface/Amazon-FMR/Ergo",
-  "in_price": 0.75,
+  "in_price": 0.78,
   "name": "Ergo 1.0",
-  "out_price": 2.3,
+  "out_price": 2.34,
   "source": "models.dev"
  },
  "modelsdev:huggingface/ByteDance-Seed/UI-TARS-1.5-7B": {
@@ -30558,9 +30657,9 @@
   "context": 262144,
   "expires": null,
   "id": "huggingface/Qwen/Qwen3.5-9B",
-  "in_price": 0.076,
+  "in_price": 0.085,
   "name": "Qwen3.5 9B",
-  "out_price": 0.112,
+  "out_price": 0.125,
   "source": "models.dev"
  },
  "modelsdev:huggingface/Qwen/Qwen3.6-27B": {
@@ -30708,12 +30807,12 @@
   "source": "models.dev"
  },
  "modelsdev:huggingface/deepseek-ai/DeepSeek-V3.2": {
-  "context": 131072,
+  "context": 163840,
   "expires": null,
   "id": "huggingface/deepseek-ai/DeepSeek-V3.2",
-  "in_price": 0.9,
+  "in_price": 0.26,
   "name": "DeepSeek-V3.2",
-  "out_price": 1.6,
+  "out_price": 0.38,
   "source": "models.dev"
  },
  "modelsdev:huggingface/deepseek-ai/DeepSeek-V4-Flash": {
@@ -30749,7 +30848,7 @@
   "id": "huggingface/deepseek-ai/DeepSeek-V4-Pro",
   "in_price": 0.888188,
   "name": "DeepSeek V4 Pro",
-  "out_price": 1.5075,
+  "out_price": 1.5082,
   "source": "models.dev"
  },
  "modelsdev:huggingface/deepseek-ai/DeepSeek-V4-Pro-0813": {
@@ -30837,9 +30936,9 @@
   "context": 262144,
   "expires": null,
   "id": "huggingface/google/gemma-4-26B-A4B-it",
-  "in_price": 0.06,
+  "in_price": 0.08,
   "name": "Gemma 4 26B A4B IT",
-  "out_price": 0.26,
+  "out_price": 0.22,
   "source": "models.dev"
  },
  "modelsdev:huggingface/google/gemma-4-31B-it": {
@@ -30999,9 +31098,9 @@
   "context": 262144,
   "expires": null,
   "id": "huggingface/moonshotai/Kimi-K2.6",
-  "in_price": 0.57,
+  "in_price": 0.65,
   "name": "Kimi-K2.6",
-  "out_price": 2.4,
+  "out_price": 3.41,
   "source": "models.dev"
  },
  "modelsdev:huggingface/moonshotai/Kimi-K2.7-Code": {
@@ -31107,9 +31206,9 @@
   "context": 1048576,
   "expires": null,
   "id": "huggingface/reflection/Beam-1.0-501B-A23B",
-  "in_price": 0.25,
+  "in_price": 0.125,
   "name": "Beam 1.0 501B A23B",
-  "out_price": 1,
+  "out_price": 0.4,
   "source": "models.dev"
  },
  "modelsdev:huggingface/tencent/Hy4": {
@@ -31281,6 +31380,15 @@
   "in_price": 0.2,
   "name": "DeepSeek V4.1 Flash 1017 (Economy)",
   "out_price": 0.6,
+  "source": "models.dev"
+ },
+ "modelsdev:hyper/deepseek-v4.1-flash-1214": {
+  "context": 1000000,
+  "expires": null,
+  "id": "hyper/deepseek-v4.1-flash-1214",
+  "in_price": 0.35,
+  "name": "DeepSeek V4.1 Flash 1214",
+  "out_price": 1.4,
   "source": "models.dev"
  },
  "modelsdev:hyper/ergo-1.0": {
@@ -32124,7 +32232,7 @@
   "context": 262144,
   "expires": null,
   "id": "inceptron/moonshotai/Kimi-K2.6",
-  "in_price": 0.9975,
+  "in_price": 0.84,
   "name": "Kimi K2.6",
   "out_price": 3.5,
   "source": "models.dev"
@@ -34023,9 +34131,9 @@
   "context": 1000000,
   "expires": null,
   "id": "kenari/deepseek-v4-1-flash-1214",
-  "in_price": 0.1806,
+  "in_price": 0.0903,
   "name": "DeepSeek V4.1 Flash 1214",
-  "out_price": 0.3333,
+  "out_price": 0.1667,
   "source": "models.dev"
  },
  "modelsdev:kenari/deepseek-v4-1-flash-1214-fast": {
@@ -34491,18 +34599,9 @@
   "context": 1048576,
   "expires": null,
   "id": "kenari/muse-ember-1-1",
-  "in_price": 0.0417,
+  "in_price": 0.0833,
   "name": "Muse Ember 1.1",
-  "out_price": 0.1528,
-  "source": "models.dev"
- },
- "modelsdev:kenari/muse-ember-1-1:free": {
-  "context": 1048576,
-  "expires": null,
-  "id": "kenari/muse-ember-1-1:free",
-  "in_price": 0,
-  "name": "Muse Ember 1.1",
-  "out_price": 0,
+  "out_price": 0.3056,
   "source": "models.dev"
  },
  "modelsdev:kenari/muse-spark-1-2": {
@@ -35100,12 +35199,12 @@
   "source": "models.dev"
  },
  "modelsdev:kilo/deepseek/deepseek-chat": {
-  "context": 163840,
+  "context": 128000,
   "expires": null,
   "id": "kilo/deepseek/deepseek-chat",
-  "in_price": 0.32,
+  "in_price": 0.2574,
   "name": "DeepSeek Chat",
-  "out_price": 0.89,
+  "out_price": 1.0287,
   "source": "models.dev"
  },
  "modelsdev:kilo/deepseek/deepseek-chat-v3-0324": {
@@ -35213,16 +35312,16 @@
   "id": "kilo/deepseek/deepseek-v4-pro",
   "in_price": 0.888188,
   "name": "DeepSeek V4 Pro",
-  "out_price": 1.5075,
+  "out_price": 1.5082,
   "source": "models.dev"
  },
  "modelsdev:kilo/deepseek/deepseek-v4-pro-0813": {
   "context": 1048576,
   "expires": null,
   "id": "kilo/deepseek/deepseek-v4-pro-0813",
-  "in_price": 0.55,
+  "in_price": 0.66,
   "name": "DeepSeek V4 Pro 0813",
-  "out_price": 2,
+  "out_price": 1.98,
   "source": "models.dev"
  },
  "modelsdev:kilo/deepseek/deepseek-v4.1-flash": {
@@ -35675,6 +35774,15 @@
   "out_price": 0,
   "source": "models.dev"
  },
+ "modelsdev:kilo/google/lyria-4": {
+  "context": 1048576,
+  "expires": null,
+  "id": "kilo/google/lyria-4",
+  "in_price": 0,
+  "name": "Google: Lyria 4",
+  "out_price": 0,
+  "source": "models.dev"
+ },
  "modelsdev:kilo/gryphe/mythomax-l2-13b": {
   "context": 4096,
   "expires": null,
@@ -35730,12 +35838,12 @@
   "source": "models.dev"
  },
  "modelsdev:kilo/inclusionai/ling-3.0-flash-vl": {
-  "context": 131072,
+  "context": 256000,
   "expires": null,
   "id": "kilo/inclusionai/ling-3.0-flash-vl",
-  "in_price": 0.06,
+  "in_price": 0.075,
   "name": "inclusionAI: Ling 3.0 Flash VL",
-  "out_price": 0.18,
+  "out_price": 0.22,
   "source": "models.dev"
  },
  "modelsdev:kilo/inclusionai/ling-3.1-flash": {
@@ -35967,18 +36075,9 @@
   "context": 1048576,
   "expires": null,
   "id": "kilo/meta/muse-ember-1.1",
-  "in_price": 0,
+  "in_price": 0.07,
   "name": "Meta: Muse Ember 1.1",
-  "out_price": 0,
-  "source": "models.dev"
- },
- "modelsdev:kilo/meta/muse-ember-1.1:free": {
-  "context": 1048576,
-  "expires": null,
-  "id": "kilo/meta/muse-ember-1.1:free",
-  "in_price": 0,
-  "name": "Meta: Muse Ember 1.1 (free)",
-  "out_price": 0,
+  "out_price": 0.35,
   "source": "models.dev"
  },
  "modelsdev:kilo/meta/muse-glimmer-30b": {
@@ -36903,9 +37002,9 @@
   "context": 1050000,
   "expires": null,
   "id": "kilo/openai/gpt-5.6-sol-fast",
-  "in_price": 8,
+  "in_price": 10,
   "name": "OpenAI: GPT 5.6 Sol (Fast)",
-  "out_price": 40,
+  "out_price": 60,
   "source": "models.dev"
  },
  "modelsdev:kilo/openai/gpt-5.6-sol-pro": {
@@ -37394,6 +37493,24 @@
   "out_price": 30,
   "source": "models.dev"
  },
+ "modelsdev:kilo/quiverai/arrow-2.5": {
+  "context": 131072,
+  "expires": null,
+  "id": "kilo/quiverai/arrow-2.5",
+  "in_price": 0,
+  "name": "Arrow 2.5",
+  "out_price": 0,
+  "source": "models.dev"
+ },
+ "modelsdev:kilo/quiverai/arrow-2.5-telos": {
+  "context": 131072,
+  "expires": null,
+  "id": "kilo/quiverai/arrow-2.5-telos",
+  "in_price": 6,
+  "name": "Arrow 2.5 Telos",
+  "out_price": 30,
+  "source": "models.dev"
+ },
  "modelsdev:kilo/qwen/qwen-2.5-72b-instruct": {
   "context": 32768,
   "expires": null,
@@ -37596,9 +37713,9 @@
   "context": 262144,
   "expires": null,
   "id": "kilo/qwen/qwen3.5-9b",
-  "in_price": 0.0425,
+  "in_price": 0.04,
   "name": "Qwen3.5 9B",
-  "out_price": 0.0625,
+  "out_price": 0.059,
   "source": "models.dev"
  },
  "modelsdev:kilo/qwen/qwen3.5-flash": {
@@ -37754,6 +37871,15 @@
   "out_price": 0.47,
   "source": "models.dev"
  },
+ "modelsdev:kilo/qwen/qwen3.8-flash-next": {
+  "context": 262144,
+  "expires": null,
+  "id": "kilo/qwen/qwen3.8-flash-next",
+  "in_price": 0.15,
+  "name": "Qwen: Qwen3.8 Flash Next",
+  "out_price": 0.5,
+  "source": "models.dev"
+ },
  "modelsdev:kilo/qwen/qwen3.8-max": {
   "context": 1000000,
   "expires": null,
@@ -37848,9 +37974,9 @@
   "context": 1048576,
   "expires": null,
   "id": "kilo/reflection/beam-1.0-501b-a23b",
-  "in_price": 0.25,
+  "in_price": 0.125,
   "name": "Reflection: Beam 1.0 501B A23B",
-  "out_price": 1,
+  "out_price": 0.4,
   "source": "models.dev"
  },
  "modelsdev:kilo/rekaai/reka-edge": {
@@ -37988,6 +38114,15 @@
   "out_price": 0,
   "source": "models.dev"
  },
+ "modelsdev:kilo/scaledown/toolcall-fast:free": {
+  "context": 100000,
+  "expires": null,
+  "id": "kilo/scaledown/toolcall-fast:free",
+  "in_price": 0,
+  "name": "ScaleDown: Toolcall Fast (free)",
+  "out_price": 0,
+  "source": "models.dev"
+ },
  "modelsdev:kilo/scaledown/toolcall:free": {
   "context": 1000000,
   "expires": null,
@@ -38016,7 +38151,7 @@
   "source": "models.dev"
  },
  "modelsdev:kilo/stepfun/step-5": {
-  "context": 1000000,
+  "context": 1048576,
   "expires": null,
   "id": "kilo/stepfun/step-5",
   "in_price": 1,
@@ -38640,9 +38775,9 @@
   "context": 1048576,
   "expires": null,
   "id": "kilo/~deepseek/deepseek-pro-latest",
-  "in_price": 0.55,
+  "in_price": 0.66,
   "name": "DeepSeek: DeepSeek Pro Latest",
-  "out_price": 2,
+  "out_price": 1.98,
   "source": "models.dev"
  },
  "modelsdev:kilo/~deepseek/deepseek-v4-flash-latest": {
@@ -38831,6 +38966,15 @@
   "id": "kimchi/deepseek-v4.1-flash-1017",
   "in_price": 0.3,
   "name": "DeepSeek-V4.1-Flash-1017",
+  "out_price": 1.2,
+  "source": "models.dev"
+ },
+ "modelsdev:kimchi/deepseek-v4.1-flash-1214": {
+  "context": 1000000,
+  "expires": null,
+  "id": "kimchi/deepseek-v4.1-flash-1214",
+  "in_price": 0.3,
+  "name": "DeepSeek-V4.1-Flash-1214",
   "out_price": 1.2,
   "source": "models.dev"
  },
@@ -39776,6 +39920,15 @@
   "id": "llmgateway-providers/alibaba/deepseek-v4.1-flash-1017",
   "in_price": 0.3,
   "name": "DeepSeek V4.1 Flash 1017 (Alibaba Cloud)",
+  "out_price": 1.2,
+  "source": "models.dev"
+ },
+ "modelsdev:llmgateway-providers/alibaba/deepseek-v4.1-flash-1214": {
+  "context": 1000000,
+  "expires": null,
+  "id": "llmgateway-providers/alibaba/deepseek-v4.1-flash-1214",
+  "in_price": 0.3,
+  "name": "DeepSeek V4.1 Flash 1214 (Alibaba Cloud)",
   "out_price": 1.2,
   "source": "models.dev"
  },
@@ -41021,15 +41174,6 @@
   "out_price": 1.13,
   "source": "models.dev"
  },
- "modelsdev:llmgateway-providers/baidu/deepseek-v4.1-flash-latest": {
-  "context": 1048576,
-  "expires": null,
-  "id": "llmgateway-providers/baidu/deepseek-v4.1-flash-latest",
-  "in_price": 0.28,
-  "name": "deepseek-v4.1-flash-latest (Baidu)",
-  "out_price": 1.13,
-  "source": "models.dev"
- },
  "modelsdev:llmgateway-providers/baidu/ernie-5.5-flash-preview": {
   "context": 1048576,
   "expires": null,
@@ -41160,45 +41304,36 @@
   "context": 1000000,
   "expires": null,
   "id": "llmgateway-providers/canopywave/deepseek-v4-flash-0731",
-  "in_price": 0.374,
+  "in_price": 0.3,
   "name": "deepseek-v4-flash-0731 (CanopyWave)",
-  "out_price": 1.122,
+  "out_price": 0.9,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/canopywave/deepseek-v4-pro-0813": {
   "context": 1000000,
   "expires": null,
   "id": "llmgateway-providers/canopywave/deepseek-v4-pro-0813",
-  "in_price": 1.32,
+  "in_price": 0.53,
   "name": "deepseek-v4-pro-0813 (CanopyWave)",
-  "out_price": 3.96,
+  "out_price": 1.59,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/canopywave/deepseek-v4.1-flash-1017": {
   "context": 1000000,
   "expires": null,
   "id": "llmgateway-providers/canopywave/deepseek-v4.1-flash-1017",
-  "in_price": 0.15,
+  "in_price": 0.09,
   "name": "DeepSeek V4.1 Flash 1017 (CanopyWave)",
-  "out_price": 0.6,
-  "source": "models.dev"
- },
- "modelsdev:llmgateway-providers/canopywave/deepseek-v4.1-flash-latest": {
-  "context": 1000000,
-  "expires": null,
-  "id": "llmgateway-providers/canopywave/deepseek-v4.1-flash-latest",
-  "in_price": 0.15,
-  "name": "DeepSeek V4.1 Flash Latest (CanopyWave)",
-  "out_price": 0.6,
+  "out_price": 0.35,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/canopywave/glm-5.2": {
   "context": 200000,
   "expires": null,
   "id": "llmgateway-providers/canopywave/glm-5.2",
-  "in_price": 0.84,
+  "in_price": 0.55,
   "name": "GLM-5.2 (CanopyWave)",
-  "out_price": 2.64,
+  "out_price": 1.93,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/canopywave/glm-5.3": {
@@ -41214,36 +41349,36 @@
   "context": 1000000,
   "expires": null,
   "id": "llmgateway-providers/canopywave/glm-5.3-flash",
-  "in_price": 0.15,
+  "in_price": 0.05,
   "name": "GLM-5.3 Flash (CanopyWave)",
-  "out_price": 0.5,
+  "out_price": 0.2,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/canopywave/kimi-k2.7-code": {
   "context": 262144,
   "expires": null,
   "id": "llmgateway-providers/canopywave/kimi-k2.7-code",
-  "in_price": 0.8075,
+  "in_price": 0.63,
   "name": "Kimi K2.7 Code (CanopyWave)",
-  "out_price": 3.4,
+  "out_price": 2.6,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/canopywave/kimi-k3": {
   "context": 1048576,
   "expires": null,
   "id": "llmgateway-providers/canopywave/kimi-k3",
-  "in_price": 2.7,
+  "in_price": 2.4,
   "name": "Kimi K3 (CanopyWave)",
-  "out_price": 13.5,
+  "out_price": 12,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/canopywave/kimi-k3.1-pro": {
   "context": 1000000,
   "expires": null,
   "id": "llmgateway-providers/canopywave/kimi-k3.1-pro",
-  "in_price": 1.9,
+  "in_price": 1.8,
   "name": "Kimi K3.1 Pro (CanopyWave)",
-  "out_price": 9.5,
+  "out_price": 9,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/canopywave/minimax-m3.1-flash": {
@@ -41259,9 +41394,9 @@
   "context": 1000000,
   "expires": null,
   "id": "llmgateway-providers/canopywave/qwen3.8-flash",
-  "in_price": 0.15,
+  "in_price": 0.12,
   "name": "Qwen3.8 Flash (CanopyWave)",
-  "out_price": 0.5,
+  "out_price": 0.39,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/cerebras/gpt-oss-120b": {
@@ -41360,7 +41495,7 @@
   "id": "llmgateway-providers/consensusprotocol/deepseek-v4.1-flash-latest",
   "in_price": 0.1,
   "name": "DeepSeek V4.1 Flash Latest (consensusprotocol)",
-  "out_price": 0.3,
+  "out_price": 0.7,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/consensusprotocol/deepseek-v4.1-flash-uncensored": {
@@ -41426,15 +41561,6 @@
   "out_price": 0.285,
   "source": "models.dev"
  },
- "modelsdev:llmgateway-providers/corvex-ai/deepseek-v4.1-flash-latest": {
-  "context": 1048576,
-  "expires": null,
-  "id": "llmgateway-providers/corvex-ai/deepseek-v4.1-flash-latest",
-  "in_price": 0.076,
-  "name": "DeepSeek V4.1 Flash Latest (corvex-ai)",
-  "out_price": 0.285,
-  "source": "models.dev"
- },
  "modelsdev:llmgateway-providers/deepinfra/deepseek-v3.2": {
   "context": 160000,
   "expires": null,
@@ -41495,6 +41621,15 @@
   "id": "llmgateway-providers/deepinfra/deepseek-v4.1-flash-1017",
   "in_price": 0.2,
   "name": "DeepSeek V4.1 Flash 1017 (DeepInfra)",
+  "out_price": 0.6,
+  "source": "models.dev"
+ },
+ "modelsdev:llmgateway-providers/deepinfra/deepseek-v4.1-flash-1214": {
+  "context": 1048576,
+  "expires": null,
+  "id": "llmgateway-providers/deepinfra/deepseek-v4.1-flash-1214",
+  "in_price": 0.2,
+  "name": "DeepSeek V4.1 Flash 1214 (DeepInfra)",
   "out_price": 0.6,
   "source": "models.dev"
  },
@@ -41678,21 +41813,21 @@
   "out_price": 0.6,
   "source": "models.dev"
  },
+ "modelsdev:llmgateway-providers/deepseek/deepseek-v4.1-flash-latest": {
+  "context": 1050000,
+  "expires": null,
+  "id": "llmgateway-providers/deepseek/deepseek-v4.1-flash-latest",
+  "in_price": 0.15,
+  "name": "DeepSeek V4.1 Flash Latest (DeepSeek)",
+  "out_price": 0.6,
+  "source": "models.dev"
+ },
  "modelsdev:llmgateway-providers/entrim/deepseek-v4.1-flash-1017": {
   "context": 1048576,
   "expires": null,
   "id": "llmgateway-providers/entrim/deepseek-v4.1-flash-1017",
   "in_price": 0.138,
   "name": "DeepSeek V4.1 Flash 1017 (entrim)",
-  "out_price": 0.552,
-  "source": "models.dev"
- },
- "modelsdev:llmgateway-providers/entrim/deepseek-v4.1-flash-latest": {
-  "context": 1048576,
-  "expires": null,
-  "id": "llmgateway-providers/entrim/deepseek-v4.1-flash-latest",
-  "in_price": 0.138,
-  "name": "deepseek-v4.1-flash-latest (entrim)",
   "out_price": 0.552,
   "source": "models.dev"
  },
@@ -41739,15 +41874,6 @@
   "in_price": 1.2,
   "name": "DeepSeek V4.1 Flash 1017 Ultra-fast (Fireworks AI)",
   "out_price": 4.8,
-  "source": "models.dev"
- },
- "modelsdev:llmgateway-providers/fireworks/deepseek-v4.1-flash-latest": {
-  "context": 1048576,
-  "expires": null,
-  "id": "llmgateway-providers/fireworks/deepseek-v4.1-flash-latest",
-  "in_price": 0.3,
-  "name": "DeepSeek V4.1 Flash Latest (Fireworks AI)",
-  "out_price": 1.2,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/fireworks/glm-5.3": {
@@ -41880,9 +42006,9 @@
   "context": 1048576,
   "expires": null,
   "id": "llmgateway-providers/flexai/deepseek-v4.1-flash-latest",
-  "in_price": 0.04365,
+  "in_price": 0.08536,
   "name": "deepseek-v4.1-flash-latest (flexai)",
-  "out_price": 0.2619,
+  "out_price": 0.67706,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/flexai/ergo-1.0": {
@@ -42291,12 +42417,12 @@
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/inference.net/deepseek-v4.1-flash-latest": {
-  "context": 262144,
+  "context": 1040000,
   "expires": null,
   "id": "llmgateway-providers/inference.net/deepseek-v4.1-flash-latest",
-  "in_price": 0.3,
+  "in_price": 0.088,
   "name": "deepseek-v4.1-flash-latest (Inference.net)",
-  "out_price": 1,
+  "out_price": 0.698,
   "source": "models.dev"
  },
  "modelsdev:llmgateway-providers/inference.net/ergo-1.0": {
@@ -42524,15 +42650,6 @@
   "out_price": 1.2,
   "source": "models.dev"
  },
- "modelsdev:llmgateway-providers/mistral/deepseek-v4.1-flash-latest": {
-  "context": 1048576,
-  "expires": null,
-  "id": "llmgateway-providers/mistral/deepseek-v4.1-flash-latest",
-  "in_price": 0.3,
-  "name": "DeepSeek V4.1 Flash Latest (Mistral AI)",
-  "out_price": 1.2,
-  "source": "models.dev"
- },
  "modelsdev:llmgateway-providers/mistral/devstral-2512": {
   "context": 262144,
   "expires": null,
@@ -42749,15 +42866,6 @@
   "out_price": 1.2,
   "source": "models.dev"
  },
- "modelsdev:llmgateway-providers/morph/deepseek-v4.1-flash-latest": {
-  "context": 1048576,
-  "expires": null,
-  "id": "llmgateway-providers/morph/deepseek-v4.1-flash-latest",
-  "in_price": 0.12,
-  "name": "DeepSeek V4.1 Flash Latest (morph)",
-  "out_price": 0.8,
-  "source": "models.dev"
- },
  "modelsdev:llmgateway-providers/morph/ergo-1.0": {
   "context": 1048576,
   "expires": null,
@@ -42863,15 +42971,6 @@
   "id": "llmgateway-providers/novita/deepseek-v4.1-flash-1017",
   "in_price": 0.3,
   "name": "DeepSeek V4.1 Flash 1017 (NovitaAI)",
-  "out_price": 1.2,
-  "source": "models.dev"
- },
- "modelsdev:llmgateway-providers/novita/deepseek-v4.1-flash-latest": {
-  "context": 1048576,
-  "expires": null,
-  "id": "llmgateway-providers/novita/deepseek-v4.1-flash-latest",
-  "in_price": 0.3,
-  "name": "deepseek-v4.1-flash-latest (NovitaAI)",
   "out_price": 1.2,
   "source": "models.dev"
  },
@@ -43343,15 +43442,6 @@
   "out_price": 0.6,
   "source": "models.dev"
  },
- "modelsdev:llmgateway-providers/reka-ai/deepseek-v4.1-flash-latest": {
-  "context": 1048576,
-  "expires": null,
-  "id": "llmgateway-providers/reka-ai/deepseek-v4.1-flash-latest",
-  "in_price": 0.15,
-  "name": "DeepSeek V4.1 Flash Latest (reka-ai)",
-  "out_price": 0.6,
-  "source": "models.dev"
- },
  "modelsdev:llmgateway-providers/reka-ai/ergo-1.0": {
   "context": 1048576,
   "expires": null,
@@ -43478,15 +43568,6 @@
   "out_price": 0.6,
   "source": "models.dev"
  },
- "modelsdev:llmgateway-providers/runware/deepseek-v4.1-flash-latest": {
-  "context": 1048576,
-  "expires": null,
-  "id": "llmgateway-providers/runware/deepseek-v4.1-flash-latest",
-  "in_price": 0.15,
-  "name": "deepseek-v4.1-flash-latest (runware)",
-  "out_price": 0.6,
-  "source": "models.dev"
- },
  "modelsdev:llmgateway-providers/runware/gemma-4-31b-it": {
   "context": 262144,
   "expires": null,
@@ -43586,15 +43667,6 @@
   "out_price": 0.8,
   "source": "models.dev"
  },
- "modelsdev:llmgateway-providers/sciforium/deepseek-v4.1-flash-latest": {
-  "context": 1048576,
-  "expires": null,
-  "id": "llmgateway-providers/sciforium/deepseek-v4.1-flash-latest",
-  "in_price": 0.2,
-  "name": "deepseek-v4.1-flash-latest (sciforium)",
-  "out_price": 0.8,
-  "source": "models.dev"
- },
  "modelsdev:llmgateway-providers/scx-ai-gp/deepseek-v4.1-flash": {
   "context": 1000000,
   "expires": null,
@@ -43610,15 +43682,6 @@
   "id": "llmgateway-providers/scx-ai-gp/deepseek-v4.1-flash-1017",
   "in_price": 0.135,
   "name": "DeepSeek V4.1 Flash 1017 (scx-ai-gp)",
-  "out_price": 0.54,
-  "source": "models.dev"
- },
- "modelsdev:llmgateway-providers/scx-ai-gp/deepseek-v4.1-flash-latest": {
-  "context": 1050000,
-  "expires": null,
-  "id": "llmgateway-providers/scx-ai-gp/deepseek-v4.1-flash-latest",
-  "in_price": 0.135,
-  "name": "deepseek-v4.1-flash-latest (scx-ai-gp)",
   "out_price": 0.54,
   "source": "models.dev"
  },
@@ -43781,15 +43844,6 @@
   "id": "llmgateway-providers/tencent/deepseek-v4.1-flash-1017",
   "in_price": 0.15,
   "name": "DeepSeek V4.1 Flash 1017 (Tencent Cloud)",
-  "out_price": 0.6,
-  "source": "models.dev"
- },
- "modelsdev:llmgateway-providers/tencent/deepseek-v4.1-flash-latest": {
-  "context": 1000000,
-  "expires": null,
-  "id": "llmgateway-providers/tencent/deepseek-v4.1-flash-latest",
-  "in_price": 0.15,
-  "name": "deepseek-v4.1-flash-latest (Tencent Cloud)",
   "out_price": 0.6,
   "source": "models.dev"
  },
@@ -44027,15 +44081,6 @@
   "out_price": 1.2,
   "source": "models.dev"
  },
- "modelsdev:llmgateway-providers/together-ai/deepseek-v4.1-flash-latest": {
-  "context": 1048576,
-  "expires": null,
-  "id": "llmgateway-providers/together-ai/deepseek-v4.1-flash-latest",
-  "in_price": 0.3,
-  "name": "deepseek-v4.1-flash-latest (Together AI)",
-  "out_price": 1.2,
-  "source": "models.dev"
- },
  "modelsdev:llmgateway-providers/together-ai/glm-4.7": {
   "context": 202752,
   "expires": null,
@@ -44249,15 +44294,6 @@
   "id": "llmgateway-providers/vertex-openai/deepseek-v4.1-flash-1017",
   "in_price": 0.3,
   "name": "DeepSeek V4.1 Flash 1017 (Vertex AI (OpenAI-compatible))",
-  "out_price": 1.2,
-  "source": "models.dev"
- },
- "modelsdev:llmgateway-providers/vertex-openai/deepseek-v4.1-flash-latest": {
-  "context": 1048576,
-  "expires": null,
-  "id": "llmgateway-providers/vertex-openai/deepseek-v4.1-flash-latest",
-  "in_price": 0.3,
-  "name": "DeepSeek V4.1 Flash Latest (Vertex AI (OpenAI-compatible))",
   "out_price": 1.2,
   "source": "models.dev"
  },
@@ -44787,9 +44823,9 @@
   "context": 1000000,
   "expires": null,
   "id": "llmgateway/deepseek-v4-pro-0813",
-  "in_price": 1.32,
+  "in_price": 0.53,
   "name": "deepseek-v4-pro-0813",
-  "out_price": 3.96,
+  "out_price": 1.59,
   "source": "models.dev"
  },
  "modelsdev:llmgateway/deepseek-v4.1-flash": {
@@ -44850,9 +44886,9 @@
   "context": 1050000,
   "expires": null,
   "id": "llmgateway/deepseek-v4.1-flash-latest",
-  "in_price": 0.04365,
+  "in_price": 0.15,
   "name": "deepseek-v4.1-flash-latest",
-  "out_price": 0.2619,
+  "out_price": 0.6,
   "source": "models.dev"
  },
  "modelsdev:llmgateway/deepseek-v4.1-flash-uncensored": {
@@ -45192,9 +45228,9 @@
   "context": 1048576,
   "expires": null,
   "id": "llmgateway/glm-5.2",
-  "in_price": 0.605,
+  "in_price": 0.55,
   "name": "GLM-5.2",
-  "out_price": 2.123,
+  "out_price": 1.93,
   "source": "models.dev"
  },
  "modelsdev:llmgateway/glm-5.2-fast": {
@@ -45228,7 +45264,7 @@
   "context": 1048576,
   "expires": null,
   "id": "llmgateway/glm-5.3-flash",
-  "in_price": 0.08,
+  "in_price": 0.05,
   "name": "GLM-5.3-Flash",
   "out_price": 0.2,
   "source": "models.dev"
@@ -45804,9 +45840,9 @@
   "context": 262144,
   "expires": null,
   "id": "llmgateway/kimi-k2.7-code",
-  "in_price": 0.737,
+  "in_price": 0.63,
   "name": "Kimi K2.7 Code",
-  "out_price": 3.08,
+  "out_price": 2.6,
   "source": "models.dev"
  },
  "modelsdev:llmgateway/kimi-k2.7-code-highspeed": {
@@ -45831,9 +45867,9 @@
   "context": 1048576,
   "expires": null,
   "id": "llmgateway/kimi-k3",
-  "in_price": 2.7,
+  "in_price": 2.4,
   "name": "Kimi K3",
-  "out_price": 13.5,
+  "out_price": 12,
   "source": "models.dev"
  },
  "modelsdev:llmgateway/kimi-k3-fast": {
@@ -45849,9 +45885,9 @@
   "context": 1048576,
   "expires": null,
   "id": "llmgateway/kimi-k3.1-pro",
-  "in_price": 1.9,
+  "in_price": 1.8,
   "name": "Kimi K3.1 Pro",
-  "out_price": 9.5,
+  "out_price": 9,
   "source": "models.dev"
  },
  "modelsdev:llmgateway/kimi-k3.1-pro-abliterated": {
@@ -46443,9 +46479,9 @@
   "context": 1000000,
   "expires": null,
   "id": "llmgateway/qwen3.8-flash",
-  "in_price": 0.15,
+  "in_price": 0.12,
   "name": "Qwen3.8 Flash",
-  "out_price": 0.47,
+  "out_price": 0.39,
   "source": "models.dev"
  },
  "modelsdev:llmgateway/qwen3.8-max": {
@@ -47663,6 +47699,15 @@
   "out_price": 1.338,
   "source": "models.dev"
  },
+ "modelsdev:melious/deepseek-v4.1-flash-1214": {
+  "context": 1000000,
+  "expires": null,
+  "id": "melious/deepseek-v4.1-flash-1214",
+  "in_price": 0.32199,
+  "name": "DeepSeek V4.1 Flash 1214",
+  "out_price": 1.28796,
+  "source": "models.dev"
+ },
  "modelsdev:melious/glm-5.3": {
   "context": 1000000,
   "expires": null,
@@ -48101,6 +48146,15 @@
   "id": "merge-gateway/deepseek/deepseek-v4.1-flash-1017",
   "in_price": 0.15,
   "name": "DeepSeek V4.1 Flash 1017",
+  "out_price": 0.6,
+  "source": "models.dev"
+ },
+ "modelsdev:merge-gateway/deepseek/deepseek-v4.1-flash-1214": {
+  "context": 1048576,
+  "expires": null,
+  "id": "merge-gateway/deepseek/deepseek-v4.1-flash-1214",
+  "in_price": 0.15,
+  "name": "DeepSeek V4.1 Flash 1214",
   "out_price": 0.6,
   "source": "models.dev"
  },
@@ -49778,6 +49832,15 @@
   "out_price": 20,
   "source": "models.dev"
  },
+ "modelsdev:minimax-cn-coding-plan/DeepSeek-Flash": {
+  "context": 1000000,
+  "expires": null,
+  "id": "minimax-cn-coding-plan/DeepSeek-Flash",
+  "in_price": 0,
+  "name": "DeepSeek V4.1 Flash 1214",
+  "out_price": 0,
+  "source": "models.dev"
+ },
  "modelsdev:minimax-cn-coding-plan/MiniMax-M2": {
   "context": 204800,
   "expires": null,
@@ -49965,6 +50028,15 @@
   "in_price": 1.4981,
   "name": "MiniMax-M4-Highspeed",
   "out_price": 5.9925,
+  "source": "models.dev"
+ },
+ "modelsdev:minimax-coding-plan/DeepSeek-Flash": {
+  "context": 1000000,
+  "expires": null,
+  "id": "minimax-coding-plan/DeepSeek-Flash",
+  "in_price": 0,
+  "name": "DeepSeek V4.1 Flash 1214",
+  "out_price": 0,
   "source": "models.dev"
  },
  "modelsdev:minimax-coding-plan/MiniMax-M2": {
@@ -52595,6 +52667,24 @@
   "out_price": 0.594,
   "source": "models.dev"
  },
+ "modelsdev:nano-gpt/dealignai/deepseek-v4.1-flash-1214-uncensored": {
+  "context": 262144,
+  "expires": null,
+  "id": "nano-gpt/dealignai/deepseek-v4.1-flash-1214-uncensored",
+  "in_price": 0.15,
+  "name": "DeepSeek V4.1 Flash 1214 Uncensored (DealignAI)",
+  "out_price": 0.6,
+  "source": "models.dev"
+ },
+ "modelsdev:nano-gpt/dealignai/deepseek-v4.1-flash-1214-uncensored:thinking": {
+  "context": 262144,
+  "expires": null,
+  "id": "nano-gpt/dealignai/deepseek-v4.1-flash-1214-uncensored:thinking",
+  "in_price": 0.15,
+  "name": "DeepSeek V4.1 Flash 1214 Uncensored (DealignAI) Thinking",
+  "out_price": 0.6,
+  "source": "models.dev"
+ },
  "modelsdev:nano-gpt/dealignai/qwen4-35b-a3b-abliterated": {
   "context": 262144,
   "expires": null,
@@ -52761,7 +52851,7 @@
   "context": 1048576,
   "expires": null,
   "id": "nano-gpt/deepseek/deepseek-v4-flash-latest",
-  "in_price": 0.1,
+  "in_price": 0.15,
   "name": "DeepSeek V4 Flash Latest",
   "out_price": 0.6,
   "source": "models.dev"
@@ -53430,6 +53520,15 @@
   "in_price": 0.3,
   "name": "Gemini Flash Lite Latest",
   "out_price": 2.5,
+  "source": "models.dev"
+ },
+ "modelsdev:nano-gpt/google/gemini-nano-banana-3": {
+  "context": 65536,
+  "expires": null,
+  "id": "nano-gpt/google/gemini-nano-banana-3",
+  "in_price": 1.5,
+  "name": "Nano Banana 3",
+  "out_price": 7.5,
   "source": "models.dev"
  },
  "modelsdev:nano-gpt/google/gemini-pro-latest": {
@@ -57221,15 +57320,6 @@
   "out_price": 1.6,
   "source": "models.dev"
  },
- "modelsdev:nearai/openai/gpt-5-nano": {
-  "context": 400000,
-  "expires": null,
-  "id": "nearai/openai/gpt-5-nano",
-  "in_price": 0.05,
-  "name": "GPT-5 Nano",
-  "out_price": 0.4,
-  "source": "models.dev"
- },
  "modelsdev:nearai/openai/gpt-5.1": {
   "context": 400000,
   "expires": null,
@@ -59138,6 +59228,15 @@
   "out_price": 1.25,
   "source": "models.dev"
  },
+ "modelsdev:novita-ai/zai-org/glm-5.4": {
+  "context": 1048576,
+  "expires": null,
+  "id": "novita-ai/zai-org/glm-5.4",
+  "in_price": 1.4,
+  "name": "GLM-5.4",
+  "out_price": 4.4,
+  "source": "models.dev"
+ },
  "modelsdev:nvidia/black-forest-labs/flux.1-dev": {
   "context": 0,
   "expires": null,
@@ -59189,15 +59288,6 @@
   "id": "nvidia/minimaxai/minimax-m3.1-flash",
   "in_price": 0,
   "name": "MiniMax-M3.1-Flash",
-  "out_price": 0,
-  "source": "models.dev"
- },
- "modelsdev:nvidia/mistralai/mistral-large-4-1t-a52b": {
-  "context": 262144,
-  "expires": null,
-  "id": "nvidia/mistralai/mistral-large-4-1t-a52b",
-  "in_price": 0,
-  "name": "Mistral Large 4",
   "out_price": 0,
   "source": "models.dev"
  },
@@ -59502,9 +59592,9 @@
   "context": 1000000,
   "expires": null,
   "id": "obscurify/anthropic/claude-sonnet-5.5",
-  "in_price": 2.6,
+  "in_price": 2.34,
   "name": "Claude Sonnet 5.5",
-  "out_price": 13,
+  "out_price": 11.7,
   "source": "models.dev"
  },
  "modelsdev:obscurify/deepseek/deepseek-v4-flash": {
@@ -59547,9 +59637,9 @@
   "context": 1000000,
   "expires": null,
   "id": "obscurify/minimax/minimax-m3.1-flash",
-  "in_price": 0.170625,
+  "in_price": 0.156,
   "name": "MiniMax-M3.1-Flash",
-  "out_price": 0.6825,
+  "out_price": 0.676,
   "source": "models.dev"
  },
  "modelsdev:obscurify/moonshotai/kimi-k2-0905": {
@@ -61370,6 +61460,15 @@
   "out_price": 0.6,
   "source": "models.dev"
  },
+ "modelsdev:opencode-go/deepseek-v4.1-flash-fast": {
+  "context": 1000000,
+  "expires": null,
+  "id": "opencode-go/deepseek-v4.1-flash-fast",
+  "in_price": 0.3,
+  "name": "DeepSeek V4.1 Flash 1214 Fast",
+  "out_price": 1.2,
+  "source": "models.dev"
+ },
  "modelsdev:opencode-go/gemini-4-argon": {
   "context": 1048576,
   "expires": null,
@@ -61638,6 +61737,15 @@
   "in_price": 0.8,
   "name": "MiniMax M4",
   "out_price": 3.1,
+  "source": "models.dev"
+ },
+ "modelsdev:opencode-go/muse-ember-1.1": {
+  "context": 1048576,
+  "expires": null,
+  "id": "opencode-go/muse-ember-1.1",
+  "in_price": 0.07,
+  "name": "Muse Ember 1.1",
+  "out_price": 0.35,
   "source": "models.dev"
  },
  "modelsdev:opencode-go/muse-ember-1.1-free": {
@@ -63534,9 +63642,9 @@
   "context": 163840,
   "expires": null,
   "id": "openrouter/deepseek/deepseek-chat",
-  "in_price": 0.32,
+  "in_price": 0.2574,
   "name": "DeepSeek Chat",
-  "out_price": 0.89,
+  "out_price": 1.0287,
   "source": "models.dev"
  },
  "modelsdev:openrouter/deepseek/deepseek-chat-v3-0324": {
@@ -63626,16 +63734,16 @@
   "id": "openrouter/deepseek/deepseek-v4-pro",
   "in_price": 0.888188,
   "name": "DeepSeek V4 Pro",
-  "out_price": 1.5075,
+  "out_price": 1.5082,
   "source": "models.dev"
  },
  "modelsdev:openrouter/deepseek/deepseek-v4-pro-0813": {
   "context": 1048576,
   "expires": null,
   "id": "openrouter/deepseek/deepseek-v4-pro-0813",
-  "in_price": 0.55,
+  "in_price": 0.66,
   "name": "DeepSeek V4 Pro 0813",
-  "out_price": 2,
+  "out_price": 1.98,
   "source": "models.dev"
  },
  "modelsdev:openrouter/deepseek/deepseek-v4.1-flash": {
@@ -63651,9 +63759,9 @@
   "context": 1048576,
   "expires": null,
   "id": "openrouter/deepseek/deepseek-v4.1-flash-1017",
-  "in_price": 0.036,
+  "in_price": 0.045,
   "name": "DeepSeek V4.1 Flash 1017",
-  "out_price": 0.5,
+  "out_price": 0.25,
   "source": "models.dev"
  },
  "modelsdev:openrouter/deepseek/deepseek-v4.1-flash-1017:tee": {
@@ -64034,6 +64142,15 @@
   "out_price": 0,
   "source": "models.dev"
  },
+ "modelsdev:openrouter/google/lyria-4": {
+  "context": 1048576,
+  "expires": null,
+  "id": "openrouter/google/lyria-4",
+  "in_price": 0,
+  "name": "Lyria 4",
+  "out_price": 0,
+  "source": "models.dev"
+ },
  "modelsdev:openrouter/gryphe/mythomax-l2-13b": {
   "context": 4096,
   "expires": null,
@@ -64059,15 +64176,6 @@
   "in_price": 0.021,
   "name": "Ling 3.0 Flash",
   "out_price": 0.063,
-  "source": "models.dev"
- },
- "modelsdev:openrouter/inclusionai/ling-3.0-flash-vl": {
-  "context": 131072,
-  "expires": null,
-  "id": "openrouter/inclusionai/ling-3.0-flash-vl",
-  "in_price": 0.06,
-  "name": "Ling 3.0 Flash VL",
-  "out_price": 0.18,
   "source": "models.dev"
  },
  "modelsdev:openrouter/inclusionai/ling-3.1-flash": {
@@ -64232,13 +64340,13 @@
   "out_price": 0.5,
   "source": "models.dev"
  },
- "modelsdev:openrouter/meta/muse-ember-1.1:free": {
+ "modelsdev:openrouter/meta/muse-ember-1.1": {
   "context": 1048576,
   "expires": null,
-  "id": "openrouter/meta/muse-ember-1.1:free",
-  "in_price": 0,
-  "name": "Muse Ember 1.1 (free)",
-  "out_price": 0,
+  "id": "openrouter/meta/muse-ember-1.1",
+  "in_price": 0.07,
+  "name": "Muse Ember 1.1",
+  "out_price": 0.35,
   "source": "models.dev"
  },
  "modelsdev:openrouter/meta/muse-glimmer-30b": {
@@ -65451,9 +65559,9 @@
   "context": 262144,
   "expires": null,
   "id": "openrouter/qwen/qwen3.5-35b-a3b",
-  "in_price": 0.14,
+  "in_price": 0.065,
   "name": "Qwen3.5 35B-A3B",
-  "out_price": 1,
+  "out_price": 0.75,
   "source": "models.dev"
  },
  "modelsdev:openrouter/qwen/qwen3.5-397b-a17b": {
@@ -65469,9 +65577,9 @@
   "context": 262144,
   "expires": null,
   "id": "openrouter/qwen/qwen3.5-9b",
-  "in_price": 0.085,
+  "in_price": 0.078,
   "name": "Qwen3.5 9B",
-  "out_price": 0.125,
+  "out_price": 0.114,
   "source": "models.dev"
  },
  "modelsdev:openrouter/qwen/qwen3.5-flash-02-23": {
@@ -65607,6 +65715,15 @@
   "in_price": 0.15,
   "name": "Qwen3.8 Flash",
   "out_price": 0.47,
+  "source": "models.dev"
+ },
+ "modelsdev:openrouter/qwen/qwen3.8-flash-next": {
+  "context": 262144,
+  "expires": null,
+  "id": "openrouter/qwen/qwen3.8-flash-next",
+  "in_price": 0.15,
+  "name": "Qwen3.8 Flash Next",
+  "out_price": 0.5,
   "source": "models.dev"
  },
  "modelsdev:openrouter/qwen/qwen3.8-max-0902": {
@@ -65798,6 +65915,15 @@
   "out_price": 0,
   "source": "models.dev"
  },
+ "modelsdev:openrouter/scaledown/toolcall-fast:free": {
+  "context": 100000,
+  "expires": null,
+  "id": "openrouter/scaledown/toolcall-fast:free",
+  "in_price": 0,
+  "name": "Toolcall Fast (free)",
+  "out_price": 0,
+  "source": "models.dev"
+ },
  "modelsdev:openrouter/scaledown/toolcall:free": {
   "context": 1000000,
   "expires": null,
@@ -65928,9 +66054,9 @@
   "context": 1048576,
   "expires": null,
   "id": "openrouter/thinkingmachines/inkling-2-small",
-  "in_price": 0.3,
+  "in_price": 0.15,
   "name": "Inkling 2 Small",
-  "out_price": 1,
+  "out_price": 0.5,
   "source": "models.dev"
  },
  "modelsdev:openrouter/thinkingmachines/inkling-small": {
@@ -65955,9 +66081,9 @@
   "context": 524288,
   "expires": null,
   "id": "openrouter/upstage/solar-mini-4-5",
-  "in_price": 0.01,
+  "in_price": 0.03,
   "name": "Solar Mini 4.5",
-  "out_price": 0.04,
+  "out_price": 0.12,
   "source": "models.dev"
  },
  "modelsdev:openrouter/upstage/solar-pro-4-contributor": {
@@ -66198,9 +66324,9 @@
   "context": 1048576,
   "expires": null,
   "id": "openrouter/z-ai/glm-5.3-flash",
-  "in_price": 0.042,
+  "in_price": 0.074,
   "name": "GLM-5.3-Flash",
-  "out_price": 0.184,
+  "out_price": 0.24,
   "source": "models.dev"
  },
  "modelsdev:openrouter/z-ai/glm-5.3-flash:tee": {
@@ -66324,9 +66450,9 @@
   "context": 1048576,
   "expires": null,
   "id": "openrouter/~deepseek/deepseek-pro-latest",
-  "in_price": 0.55,
+  "in_price": 0.66,
   "name": "DeepSeek Pro Latest",
-  "out_price": 2,
+  "out_price": 1.98,
   "source": "models.dev"
  },
  "modelsdev:openrouter/~deepseek/deepseek-v4-flash-latest": {
@@ -66459,9 +66585,9 @@
   "context": 1048576,
   "expires": null,
   "id": "openrouter/~z-ai/glm-flash-latest",
-  "in_price": 0.042,
+  "in_price": 0.074,
   "name": "GLM Flash Latest",
-  "out_price": 0.184,
+  "out_price": 0.24,
   "source": "models.dev"
  },
  "modelsdev:openrouter/~z-ai/glm-flash-latest:tee": {
@@ -72890,6 +73016,24 @@
   "out_price": 1.32,
   "source": "models.dev"
  },
+ "modelsdev:requesty/deepseek-v4.1-flash-1214": {
+  "context": 1048576,
+  "expires": null,
+  "id": "requesty/deepseek-v4.1-flash-1214",
+  "in_price": 0.33,
+  "name": "DeepSeek V4.1 Flash 1214",
+  "out_price": 1.32,
+  "source": "models.dev"
+ },
+ "modelsdev:requesty/deepseek-v4.1-flash-1214@eu": {
+  "context": 1048576,
+  "expires": null,
+  "id": "requesty/deepseek-v4.1-flash-1214@eu",
+  "in_price": 0.33,
+  "name": "DeepSeek V4.1 Flash 1214 (EU)",
+  "out_price": 1.32,
+  "source": "models.dev"
+ },
  "modelsdev:requesty/deepseek-v4.1-flash@eu": {
   "context": 1048576,
   "expires": null,
@@ -73826,24 +73970,6 @@
   "out_price": 0.281,
   "source": "models.dev"
  },
- "modelsdev:requesty/inkling": {
-  "context": 65536,
-  "expires": null,
-  "id": "requesty/inkling",
-  "in_price": 1.87,
-  "name": "Inkling",
-  "out_price": 4.68,
-  "source": "models.dev"
- },
- "modelsdev:requesty/inkling-256k": {
-  "context": 262144,
-  "expires": null,
-  "id": "requesty/inkling-256k",
-  "in_price": 1.87,
-  "name": "Inkling 256K",
-  "out_price": 4.68,
-  "source": "models.dev"
- },
  "modelsdev:requesty/kimi-k2.5@eu": {
   "context": 128000,
   "expires": null,
@@ -74390,7 +74516,7 @@
   "id": "respan/deepseek-v4-pro",
   "in_price": 0.888188,
   "name": "DeepSeek V4 Pro",
-  "out_price": 1.5075,
+  "out_price": 1.5082,
   "source": "models.dev"
  },
  "modelsdev:respan/deepseek-v4.1-flash": {
@@ -74433,9 +74559,9 @@
   "context": 1000000,
   "expires": null,
   "id": "respan/glm-5.2",
-  "in_price": 0.59,
+  "in_price": 0.5625,
   "name": "GLM-5.2",
-  "out_price": 1.92,
+  "out_price": 1.8,
   "source": "models.dev"
  },
  "modelsdev:respan/glm-5.3": {
@@ -74814,6 +74940,24 @@
   "in_price": null,
   "name": "Fugu",
   "out_price": null,
+  "source": "models.dev"
+ },
+ "modelsdev:sakana/fugu-max": {
+  "context": 1000000,
+  "expires": null,
+  "id": "sakana/fugu-max",
+  "in_price": 1,
+  "name": "Fugu Max v2",
+  "out_price": 4.5,
+  "source": "models.dev"
+ },
+ "modelsdev:sakana/fugu-max-v2.0": {
+  "context": 1000000,
+  "expires": null,
+  "id": "sakana/fugu-max-v2.0",
+  "in_price": 1,
+  "name": "Fugu Max v2",
+  "out_price": 4.5,
   "source": "models.dev"
  },
  "modelsdev:sakana/fugu-ultra": {
@@ -75441,45 +75585,45 @@
   "context": 1000000,
   "expires": null,
   "id": "saygm/claude-fable-5",
-  "in_price": 8.755,
+  "in_price": 9.27,
   "name": "Claude Fable 5",
-  "out_price": 43.775,
+  "out_price": 46.35,
   "source": "models.dev"
  },
  "modelsdev:saygm/claude-fable-5-1": {
   "context": 1000000,
   "expires": null,
   "id": "saygm/claude-fable-5-1",
-  "in_price": 8.755,
+  "in_price": 9.27,
   "name": "Claude Fable 5.1",
-  "out_price": 43.775,
+  "out_price": 46.35,
   "source": "models.dev"
  },
  "modelsdev:saygm/claude-fable-5-2": {
   "context": 1000000,
   "expires": null,
   "id": "saygm/claude-fable-5-2",
-  "in_price": 7.004,
+  "in_price": 7.416,
   "name": "Claude Fable 5.2",
-  "out_price": 35.02,
+  "out_price": 37.08,
   "source": "models.dev"
  },
  "modelsdev:saygm/claude-haiku-4-5": {
   "context": 200000,
   "expires": null,
   "id": "saygm/claude-haiku-4-5",
-  "in_price": 0.8755,
+  "in_price": 0.824,
   "name": "Claude Haiku 4.5 (latest)",
-  "out_price": 4.3775,
+  "out_price": 4.12,
   "source": "models.dev"
  },
  "modelsdev:saygm/claude-haiku-5-5": {
   "context": 1000000,
   "expires": null,
   "id": "saygm/claude-haiku-5-5",
-  "in_price": 0.08755,
+  "in_price": 0.0824,
   "name": "Claude Haiku 5.5",
-  "out_price": 0.43775,
+  "out_price": 0.412,
   "source": "models.dev"
  },
  "modelsdev:saygm/claude-opus-4-7": {
@@ -75522,18 +75666,18 @@
   "context": 1000000,
   "expires": null,
   "id": "saygm/claude-sonnet-4-6",
-  "in_price": 2.6265,
+  "in_price": 2.472,
   "name": "Claude Sonnet 4.6",
-  "out_price": 13.1325,
+  "out_price": 12.36,
   "source": "models.dev"
  },
  "modelsdev:saygm/claude-sonnet-5": {
   "context": 1000000,
   "expires": null,
   "id": "saygm/claude-sonnet-5",
-  "in_price": 1.751,
+  "in_price": 1.648,
   "name": "Claude Sonnet 5",
-  "out_price": 8.755,
+  "out_price": 8.24,
   "source": "models.dev"
  },
  "modelsdev:saygm/claude-sonnet-5-5": {
@@ -75612,27 +75756,27 @@
   "context": 131072,
   "expires": null,
   "id": "saygm/gemini-3.1-flash-image",
-  "in_price": 0.412,
+  "in_price": 0.2575,
   "name": "Nano Banana 2",
-  "out_price": 2.472,
+  "out_price": 1.545,
   "source": "models.dev"
  },
  "modelsdev:saygm/gemini-3.1-flash-lite": {
   "context": 1048576,
   "expires": null,
   "id": "saygm/gemini-3.1-flash-lite",
-  "in_price": 0.206,
+  "in_price": 0.193125,
   "name": "Gemini 3.1 Flash Lite",
-  "out_price": 1.236,
+  "out_price": 1.15875,
   "source": "models.dev"
  },
  "modelsdev:saygm/gemini-3.1-flash-lite-image": {
   "context": 65536,
   "expires": null,
   "id": "saygm/gemini-3.1-flash-lite-image",
-  "in_price": 0.206,
+  "in_price": 0.12875,
   "name": "Nano Banana 2 Lite",
-  "out_price": 1.236,
+  "out_price": 0.7725,
   "source": "models.dev"
  },
  "modelsdev:saygm/gemini-3.1-pro-preview": {
@@ -75783,9 +75927,9 @@
   "context": 1050000,
   "expires": null,
   "id": "saygm/gpt-5.4",
-  "in_price": 1.2875,
+  "in_price": 2.06,
   "name": "GPT-5.4",
-  "out_price": 7.725,
+  "out_price": 12.36,
   "source": "models.dev"
  },
  "modelsdev:saygm/gpt-5.4-mini": {
@@ -75810,9 +75954,9 @@
   "context": 1050000,
   "expires": null,
   "id": "saygm/gpt-5.5",
-  "in_price": 2.575,
+  "in_price": 4.12,
   "name": "GPT-5.5",
-  "out_price": 15.45,
+  "out_price": 24.72,
   "source": "models.dev"
  },
  "modelsdev:saygm/gpt-5.5-pro": {
@@ -75891,27 +76035,27 @@
   "context": 1050000,
   "expires": null,
   "id": "saygm/gpt-6.1-terra",
-  "in_price": 0.515,
+  "in_price": 0.824,
   "name": "GPT-6.1 Terra",
-  "out_price": 2.575,
+  "out_price": 4.12,
   "source": "models.dev"
  },
  "modelsdev:saygm/gpt-6.2-astra": {
   "context": 1050000,
   "expires": null,
   "id": "saygm/gpt-6.2-astra",
-  "in_price": 4.12,
+  "in_price": 6.592,
   "name": "GPT-6.2 Astra",
-  "out_price": 20.6,
+  "out_price": 32.96,
   "source": "models.dev"
  },
  "modelsdev:saygm/gpt-6.2-sol": {
   "context": 1050000,
   "expires": null,
   "id": "saygm/gpt-6.2-sol",
-  "in_price": 1.03,
+  "in_price": 1.648,
   "name": "GPT-6.2 Sol",
-  "out_price": 5.15,
+  "out_price": 8.24,
   "source": "models.dev"
  },
  "modelsdev:saygm/gpt-6.3-astra": {
@@ -75945,9 +76089,9 @@
   "context": 1048576,
   "expires": null,
   "id": "saygm/kimi-k3",
-  "in_price": 2.781,
+  "in_price": 2.7501,
   "name": "Kimi K3",
-  "out_price": 13.905,
+  "out_price": 13.7505,
   "source": "models.dev"
  },
  "modelsdev:saygm/kimi-k3-tee": {
@@ -79514,6 +79658,15 @@
   "out_price": 0.598865,
   "source": "models.dev"
  },
+ "modelsdev:tencent-token-plan/deepseek-v4.1-flash-1214": {
+  "context": 1000000,
+  "expires": null,
+  "id": "tencent-token-plan/deepseek-v4.1-flash-1214",
+  "in_price": 0.149215,
+  "name": "DeepSeek V4.1 Flash 1214",
+  "out_price": 0.59686,
+  "source": "models.dev"
+ },
  "modelsdev:tencent-token-plan/deepseek/deepseek-flash": {
   "context": 1000000,
   "expires": null,
@@ -79521,6 +79674,15 @@
   "in_price": 0.15013085,
   "name": "DeepSeek V4.1 Flash 1214",
   "out_price": 0.60052342,
+  "source": "models.dev"
+ },
+ "modelsdev:tencent-token-plan/deepseek/deepseek-v4-pro": {
+  "context": 1000000,
+  "expires": null,
+  "id": "tencent-token-plan/deepseek/deepseek-v4-pro",
+  "in_price": null,
+  "name": "DeepSeek V4 Pro 0813",
+  "out_price": null,
   "source": "models.dev"
  },
  "modelsdev:tencent-token-plan/glm-5-2": {
@@ -79622,6 +79784,15 @@
   "out_price": 4.05353306,
   "source": "models.dev"
  },
+ "modelsdev:tencent-token-plan/kimi-k2.8-preview": {
+  "context": 1048576,
+  "expires": null,
+  "id": "tencent-token-plan/kimi-k2.8-preview",
+  "in_price": 0.969898,
+  "name": "Kimi K2.8 Preview",
+  "out_price": 4.028806,
+  "source": "models.dev"
+ },
  "modelsdev:tencent-token-plan/kimi-k3": {
   "context": 1048576,
   "expires": null,
@@ -79683,6 +79854,15 @@
   "in_price": 0.749235,
   "name": "MiniMax-M4",
   "out_price": 2.996938,
+  "source": "models.dev"
+ },
+ "modelsdev:tencent-token-plan/minimax-m4-highspeed": {
+  "context": 1000000,
+  "expires": null,
+  "id": "tencent-token-plan/minimax-m4-highspeed",
+  "in_price": 1.49215,
+  "name": "MiniMax-M4-Highspeed",
+  "out_price": 5.968602,
   "source": "models.dev"
  },
  "modelsdev:tencent-token-plan/step-5": {
@@ -80051,6 +80231,15 @@
   "id": "tensorx/deepseek/deepseek-v4.1-flash",
   "in_price": 0.5,
   "name": "DeepSeek V4.1 Flash",
+  "out_price": 1.5,
+  "source": "models.dev"
+ },
+ "modelsdev:tensorx/deepseek/deepseek-v4.1-flash-1017": {
+  "context": 1048576,
+  "expires": null,
+  "id": "tensorx/deepseek/deepseek-v4.1-flash-1017",
+  "in_price": 0.5,
+  "name": "DeepSeek V4.1 Flash 1017",
   "out_price": 1.5,
   "source": "models.dev"
  },
@@ -80819,6 +81008,15 @@
   "out_price": 1.45,
   "source": "models.dev"
  },
+ "modelsdev:tinfoil/deepseek-v4-1-flash-1214": {
+  "context": 1048576,
+  "expires": null,
+  "id": "tinfoil/deepseek-v4-1-flash-1214",
+  "in_price": 0.6,
+  "name": "DeepSeek V4.1 Flash 1214",
+  "out_price": 1.45,
+  "source": "models.dev"
+ },
  "modelsdev:tinfoil/gemma4-31b": {
   "context": 262144,
   "expires": null,
@@ -80970,6 +81168,15 @@
   "in_price": 0.2,
   "name": "DeepSeek V4.1 Flash 1017 Spot",
   "out_price": 0.8,
+  "source": "models.dev"
+ },
+ "modelsdev:togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+  "context": 1048576,
+  "expires": null,
+  "id": "togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "in_price": 0.24,
+  "name": "DeepSeek V4.1 Flash 1214",
+  "out_price": 0.96,
   "source": "models.dev"
  },
  "modelsdev:togetherai/elorian-labs/glimpse-1.0": {
@@ -83064,9 +83271,9 @@
   "context": 1000000,
   "expires": null,
   "id": "venice/deepseek-v4-1-flash-1017",
-  "in_price": 0.3,
+  "in_price": 0.22,
   "name": "DeepSeek v4.1 Flash (1017)",
-  "out_price": 1.2,
+  "out_price": 0.89,
   "source": "models.dev"
  },
  "modelsdev:venice/deepseek-v4-1-flash-1017-ultrafast": {
@@ -83424,9 +83631,9 @@
   "context": 1000000,
   "expires": null,
   "id": "venice/minimax-m3-1-flash",
-  "in_price": 0.1875,
+  "in_price": 0.15,
   "name": "MiniMax M3.1 Flash",
-  "out_price": 0.75,
+  "out_price": 0.6,
   "source": "models.dev"
  },
  "modelsdev:venice/minimax-m3-preview": {
@@ -83505,9 +83712,9 @@
   "context": 1000000,
   "expires": null,
   "id": "venice/obliteratus-kimi-k3-1-pro",
-  "in_price": 2,
+  "in_price": 1,
   "name": "Obliteratus Kimi K3.1 Pro",
-  "out_price": 10,
+  "out_price": 5,
   "source": "models.dev"
  },
  "modelsdev:venice/olafangensan-glm-4.7-flash-heretic": {
@@ -85701,9 +85908,9 @@
   "context": 1048576,
   "expires": null,
   "id": "vercel/meta/muse-ember-1.1",
-  "in_price": 0,
+  "in_price": 0.07,
   "name": "Muse Ember 1.1",
-  "out_price": 0,
+  "out_price": 0.35,
   "source": "models.dev"
  },
  "modelsdev:vercel/meta/muse-glimmer-30b": {
@@ -86313,7 +86520,7 @@
   "context": 16000,
   "expires": null,
   "id": "vercel/openai/gpt-4o-mini-transcribe",
-  "in_price": 1.25,
+  "in_price": 3,
   "name": "GPT-4o mini Transcribe",
   "out_price": 5,
   "source": "models.dev"
@@ -86322,7 +86529,7 @@
   "context": 16000,
   "expires": null,
   "id": "vercel/openai/gpt-4o-transcribe",
-  "in_price": 2.5,
+  "in_price": 6,
   "name": "GPT-4o Transcribe",
   "out_price": 10,
   "source": "models.dev"
@@ -86565,18 +86772,18 @@
   "context": 1050000,
   "expires": null,
   "id": "vercel/openai/gpt-5.6-sol",
-  "in_price": 4,
+  "in_price": 5,
   "name": "GPT 5.6 Sol",
-  "out_price": 20,
+  "out_price": 30,
   "source": "models.dev"
  },
  "modelsdev:vercel/openai/gpt-5.6-sol-fast": {
   "context": 1050000,
   "expires": null,
   "id": "vercel/openai/gpt-5.6-sol-fast",
-  "in_price": 8,
+  "in_price": 10,
   "name": "GPT 5.6 Sol (Fast)",
-  "out_price": 40,
+  "out_price": 60,
   "source": "models.dev"
  },
  "modelsdev:vercel/openai/gpt-5.6-terra": {
@@ -86999,6 +87206,24 @@
   "id": "vercel/quiverai/arrow-2-telos",
   "in_price": 6,
   "name": "Arrow 2 Telos",
+  "out_price": 30,
+  "source": "models.dev"
+ },
+ "modelsdev:vercel/quiverai/arrow-2.5": {
+  "context": 131072,
+  "expires": null,
+  "id": "vercel/quiverai/arrow-2.5",
+  "in_price": 0,
+  "name": "Arrow 2.5",
+  "out_price": 0,
+  "source": "models.dev"
+ },
+ "modelsdev:vercel/quiverai/arrow-2.5-telos": {
+  "context": 131072,
+  "expires": null,
+  "id": "vercel/quiverai/arrow-2.5-telos",
+  "in_price": 6,
+  "name": "Arrow 2.5 Telos",
   "out_price": 30,
   "source": "models.dev"
  },
@@ -88213,7 +88438,16 @@
   "expires": null,
   "id": "volcengine-coding-plan/deepseek-v4.1-flash",
   "in_price": 0,
-  "name": "DeepSeek V4.1 Flash",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "out_price": 0,
+  "source": "models.dev"
+ },
+ "modelsdev:volcengine-coding-plan/deepseek-v4.1-flash-1214": {
+  "context": 1048576,
+  "expires": null,
+  "id": "volcengine-coding-plan/deepseek-v4.1-flash-1214",
+  "in_price": 0,
+  "name": "DeepSeek V4.1 Flash 1214",
   "out_price": 0,
   "source": "models.dev"
  },
@@ -88334,6 +88568,15 @@
   "out_price": 0.59886,
   "source": "models.dev"
  },
+ "modelsdev:volcengine/deepseek-v4-1-flash-261214": {
+  "context": 1048576,
+  "expires": null,
+  "id": "volcengine/deepseek-v4-1-flash-261214",
+  "in_price": 0.14922,
+  "name": "DeepSeek V4.1 Flash 1214",
+  "out_price": 0.59686,
+  "source": "models.dev"
+ },
  "modelsdev:volcengine/deepseek-v4-1-flash-economy-261017": {
   "context": 1048576,
   "expires": null,
@@ -88341,6 +88584,15 @@
   "in_price": 0.11977,
   "name": "DeepSeek V4.1 Flash 1017 Economy",
   "out_price": 0.47909,
+  "source": "models.dev"
+ },
+ "modelsdev:volcengine/deepseek-v4-1-flash-economy-261214": {
+  "context": 1048576,
+  "expires": null,
+  "id": "volcengine/deepseek-v4-1-flash-economy-261214",
+  "in_price": 0.11937,
+  "name": "DeepSeek V4.1 Flash 1214 Economy",
+  "out_price": 0.47749,
   "source": "models.dev"
  },
  "modelsdev:volcengine/deepseek-v4-flash-ga-260731": {
@@ -88424,6 +88676,15 @@
   "out_price": 2.22651,
   "source": "models.dev"
  },
+ "modelsdev:volcengine/doubao-seed-2-2-turbo-261215": {
+  "context": 1048576,
+  "expires": null,
+  "id": "volcengine/doubao-seed-2-2-turbo-261215",
+  "in_price": 0.44765,
+  "name": "Seed 2.2 Turbo",
+  "out_price": 2.23823,
+  "source": "models.dev"
+ },
  "modelsdev:volcengine/doubao-seed-character-260628": {
   "context": 131072,
   "expires": null,
@@ -88437,9 +88698,9 @@
   "context": 1048576,
   "expires": null,
   "id": "volcengine/doubao-seed-evolving",
-  "in_price": 0.8906,
+  "in_price": 0.44765,
   "name": "Seed Evolving",
-  "out_price": 4.45301,
+  "out_price": 2.23823,
   "source": "models.dev"
  },
  "modelsdev:volcengine/doubao-seed-translation-250915": {
@@ -88797,9 +89058,9 @@
   "context": 262144,
   "expires": null,
   "id": "wandb/Qwen/Qwen3.8-27B",
-  "in_price": 0.4,
+  "in_price": 0.35,
   "name": "Qwen3.8 27B",
-  "out_price": 3,
+  "out_price": 2.5,
   "source": "models.dev"
  },
  "modelsdev:wandb/deepseek-ai/DeepSeek-V3.1": {
@@ -88815,16 +89076,16 @@
   "context": 262144,
   "expires": null,
   "id": "wandb/deepseek-ai/DeepSeek-V4-Flash-0731",
-  "in_price": 0.13,
+  "in_price": 0.06,
   "name": "DeepSeek V4 Flash 0731",
-  "out_price": 0.27,
+  "out_price": 0.18,
   "source": "models.dev"
  },
  "modelsdev:wandb/deepseek-ai/DeepSeek-V4-Pro-0813": {
   "context": 1048576,
   "expires": null,
   "id": "wandb/deepseek-ai/DeepSeek-V4-Pro-0813",
-  "in_price": 1.31,
+  "in_price": 1.27,
   "name": "DeepSeek V4 Pro 0813",
   "out_price": 3.96,
   "source": "models.dev"
@@ -88845,6 +89106,15 @@
   "in_price": 0.3,
   "name": "DeepSeek V4.1 Flash 1017",
   "out_price": 1.2,
+  "source": "models.dev"
+ },
+ "modelsdev:wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+  "context": 1048576,
+  "expires": null,
+  "id": "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "in_price": 0.15,
+  "name": "DeepSeek V4.1 Flash 1214",
+  "out_price": 0.6,
   "source": "models.dev"
  },
  "modelsdev:wandb/google/gemma-4-26B-A4B-it": {
@@ -92039,12 +92309,12 @@
   "context": 163840,
   "expires": null,
   "id": "deepseek/deepseek-chat",
-  "in_price": 0.32,
+  "in_price": 0.2574,
   "name": "DeepSeek: DeepSeek V3",
   "out_mods": [
    "text"
   ],
-  "out_price": 0.89,
+  "out_price": 1.0287,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -92109,12 +92379,12 @@
   "context": 163840,
   "expires": null,
   "id": "deepseek/deepseek-v3.2",
-  "in_price": 0.26,
+  "in_price": 0.28,
   "name": "DeepSeek: DeepSeek V3.2",
   "out_mods": [
    "text"
   ],
-  "out_price": 0.38,
+  "out_price": 0.42,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -92198,7 +92468,7 @@
   "out_mods": [
    "text"
   ],
-  "out_price": 1.5369,
+  "out_price": 1.5594,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -92207,12 +92477,12 @@
   "context": 1048576,
   "expires": null,
   "id": "deepseek/deepseek-v4-pro-0813",
-  "in_price": 0.55,
+  "in_price": 0.66,
   "name": "DeepSeek: DeepSeek V4 Pro 0813",
   "out_mods": [
    "text"
   ],
-  "out_price": 2.0,
+  "out_price": 1.98,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -92235,12 +92505,12 @@
   "context": 1048576,
   "expires": null,
   "id": "deepseek/deepseek-v4.1-flash-1017",
-  "in_price": 0.036,
+  "in_price": 0.045,
   "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
   "out_mods": [
    "text"
   ],
-  "out_price": 0.5,
+  "out_price": 0.25,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -93085,6 +93355,21 @@
   "source": "openrouter",
   "tools": false
  },
+ "openrouter:google/lyria-4": {
+  "context": 1048576,
+  "expires": null,
+  "id": "google/lyria-4",
+  "in_price": 0.0,
+  "name": "Google: Lyria 4",
+  "out_mods": [
+   "text",
+   "audio"
+  ],
+  "out_price": 0.0,
+  "out_text_only": false,
+  "source": "openrouter",
+  "tools": false
+ },
  "openrouter:gryphe/mythomax-l2-13b": {
   "context": 4096,
   "expires": null,
@@ -93207,6 +93492,20 @@
    "text"
   ],
   "out_price": 0.15,
+  "out_text_only": true,
+  "source": "openrouter",
+  "tools": false
+ },
+ "openrouter:juice/juice-1": {
+  "context": 32000,
+  "expires": null,
+  "id": "juice/juice-1",
+  "in_price": 4.0,
+  "name": "MagicPath: Juice 1",
+  "out_mods": [
+   "text"
+  ],
+  "out_price": 22.0,
   "out_text_only": true,
   "source": "openrouter",
   "tools": false
@@ -93379,16 +93678,16 @@
   "source": "openrouter",
   "tools": true
  },
- "openrouter:meta/muse-ember-1.1:free": {
+ "openrouter:meta/muse-ember-1.1": {
   "context": 1048576,
   "expires": null,
-  "id": "meta/muse-ember-1.1:free",
-  "in_price": 0.0,
-  "name": "Meta: Muse Ember 1.1 (free)",
+  "id": "meta/muse-ember-1.1",
+  "in_price": 0.07,
+  "name": "Meta: Muse Ember 1.1",
   "out_mods": [
    "text"
   ],
-  "out_price": 0.0,
+  "out_price": 0.35,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -95923,7 +96222,7 @@
   "context": 262144,
   "expires": null,
   "id": "qwen/qwen3-next-80b-a3b-instruct",
-  "in_price": 0.09,
+  "in_price": 0.1,
   "name": "Qwen: Qwen3 Next 80B A3B Instruct",
   "out_mods": [
    "text"
@@ -95937,12 +96236,12 @@
   "context": 262144,
   "expires": null,
   "id": "qwen/qwen3-vl-235b-a22b-instruct",
-  "in_price": 0.2,
+  "in_price": 0.21,
   "name": "Qwen: Qwen3 VL 235B A22B Instruct",
   "out_mods": [
    "text"
   ],
-  "out_price": 0.88,
+  "out_price": 1.9,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -96021,12 +96320,12 @@
   "context": 262144,
   "expires": null,
   "id": "qwen/qwen3.5-35b-a3b",
-  "in_price": 0.14,
+  "in_price": 0.065,
   "name": "Qwen: Qwen3.5-35B-A3B",
   "out_mods": [
    "text"
   ],
-  "out_price": 1.0,
+  "out_price": 0.75,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -96049,12 +96348,12 @@
   "context": 262144,
   "expires": null,
   "id": "qwen/qwen3.5-9b",
-  "in_price": 0.071,
+  "in_price": 0.085,
   "name": "Qwen: Qwen3.5-9B",
   "out_mods": [
    "text"
   ],
-  "out_price": 0.104,
+  "out_price": 0.125,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -96293,6 +96592,20 @@
    "text"
   ],
   "out_price": 0.47,
+  "out_text_only": true,
+  "source": "openrouter",
+  "tools": true
+ },
+ "openrouter:qwen/qwen3.8-flash-next": {
+  "context": 262144,
+  "expires": null,
+  "id": "qwen/qwen3.8-flash-next",
+  "in_price": 0.15,
+  "name": "Qwen: Qwen3.8 Flash Next",
+  "out_mods": [
+   "text"
+  ],
+  "out_price": 0.5,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -96605,6 +96918,20 @@
   "source": "openrouter",
   "tools": false
  },
+ "openrouter:scaledown/toolcall-fast:free": {
+  "context": 100000,
+  "expires": null,
+  "id": "scaledown/toolcall-fast:free",
+  "in_price": 0.0,
+  "name": "ScaleDown: Toolcall Fast (free)",
+  "out_mods": [
+   "text"
+  ],
+  "out_price": 0.0,
+  "out_text_only": true,
+  "source": "openrouter",
+  "tools": true
+ },
  "openrouter:scaledown/toolcall:free": {
   "context": 1000000,
   "expires": null,
@@ -96805,12 +97132,12 @@
   "context": 1048576,
   "expires": null,
   "id": "thinkingmachines/inkling-2-small",
-  "in_price": 0.3,
+  "in_price": 0.15,
   "name": "Thinking Machines: Inkling 2 Small",
   "out_mods": [
    "text"
   ],
-  "out_price": 1.0,
+  "out_price": 0.5,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -96875,12 +97202,12 @@
   "context": 524288,
   "expires": null,
   "id": "upstage/solar-mini-4-5",
-  "in_price": 0.01,
+  "in_price": 0.03,
   "name": "Upstage: Solar Mini 4.5",
   "out_mods": [
    "text"
   ],
-  "out_price": 0.04,
+  "out_price": 0.12,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -97239,12 +97566,12 @@
   "context": 204800,
   "expires": null,
   "id": "z-ai/glm-5.1",
-  "in_price": 1.4,
+  "in_price": 0.9394,
   "name": "Z.ai: GLM 5.1",
   "out_mods": [
    "text"
   ],
-  "out_price": 4.4,
+  "out_price": 2.9524,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
@@ -97519,12 +97846,12 @@
   "context": 1048576,
   "expires": null,
   "id": "~deepseek/deepseek-pro-latest",
-  "in_price": 0.55,
+  "in_price": 0.66,
   "name": "DeepSeek: DeepSeek Pro Latest",
   "out_mods": [
    "text"
   ],
-  "out_price": 2.0,
+  "out_price": 1.98,
   "out_text_only": true,
   "source": "openrouter",
   "tools": true
