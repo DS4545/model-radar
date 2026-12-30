@@ -1,5 +1,1815 @@
 [
  {
+  "date": "2026-12-31",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:anthropic/claude-opus-4.1",
+  "source": "openrouter",
+  "model": "anthropic/claude-opus-4.1",
+  "name": "Anthropic: Claude Opus 4.1",
+  "detail": "retires in 8 days (2027-01-08)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:fireworks/ember-1",
+  "source": "openrouter",
+  "model": "fireworks/ember-1",
+  "name": "Fireworks: Ember-1",
+  "detail": "retires in 19 days (2027-01-19)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:inclusionai/ling-3.2-flash",
+  "source": "openrouter",
+  "model": "inclusionai/ling-3.2-flash",
+  "name": "inclusionAI: Ling 3.2 Flash",
+  "detail": "retires in 4 days (2027-01-04)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:inclusionai/lingsante-3.1-air-vl",
+  "source": "openrouter",
+  "model": "inclusionai/lingsante-3.1-air-vl",
+  "name": "inclusionAI: LingSante 3.1 Air VL",
+  "detail": "retires in 10 days (2027-01-10)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:microsoft/phi-4",
+  "source": "openrouter",
+  "model": "microsoft/phi-4",
+  "name": "Microsoft: Phi 4",
+  "detail": "retires in 0 days (2026-12-31)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:mistralai/codestral-2508",
+  "source": "openrouter",
+  "model": "mistralai/codestral-2508",
+  "name": "Mistral: Codestral 2508",
+  "detail": "retires in 0 days (2026-12-31)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:mistralai/codestral-2508:batch",
+  "source": "openrouter",
+  "model": "mistralai/codestral-2508:batch",
+  "name": "Mistral: Codestral 2508 (batch)",
+  "detail": "retires in 0 days (2026-12-31)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-4.1-mini",
+  "source": "openrouter",
+  "model": "openai/gpt-4.1-mini",
+  "name": "OpenAI: GPT-4.1 Mini",
+  "detail": "retires in 14 days (2027-01-14)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-4.1-mini:batch",
+  "source": "openrouter",
+  "model": "openai/gpt-4.1-mini:batch",
+  "name": "OpenAI: GPT-4.1 Mini (batch)",
+  "detail": "retires in 14 days (2027-01-14)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-4o-2024-05-13",
+  "source": "openrouter",
+  "model": "openai/gpt-4o-2024-05-13",
+  "name": "OpenAI: GPT-4o (2024-05-13)",
+  "detail": "retires in 13 days (2027-01-13)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-audio",
+  "source": "openrouter",
+  "model": "openai/gpt-audio",
+  "name": "OpenAI: GPT Audio",
+  "detail": "retires in 20 days (2027-01-20)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:openai/gpt-audio-mini",
+  "source": "openrouter",
+  "model": "openai/gpt-audio-mini",
+  "name": "OpenAI: GPT Audio Mini",
+  "detail": "retires in 20 days (2027-01-20)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "expiring_soon",
+  "weight": 3,
+  "key": "openrouter:qwen/qwen3.8-2.4t-a95b",
+  "source": "openrouter",
+  "model": "qwen/qwen3.8-2.4t-a95b",
+  "name": "Qwen: Qwen3.8 2.4T A95B",
+  "detail": "retires in 19 days (2027-01-19)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "expiry_set",
+  "weight": 3,
+  "key": "openrouter:anthropic/claude-sonnet-4.5",
+  "source": "openrouter",
+  "model": "anthropic/claude-sonnet-4.5",
+  "name": "Anthropic: Claude Sonnet 4.5",
+  "detail": "retirement date announced: 2027-03-30"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/deepseek-v3-0324",
+  "source": "models.dev",
+  "model": "edenai/deepseek-v3-0324",
+  "name": "DeepSeek V3 0324",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/granite-4.2-8b",
+  "source": "models.dev",
+  "model": "edenai/granite-4.2-8b",
+  "name": "Granite 4.2 8B",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/hermes-3-llama-3.1-405b",
+  "source": "models.dev",
+  "model": "edenai/hermes-3-llama-3.1-405b",
+  "name": "Hermes 3 405B Instruct",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/hermes-3-llama-3.1-70b",
+  "source": "models.dev",
+  "model": "edenai/hermes-3-llama-3.1-70b",
+  "name": "Hermes 3 70B Instruct",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/inkling",
+  "source": "models.dev",
+  "model": "edenai/inkling",
+  "name": "Inkling",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/inkling-small",
+  "source": "models.dev",
+  "model": "edenai/inkling-small",
+  "name": "Inkling Small",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/kimi-k2-instruct",
+  "source": "models.dev",
+  "model": "edenai/kimi-k2-instruct",
+  "name": "Kimi K2 Instruct",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/llama-3.1-nemotron-70b-instruct",
+  "source": "models.dev",
+  "model": "edenai/llama-3.1-nemotron-70b-instruct",
+  "name": "Llama 3.1 Nemotron 70B Instruct",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/llama-3.2-11b-vision-instruct",
+  "source": "models.dev",
+  "model": "edenai/llama-3.2-11b-vision-instruct",
+  "name": "Llama-3.2-11B-Vision-Instruct",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/llama-3.2-3b-instruct",
+  "source": "models.dev",
+  "model": "edenai/llama-3.2-3b-instruct",
+  "name": "Llama 3.2 3B Instruct",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/mythomax-l2-13b",
+  "source": "models.dev",
+  "model": "edenai/mythomax-l2-13b",
+  "name": "MythoMax L2 13B",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/nemotron-3-nano-30b-a3b",
+  "source": "models.dev",
+  "model": "edenai/nemotron-3-nano-30b-a3b",
+  "name": "Nemotron 3 Nano 30B A3B",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/qwen2.5-7b-instruct",
+  "source": "models.dev",
+  "model": "edenai/qwen2.5-7b-instruct",
+  "name": "Qwen2.5 7B Instruct",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/qwen3-235b-a22b-thinking-2507",
+  "source": "models.dev",
+  "model": "edenai/qwen3-235b-a22b-thinking-2507",
+  "name": "Qwen3 235B-A22B Thinking 2507",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/qwen3-max",
+  "source": "models.dev",
+  "model": "edenai/qwen3-max",
+  "name": "Qwen3 Max",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/step-3.5-flash",
+  "source": "models.dev",
+  "model": "edenai/step-3.5-flash",
+  "name": "Step 3.5 Flash",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/step-3.7-flash",
+  "source": "models.dev",
+  "model": "edenai/step-3.7-flash",
+  "name": "Step 3.7 Flash",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:edenai/wizardlm-2-8x22b",
+  "source": "models.dev",
+  "model": "edenai/wizardlm-2-8x22b",
+  "name": "WizardLM 2 8x22B",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:github-copilot/grok-4.5",
+  "source": "models.dev",
+  "model": "github-copilot/grok-4.5",
+  "name": "Grok 4.5",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:kenari/deepseek-v4-pro",
+  "source": "models.dev",
+  "model": "kenari/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:llmgateway-providers/entrim/deepseek-v4.1-flash-1017",
+  "source": "models.dev",
+  "model": "llmgateway-providers/entrim/deepseek-v4.1-flash-1017",
+  "name": "DeepSeek V4.1 Flash 1017 (entrim)",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:llmgateway-providers/tencent/hy3",
+  "source": "models.dev",
+  "model": "llmgateway-providers/tencent/hy3",
+  "name": "Hy3 (Tencent Cloud)",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:nano-gpt/inception/mercury-2.5-preview",
+  "source": "models.dev",
+  "model": "nano-gpt/inception/mercury-2.5-preview",
+  "name": "Mercury 2.5 Preview",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:nano-gpt/inception/mercury-3",
+  "source": "models.dev",
+  "model": "nano-gpt/inception/mercury-3",
+  "name": "Mercury 3",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404 \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:nano-gpt/mercury-2",
+  "source": "models.dev",
+  "model": "nano-gpt/mercury-2",
+  "name": "Mercury 2",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:nano-gpt/mercury-coder-small",
+  "source": "models.dev",
+  "model": "nano-gpt/mercury-coder-small",
+  "name": "Mercury Coder Small",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:nearai/moonshotai/kimi-k3",
+  "source": "models.dev",
+  "model": "nearai/moonshotai/kimi-k3",
+  "name": "Kimi K3",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "removed",
+  "weight": 3,
+  "key": "modelsdev:trustedrouter/minimax/minimax-m2",
+  "source": "models.dev",
+  "model": "trustedrouter/minimax/minimax-m2",
+  "name": "MiniMax M2",
+  "detail": "dropped out of the catalog \u2014 calls to it will 404"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "context_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/deepseek-r1",
+  "source": "models.dev",
+  "model": "edenai/deepseek-r1",
+  "name": "DeepSeek-R1",
+  "detail": "context 163,840 \u2192 128,000 tokens"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "context_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/hy3",
+  "source": "models.dev",
+  "model": "edenai/hy3",
+  "name": "Hy3",
+  "detail": "context 262,144 \u2192 256,000 tokens"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "context_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/hy4-preview",
+  "source": "models.dev",
+  "model": "edenai/hy4-preview",
+  "name": "Hy4 preview",
+  "detail": "context 1,048,576 \u2192 1,000,000 tokens"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "context_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/llama-3.1-70b-instruct",
+  "source": "models.dev",
+  "model": "edenai/llama-3.1-70b-instruct",
+  "name": "Llama-3.1-70B-Instruct",
+  "detail": "context 131,072 \u2192 128,000 tokens"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "context_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/llama-3.1-8b-instruct",
+  "source": "models.dev",
+  "model": "edenai/llama-3.1-8b-instruct",
+  "name": "Llama-3.1-8B-Instruct",
+  "detail": "context 131,072 \u2192 128,000 tokens"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "context_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/mixtral-8x7b-instruct-v0.1",
+  "source": "models.dev",
+  "model": "edenai/mixtral-8x7b-instruct-v0.1",
+  "name": "Mixtral 8x7B Instruct v0.1",
+  "detail": "context 32,768 \u2192 32,000 tokens"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "context_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/step-5-preview",
+  "source": "models.dev",
+  "model": "edenai/step-5-preview",
+  "name": "Step 5 Preview",
+  "detail": "context 1,048,576 \u2192 1,000,000 tokens"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "context_change",
+  "weight": 2,
+  "key": "modelsdev:kilo/deepseek/deepseek-chat",
+  "source": "models.dev",
+  "model": "kilo/deepseek/deepseek-chat",
+  "name": "DeepSeek Chat",
+  "detail": "context 163,840 \u2192 128,000 tokens"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:deepinfra/Qwen/Qwen4-35B-A3B",
+  "source": "models.dev",
+  "model": "deepinfra/Qwen/Qwen4-35B-A3B",
+  "name": "Qwen4 35B-A3B",
+  "detail": "input $0.06/M \u2192 $0.048/M (-20%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:deepinfra/Qwen/Qwen4-35B-A3B",
+  "source": "models.dev",
+  "model": "deepinfra/Qwen/Qwen4-35B-A3B",
+  "name": "Qwen4 35B-A3B",
+  "detail": "output $0.36/M \u2192 $0.288/M (-20%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/deepseek-r1",
+  "source": "models.dev",
+  "model": "edenai/deepseek-r1",
+  "name": "DeepSeek-R1",
+  "detail": "input $0.7/M \u2192 $1.35/M (+93%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/deepseek-r1",
+  "source": "models.dev",
+  "model": "edenai/deepseek-r1",
+  "name": "DeepSeek-R1",
+  "detail": "output $2.4/M \u2192 $5.4/M (+125%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/glm-5",
+  "source": "models.dev",
+  "model": "edenai/glm-5",
+  "name": "GLM-5",
+  "detail": "input $0.6/M \u2192 $1/M (+67%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/glm-5",
+  "source": "models.dev",
+  "model": "edenai/glm-5",
+  "name": "GLM-5",
+  "detail": "output $2.08/M \u2192 $3.2/M (+54%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/glm-5.1",
+  "source": "models.dev",
+  "model": "edenai/glm-5.1",
+  "name": "GLM-5.1",
+  "detail": "input $1.05/M \u2192 $1.4/M (+33%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/glm-5.1",
+  "source": "models.dev",
+  "model": "edenai/glm-5.1",
+  "name": "GLM-5.1",
+  "detail": "output $3.5/M \u2192 $4.4/M (+26%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/kimi-k2.5",
+  "source": "models.dev",
+  "model": "edenai/kimi-k2.5",
+  "name": "Kimi K2.5",
+  "detail": "input $0.45/M \u2192 $0.5/M (+11%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/kimi-k2.5",
+  "source": "models.dev",
+  "model": "edenai/kimi-k2.5",
+  "name": "Kimi K2.5",
+  "detail": "output $2.25/M \u2192 $2.8/M (+24%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/kimi-k2.7-code",
+  "source": "models.dev",
+  "model": "edenai/kimi-k2.7-code",
+  "name": "Kimi K2.7 Code",
+  "detail": "input $0.68/M \u2192 $0.95/M (+40%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/kimi-k2.7-code",
+  "source": "models.dev",
+  "model": "edenai/kimi-k2.7-code",
+  "name": "Kimi K2.7 Code",
+  "detail": "output $3.4/M \u2192 $4/M (+18%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/llama-3.1-70b-instruct",
+  "source": "models.dev",
+  "model": "edenai/llama-3.1-70b-instruct",
+  "name": "Llama-3.1-70B-Instruct",
+  "detail": "input $0.4/M \u2192 $0.72/M (+80%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/llama-3.1-70b-instruct",
+  "source": "models.dev",
+  "model": "edenai/llama-3.1-70b-instruct",
+  "name": "Llama-3.1-70B-Instruct",
+  "detail": "output $0.4/M \u2192 $0.72/M (+80%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/llama-3.1-8b-instruct",
+  "source": "models.dev",
+  "model": "edenai/llama-3.1-8b-instruct",
+  "name": "Llama-3.1-8B-Instruct",
+  "detail": "input $0.02/M \u2192 $0.22/M (+1000%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/llama-3.1-8b-instruct",
+  "source": "models.dev",
+  "model": "edenai/llama-3.1-8b-instruct",
+  "name": "Llama-3.1-8B-Instruct",
+  "detail": "output $0.05/M \u2192 $0.22/M (+340%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/llama-3.3-70b-instruct",
+  "source": "models.dev",
+  "model": "edenai/llama-3.3-70b-instruct",
+  "name": "Llama-3.3-70B-Instruct",
+  "detail": "input $0.1/M \u2192 $0.22/M (+120%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/llama-3.3-70b-instruct",
+  "source": "models.dev",
+  "model": "edenai/llama-3.3-70b-instruct",
+  "name": "Llama-3.3-70B-Instruct",
+  "detail": "output $0.32/M \u2192 $0.5/M (+56%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/llama-guard-3-8b",
+  "source": "models.dev",
+  "model": "edenai/llama-guard-3-8b",
+  "name": "Llama-Guard-3-8B",
+  "detail": "input $0.055/M \u2192 $0.484/M (+780%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/llama-guard-3-8b",
+  "source": "models.dev",
+  "model": "edenai/llama-guard-3-8b",
+  "name": "Llama-Guard-3-8B",
+  "detail": "output $0.055/M \u2192 $0.03/M (-45%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/minimax-m2.5",
+  "source": "models.dev",
+  "model": "edenai/minimax-m2.5",
+  "name": "MiniMax-M2.5",
+  "detail": "input $0.15/M \u2192 $0.3/M (+100%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/minimax-m2.5",
+  "source": "models.dev",
+  "model": "edenai/minimax-m2.5",
+  "name": "MiniMax-M2.5",
+  "detail": "output $1.15/M \u2192 $1.2/M (+4%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/mixtral-8x7b-instruct-v0.1",
+  "source": "models.dev",
+  "model": "edenai/mixtral-8x7b-instruct-v0.1",
+  "name": "Mixtral 8x7B Instruct v0.1",
+  "detail": "input $0.4/M \u2192 $0.49/M (+22%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/mixtral-8x7b-instruct-v0.1",
+  "source": "models.dev",
+  "model": "edenai/mixtral-8x7b-instruct-v0.1",
+  "name": "Mixtral 8x7B Instruct v0.1",
+  "detail": "output $0.4/M \u2192 $0.76/M (+90%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/qwen3-coder-480b-a35b-instruct",
+  "source": "models.dev",
+  "model": "edenai/qwen3-coder-480b-a35b-instruct",
+  "name": "Qwen3-Coder 480B-A35B Instruct",
+  "detail": "input $0.4/M \u2192 $0.45/M (+12%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:edenai/qwen3-coder-480b-a35b-instruct",
+  "source": "models.dev",
+  "model": "edenai/qwen3-coder-480b-a35b-instruct",
+  "name": "Qwen3-Coder 480B-A35B Instruct",
+  "detail": "output $1.6/M \u2192 $1.8/M (+12%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/Qwen/Qwen3.8-27B",
+  "source": "models.dev",
+  "model": "huggingface/Qwen/Qwen3.8-27B",
+  "name": "Qwen3.8 27B",
+  "detail": "input $0.04/M \u2192 $0.2/M (+400%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/Qwen/Qwen3.8-27B",
+  "source": "models.dev",
+  "model": "huggingface/Qwen/Qwen3.8-27B",
+  "name": "Qwen3.8 27B",
+  "detail": "output $1.35/M \u2192 $1.1/M (-19%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/Qwen/Qwen4-35B-A3B",
+  "source": "models.dev",
+  "model": "huggingface/Qwen/Qwen4-35B-A3B",
+  "name": "Qwen4 35B-A3B",
+  "detail": "input $0.02/M \u2192 $0.03/M (+50%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/Qwen/Qwen4-35B-A3B",
+  "source": "models.dev",
+  "model": "huggingface/Qwen/Qwen4-35B-A3B",
+  "name": "Qwen4 35B-A3B",
+  "detail": "output $0.15/M \u2192 $0.18/M (+20%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+  "source": "models.dev",
+  "model": "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+  "name": "MiMo-V2.6-Flash",
+  "detail": "input $0.14/M \u2192 $0.25/M (+79%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+  "source": "models.dev",
+  "model": "huggingface/XiaomiMiMo/MiMo-V2.6-Flash-RL",
+  "name": "MiMo-V2.6-Flash",
+  "detail": "output $0.28/M \u2192 $0.8/M (+186%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/deepseek-ai/DeepSeek-V4-Pro",
+  "source": "models.dev",
+  "model": "huggingface/deepseek-ai/DeepSeek-V4-Pro",
+  "name": "DeepSeek V4 Pro",
+  "detail": "input $0.89/M \u2192 $1.3/M (+46%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/deepseek-ai/DeepSeek-V4-Pro",
+  "source": "models.dev",
+  "model": "huggingface/deepseek-ai/DeepSeek-V4-Pro",
+  "name": "DeepSeek V4 Pro",
+  "detail": "output $1.5069/M \u2192 $2.6/M (+73%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/deepseek-ai/DeepSeek-V4-Pro-0813",
+  "source": "models.dev",
+  "model": "huggingface/deepseek-ai/DeepSeek-V4-Pro-0813",
+  "name": "DeepSeek V4 Pro 0813",
+  "detail": "input $1.3/M \u2192 $0.9/M (-31%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "source": "models.dev",
+  "model": "huggingface/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "detail": "input $0.05/M \u2192 $0.03/M (-40%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/google/gemma-4-31B-it",
+  "source": "models.dev",
+  "model": "huggingface/google/gemma-4-31B-it",
+  "name": "Gemma 4 31B IT",
+  "detail": "input $0.083/M \u2192 $0.061/M (-27%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/google/gemma-4-31B-it",
+  "source": "models.dev",
+  "model": "huggingface/google/gemma-4-31B-it",
+  "name": "Gemma 4 31B IT",
+  "detail": "output $0.139/M \u2192 $0.103/M (-26%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/tencent/Hy4",
+  "source": "models.dev",
+  "model": "huggingface/tencent/Hy4",
+  "name": "Hy4",
+  "detail": "input $0.834/M \u2192 $0.417/M (-50%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/tencent/Hy4",
+  "source": "models.dev",
+  "model": "huggingface/tencent/Hy4",
+  "name": "Hy4",
+  "detail": "output $2.501/M \u2192 $1.2505/M (-50%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:huggingface/tencent/Hy4.1-flash",
+  "source": "models.dev",
+  "model": "huggingface/tencent/Hy4.1-flash",
+  "name": "Hy4.1 flash",
+  "detail": "output $0.2248/M \u2192 $0.165/M (-27%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:llmgateway/hy3",
+  "source": "models.dev",
+  "model": "llmgateway/hy3",
+  "name": "Hy3",
+  "detail": "input $0.132/M \u2192 $0.14/M (+6%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:llmgateway/hy3",
+  "source": "models.dev",
+  "model": "llmgateway/hy3",
+  "name": "Hy3",
+  "detail": "output $0.528/M \u2192 $0.58/M (+10%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:nano-gpt/deepseek/deepseek-v4.1-flash-1214-abliterated",
+  "source": "models.dev",
+  "model": "nano-gpt/deepseek/deepseek-v4.1-flash-1214-abliterated",
+  "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+  "detail": "input $0.3/M \u2192 $0.1/M (-67%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:nano-gpt/deepseek/deepseek-v4.1-flash-1214-abliterated",
+  "source": "models.dev",
+  "model": "nano-gpt/deepseek/deepseek-v4.1-flash-1214-abliterated",
+  "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+  "detail": "output $1.25/M \u2192 $0.55/M (-56%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:obscurify/qwen/qwen3.8-27b",
+  "source": "models.dev",
+  "model": "obscurify/qwen/qwen3.8-27b",
+  "name": "Qwen3.8 27B",
+  "detail": "output $1.82/M \u2192 $1.755/M (-4%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:obscurify/z-ai/glm-5.3-flash",
+  "source": "models.dev",
+  "model": "obscurify/z-ai/glm-5.3-flash",
+  "name": "GLM-5.3-Flash",
+  "detail": "input $0.07605/M \u2192 $0.091/M (+20%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:obscurify/z-ai/glm-5.3-flash",
+  "source": "models.dev",
+  "model": "obscurify/z-ai/glm-5.3-flash",
+  "name": "GLM-5.3-Flash",
+  "detail": "output $0.3055/M \u2192 $0.312/M (+2%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:ofox/google/gemini-3.7-flash",
+  "source": "models.dev",
+  "model": "ofox/google/gemini-3.7-flash",
+  "name": "Gemini 3.7 Flash",
+  "detail": "input $0.75/M \u2192 $1.5/M (+100%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:ofox/google/gemini-3.7-flash",
+  "source": "models.dev",
+  "model": "ofox/google/gemini-3.7-flash",
+  "name": "Gemini 3.7 Flash",
+  "detail": "output $3.75/M \u2192 $7.5/M (+100%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:ofox/google/gemini-3.8-flash",
+  "source": "models.dev",
+  "model": "ofox/google/gemini-3.8-flash",
+  "name": "Gemini 3.8 Flash",
+  "detail": "input $0.75/M \u2192 $1.5/M (+100%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:ofox/google/gemini-3.8-flash",
+  "source": "models.dev",
+  "model": "ofox/google/gemini-3.8-flash",
+  "name": "Gemini 3.8 Flash",
+  "detail": "output $3.75/M \u2192 $7.5/M (+100%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/deepseek/deepseek-v4-pro",
+  "source": "models.dev",
+  "model": "openrouter/deepseek/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro",
+  "detail": "output $1.5069/M \u2192 $1.7/M (+13%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/deepseek/deepseek-v4.1-flash-1214",
+  "source": "models.dev",
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "detail": "input $0.015/M \u2192 $0.15/M (+900%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/deepseek/deepseek-v4.1-flash-1214",
+  "source": "models.dev",
+  "model": "openrouter/deepseek/deepseek-v4.1-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "detail": "output $0.06/M \u2192 $0.6/M (+900%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/google/gemma-4-26b-a4b-it",
+  "source": "models.dev",
+  "model": "openrouter/google/gemma-4-26b-a4b-it",
+  "name": "Gemma 4 26B A4B IT",
+  "detail": "input $0.075/M \u2192 $0.0455/M (-39%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/google/gemma-4-31b-it",
+  "source": "models.dev",
+  "model": "openrouter/google/gemma-4-31b-it",
+  "name": "Gemma 4 31B IT",
+  "detail": "input $0.083/M \u2192 $0.061/M (-27%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/google/gemma-4-31b-it",
+  "source": "models.dev",
+  "model": "openrouter/google/gemma-4-31b-it",
+  "name": "Gemma 4 31B IT",
+  "detail": "output $0.139/M \u2192 $0.103/M (-26%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/qwen/qwen4-35b-a3b",
+  "source": "models.dev",
+  "model": "openrouter/qwen/qwen4-35b-a3b",
+  "name": "Qwen4 35B-A3B",
+  "detail": "input $0.02/M \u2192 $0.06/M (+200%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/qwen/qwen4-35b-a3b",
+  "source": "models.dev",
+  "model": "openrouter/qwen/qwen4-35b-a3b",
+  "name": "Qwen4 35B-A3B",
+  "detail": "output $0.15/M \u2192 $0.36/M (+140%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/tencent/hy4-flash",
+  "source": "models.dev",
+  "model": "openrouter/tencent/hy4-flash",
+  "name": "Hy4 flash",
+  "detail": "input $0.035/M \u2192 $0.05/M (+43%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/tencent/hy4-flash",
+  "source": "models.dev",
+  "model": "openrouter/tencent/hy4-flash",
+  "name": "Hy4 flash",
+  "detail": "output $0.1405/M \u2192 $0.2/M (+42%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/z-ai/glm-5.2",
+  "source": "models.dev",
+  "model": "openrouter/z-ai/glm-5.2",
+  "name": "GLM-5.2",
+  "detail": "input $0.62/M \u2192 $0.065/M (-90%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/z-ai/glm-5.2",
+  "source": "models.dev",
+  "model": "openrouter/z-ai/glm-5.2",
+  "name": "GLM-5.2",
+  "detail": "output $2.42/M \u2192 $5.2/M (+115%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/z-ai/glm-5.3",
+  "source": "models.dev",
+  "model": "openrouter/z-ai/glm-5.3",
+  "name": "GLM-5.3",
+  "detail": "input $0.45/M \u2192 $0.0774/M (-83%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/z-ai/glm-5.3",
+  "source": "models.dev",
+  "model": "openrouter/z-ai/glm-5.3",
+  "name": "GLM-5.3",
+  "detail": "output $2/M \u2192 $1.554/M (-22%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/~deepseek/deepseek-flash-latest",
+  "source": "models.dev",
+  "model": "openrouter/~deepseek/deepseek-flash-latest",
+  "name": "DeepSeek Flash Latest",
+  "detail": "input $0.015/M \u2192 $0.15/M (+900%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:openrouter/~deepseek/deepseek-flash-latest",
+  "source": "models.dev",
+  "model": "openrouter/~deepseek/deepseek-flash-latest",
+  "name": "DeepSeek Flash Latest",
+  "detail": "output $0.06/M \u2192 $0.6/M (+900%) \u2014 also on 1 other listing"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:respan/deepseek-v4-pro",
+  "source": "models.dev",
+  "model": "respan/deepseek-v4-pro",
+  "name": "DeepSeek V4 Pro",
+  "detail": "output $1.5069/M \u2192 $1.7/M (+13%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:saygm/deepseek-v4.1-flash",
+  "source": "models.dev",
+  "model": "saygm/deepseek-v4.1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "detail": "input $0.24411/M \u2192 $0.2781/M (+14%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:saygm/deepseek-v4.1-flash",
+  "source": "models.dev",
+  "model": "saygm/deepseek-v4.1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "detail": "output $0.97644/M \u2192 $1.1124/M (+14%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:saygm/gpt-6-luna",
+  "source": "models.dev",
+  "model": "saygm/gpt-6-luna",
+  "name": "GPT-6 Luna",
+  "detail": "input $0.0515/M \u2192 $0.0824/M (+60%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:saygm/gpt-6-luna",
+  "source": "models.dev",
+  "model": "saygm/gpt-6-luna",
+  "name": "GPT-6 Luna",
+  "detail": "output $0.2575/M \u2192 $0.412/M (+60%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:saygm/qwen3.8-27b-tee",
+  "source": "models.dev",
+  "model": "saygm/qwen3.8-27b-tee",
+  "name": "Qwen3.8 27B TEE",
+  "detail": "input $0.31724/M \u2192 $0.40788/M (+29%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:saygm/qwen3.8-27b-tee",
+  "source": "models.dev",
+  "model": "saygm/qwen3.8-27b-tee",
+  "name": "Qwen3.8 27B TEE",
+  "detail": "output $2.3793/M \u2192 $3.0591/M (+29%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:trustedrouter/deepseek/deepseek-v4.1-flash",
+  "source": "models.dev",
+  "model": "trustedrouter/deepseek/deepseek-v4.1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "detail": "input $0.01055/M \u2192 $0.05275/M (+400%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:trustedrouter/deepseek/deepseek-v4.1-flash-1214",
+  "source": "models.dev",
+  "model": "trustedrouter/deepseek/deepseek-v4.1-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "detail": "input $0.030595/M \u2192 $0.05275/M (+72%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:trustedrouter/deepseek/deepseek-v4.1-flash-1214",
+  "source": "models.dev",
+  "model": "trustedrouter/deepseek/deepseek-v4.1-flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "detail": "output $0.180405/M \u2192 $0.2532/M (+40%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:trustedrouter/reflection/beam-1.0-501b-a23b",
+  "source": "models.dev",
+  "model": "trustedrouter/reflection/beam-1.0-501b-a23b",
+  "name": "Beam 1.0 501B A23B",
+  "detail": "output $1.00225/M \u2192 $0.914334/M (-9%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "modelsdev:trustedrouter/z-ai/glm-5.2",
+  "source": "models.dev",
+  "model": "trustedrouter/z-ai/glm-5.2",
+  "name": "GLM 5.2",
+  "detail": "input $0.593438/M \u2192 $0.20045/M (-66%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "openrouter:amazon/ergo-1.0:batch",
+  "source": "openrouter",
+  "model": "amazon/ergo-1.0:batch",
+  "name": "Amazon Ergo (batch)",
+  "detail": "output $1.337/M \u2192 $1.451/M (+9%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "openrouter:deepseek/deepseek-v4-pro",
+  "source": "openrouter",
+  "model": "deepseek/deepseek-v4-pro",
+  "name": "DeepSeek: DeepSeek V4 Pro 0423",
+  "detail": "input $0.87894/M \u2192 $0.9/M (+2%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
+  "source": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1214:batch",
+  "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+  "detail": "input $0.038/M \u2192 $0.05/M (+32%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
+  "source": "openrouter",
+  "model": "deepseek/deepseek-v4.1-flash-1214:batch",
+  "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+  "detail": "output $0.135/M \u2192 $0.15/M (+11%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "openrouter:google/gemma-4-31b-it",
+  "source": "openrouter",
+  "model": "google/gemma-4-31b-it",
+  "name": "Google: Gemma 4 31B",
+  "detail": "input $0.083/M \u2192 $0.087/M (+5%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "openrouter:google/gemma-4-31b-it",
+  "source": "openrouter",
+  "model": "google/gemma-4-31b-it",
+  "name": "Google: Gemma 4 31B",
+  "detail": "output $0.139/M \u2192 $0.146/M (+5%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "openrouter:qwen/qwen3-30b-a3b-instruct-2507",
+  "source": "openrouter",
+  "model": "qwen/qwen3-30b-a3b-instruct-2507",
+  "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+  "detail": "input $0.09/M \u2192 $0.1/M (+11%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "openrouter:qwen/qwen3-30b-a3b-instruct-2507",
+  "source": "openrouter",
+  "model": "qwen/qwen3-30b-a3b-instruct-2507",
+  "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+  "detail": "output $0.3/M \u2192 $0.32/M (+7%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "price_change",
+  "weight": 2,
+  "key": "openrouter:z-ai/glm-5.3",
+  "source": "openrouter",
+  "model": "z-ai/glm-5.3",
+  "name": "Z.ai: GLM 5.3",
+  "detail": "output $2.0/M \u2192 $1.554/M (-22%)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:aigrow/claude-opus-5.6",
+  "source": "models.dev",
+  "model": "aigrow/claude-opus-5.6",
+  "name": "Claude Opus 5.6",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:aigrow/claude-sonnet-5.6",
+  "source": "models.dev",
+  "model": "aigrow/claude-sonnet-5.6",
+  "name": "Claude Sonnet 5.6",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:aigrow/deepseek-v4.1-flash",
+  "source": "models.dev",
+  "model": "aigrow/deepseek-v4.1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:aigrow/gemini-4-carbon",
+  "source": "models.dev",
+  "model": "aigrow/gemini-4-carbon",
+  "name": "Gemini 4 Carbon",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:aigrow/gemini-helium",
+  "source": "models.dev",
+  "model": "aigrow/gemini-helium",
+  "name": "Gemini Helium",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:aigrow/glm-5.4",
+  "source": "models.dev",
+  "model": "aigrow/glm-5.4",
+  "name": "GLM-5.4",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:aigrow/minimax-m4",
+  "source": "models.dev",
+  "model": "aigrow/minimax-m4",
+  "name": "MiniMax-M4",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:aigrow/qwen4-max",
+  "source": "models.dev",
+  "model": "aigrow/qwen4-max",
+  "name": "Qwen4 Max",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:aihubmix/minimax-m4",
+  "source": "models.dev",
+  "model": "aihubmix/minimax-m4",
+  "name": "MiniMax-M4",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:aihubmix/muse-ember-1.1",
+  "source": "models.dev",
+  "model": "aihubmix/muse-ember-1.1",
+  "name": "Muse Ember 1.1",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:chutes/zai-org/GLM-5.4-TEE",
+  "source": "models.dev",
+  "model": "chutes/zai-org/GLM-5.4-TEE",
+  "name": "GLM 5.4 TEE",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:concentrate/kimi-k3.2-flash",
+  "source": "models.dev",
+  "model": "concentrate/kimi-k3.2-flash",
+  "name": "Kimi K3.2 Flash",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:edenai/kimi-k3.2-flash",
+  "source": "models.dev",
+  "model": "edenai/kimi-k3.2-flash",
+  "name": "Kimi K3.2 Flash",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:fireworks-ai/accounts/fireworks/models/kimi-k3p2-flash",
+  "source": "models.dev",
+  "model": "fireworks-ai/accounts/fireworks/models/kimi-k3p2-flash",
+  "name": "Kimi K3.2 Flash",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:fireworks-ai/accounts/fireworks/routers/muse-spark-open-ultrafast",
+  "source": "models.dev",
+  "model": "fireworks-ai/accounts/fireworks/routers/muse-spark-open-ultrafast",
+  "name": "Muse Spark Open Ultra-fast",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:hetzner/Aleph-Alpha/Bienenelfe-1",
+  "source": "models.dev",
+  "model": "hetzner/Aleph-Alpha/Bienenelfe-1",
+  "name": "Bienenelfe 1",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:infer/infer/gemini-3.6-flash:low-cost",
+  "source": "models.dev",
+  "model": "infer/infer/gemini-3.6-flash:low-cost",
+  "name": "Gemini 3.6 Flash (Low cost)",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:kenari/deepseek-v4-pro-0813",
+  "source": "models.dev",
+  "model": "kenari/deepseek-v4-pro-0813",
+  "name": "DeepSeek V4 Pro 0813",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:kenari/kimi-k3-2-flash",
+  "source": "models.dev",
+  "model": "kenari/kimi-k3-2-flash",
+  "name": "Kimi K3.2 Flash",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:llmgateway-providers/consensusprotocol/deepseek-v4.1-flash-abliterated-latest",
+  "source": "models.dev",
+  "model": "llmgateway-providers/consensusprotocol/deepseek-v4.1-flash-abliterated-latest",
+  "name": "DeepSeek V4.1 Flash Abliterated Latest (consensusprotocol)",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:llmgateway-providers/inference.net/deepseek-v4.1-flash-1214-cyber",
+  "source": "models.dev",
+  "model": "llmgateway-providers/inference.net/deepseek-v4.1-flash-1214-cyber",
+  "name": "DeepSeek V4.1 Flash 1214 Cyber (Inference.net)",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:llmgateway-providers/inference.net/deepseek-v4.1-flash-cyber-latest",
+  "source": "models.dev",
+  "model": "llmgateway-providers/inference.net/deepseek-v4.1-flash-cyber-latest",
+  "name": "DeepSeek V4.1 Flash Cyber Latest (Inference.net)",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:llmgateway-providers/morph/deepseek-v4.1-flash-abliterated-latest",
+  "source": "models.dev",
+  "model": "llmgateway-providers/morph/deepseek-v4.1-flash-abliterated-latest",
+  "name": "DeepSeek V4.1 Flash Abliterated Latest (morph)",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:llmgateway/deepseek-v4.1-flash-1214-cyber",
+  "source": "models.dev",
+  "model": "llmgateway/deepseek-v4.1-flash-1214-cyber",
+  "name": "DeepSeek V4.1 Flash 1214 Cyber",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:llmgateway/deepseek-v4.1-flash-abliterated-latest",
+  "source": "models.dev",
+  "model": "llmgateway/deepseek-v4.1-flash-abliterated-latest",
+  "name": "DeepSeek V4.1 Flash Abliterated Latest",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:llmgateway/deepseek-v4.1-flash-cyber-latest",
+  "source": "models.dev",
+  "model": "llmgateway/deepseek-v4.1-flash-cyber-latest",
+  "name": "DeepSeek V4.1 Flash Cyber Latest",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:nano-gpt/bsc-lt/alia-40b-instruct",
+  "source": "models.dev",
+  "model": "nano-gpt/bsc-lt/alia-40b-instruct",
+  "name": "ALIA 40B Instruct",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:nano-gpt/logitshq/deepseek-v4.1-flash-abliterated",
+  "source": "models.dev",
+  "model": "nano-gpt/logitshq/deepseek-v4.1-flash-abliterated",
+  "name": "DeepSeek V4.1 Flash Abliterated (Logits)",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:nano-gpt/logitshq/kimi-k3.1-pro-abliterated",
+  "source": "models.dev",
+  "model": "nano-gpt/logitshq/kimi-k3.1-pro-abliterated",
+  "name": "Kimi K3.1 Pro Abliterated (Logits)",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:nano-gpt/nipux/blitz-1",
+  "source": "models.dev",
+  "model": "nano-gpt/nipux/blitz-1",
+  "name": "Nipux Blitz-1",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:nano-gpt/openuncensored/nemochonk-nano-95b-a7b-uncensored",
+  "source": "models.dev",
+  "model": "nano-gpt/openuncensored/nemochonk-nano-95b-a7b-uncensored",
+  "name": "NemoChonk Nano 95B A7B Uncensored",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:nano-gpt/salesforce-sovereign-intelligence/sov-omni-1-mini",
+  "source": "models.dev",
+  "model": "nano-gpt/salesforce-sovereign-intelligence/sov-omni-1-mini",
+  "name": "SOV-Omni 1 Mini",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:nebius/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "source": "models.dev",
+  "model": "nebius/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+  "name": "DeepSeek V4.1 Flash 1214",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:oathbreaker/oathbreaker-hy4.1-flash",
+  "source": "models.dev",
+  "model": "oathbreaker/oathbreaker-hy4.1-flash",
+  "name": "Oathbreaker Hy4.1 Flash Abliterated",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:opencode/crux-alpha-free",
+  "source": "models.dev",
+  "model": "opencode/crux-alpha-free",
+  "name": "Crux-Alpha Free",
+  "detail": "appeared in the catalog (free)"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:prime/deepseek/deepseek-v4.1-flash",
+  "source": "models.dev",
+  "model": "prime/deepseek/deepseek-v4.1-flash",
+  "name": "DeepSeek V4.1 Flash",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:requesty/kimi-k3.2-flash",
+  "source": "models.dev",
+  "model": "requesty/kimi-k3.2-flash",
+  "name": "Kimi K3.2 Flash",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:tencent-tokenhub/kimi-k3.2-flash",
+  "source": "models.dev",
+  "model": "tencent-tokenhub/kimi-k3.2-flash",
+  "name": "Kimi K3.2 Flash",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:tokenharbor/muse-ember-1.1",
+  "source": "models.dev",
+  "model": "tokenharbor/muse-ember-1.1",
+  "name": "Muse Ember 1.1",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:tokenharbor/qwen4-35b-a3b",
+  "source": "models.dev",
+  "model": "tokenharbor/qwen4-35b-a3b",
+  "name": "Qwen4 35B-A3B",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:tokenharbor/subq-savant-1.5",
+  "source": "models.dev",
+  "model": "tokenharbor/subq-savant-1.5",
+  "name": "SubQ Savant 1.5",
+  "detail": "appeared in the catalog"
+ },
+ {
+  "date": "2026-12-31",
+  "kind": "added",
+  "weight": 1,
+  "key": "modelsdev:vultr/qwen4-35b-a3b",
+  "source": "models.dev",
+  "model": "vultr/qwen4-35b-a3b",
+  "name": "Qwen4 35B-A3B",
+  "detail": "appeared in the catalog"
+ },
+ {
   "date": "2026-12-30",
   "kind": "expiring_soon",
   "weight": 3,
@@ -2188,1815 +3998,5 @@
   "model": "huggingface/google/gemma-4-31B-it",
   "name": "Gemma 4 31B IT",
   "detail": "input $0.069/M \u2192 $0.085/M (+23%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:huggingface/google/gemma-4-31B-it",
-  "source": "models.dev",
-  "model": "huggingface/google/gemma-4-31B-it",
-  "name": "Gemma 4 31B IT",
-  "detail": "output $0.116/M \u2192 $0.142/M (+22%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:huggingface/meta-models/Muse-Glimmer-1.5-30B",
-  "source": "models.dev",
-  "model": "huggingface/meta-models/Muse-Glimmer-1.5-30B",
-  "name": "Muse Glimmer 1.5",
-  "detail": "input $0.29/M \u2192 $0.27/M (-7%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:huggingface/meta-models/Muse-Glimmer-1.5-30B",
-  "source": "models.dev",
-  "model": "huggingface/meta-models/Muse-Glimmer-1.5-30B",
-  "name": "Muse Glimmer 1.5",
-  "detail": "output $1.2/M \u2192 $1.08/M (-10%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:huggingface/zai-org/GLM-5.4",
-  "source": "models.dev",
-  "model": "huggingface/zai-org/GLM-5.4",
-  "name": "GLM-5.4",
-  "detail": "input $1/M \u2192 $0.9/M (-10%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:huggingface/zai-org/GLM-5.4",
-  "source": "models.dev",
-  "model": "huggingface/zai-org/GLM-5.4",
-  "name": "GLM-5.4",
-  "detail": "output $3.5/M \u2192 $2.4/M (-31%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:inceptron/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-  "source": "models.dev",
-  "model": "inceptron/deepseek-ai/DeepSeek-V4.1-Flash-1017",
-  "name": "DeepSeek V4.1 Flash 1017",
-  "detail": "input $0.3/M \u2192 $0.2/M (-33%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:inceptron/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-  "source": "models.dev",
-  "model": "inceptron/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-  "name": "DeepSeek V4.1 Flash 1214",
-  "detail": "input $0.12/M \u2192 $0.1/M (-17%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:kilo/cognitivecomputations/dolphin-mistral-24b-venice-edition",
-  "source": "models.dev",
-  "model": "kilo/cognitivecomputations/dolphin-mistral-24b-venice-edition",
-  "name": "Venice: Uncensored",
-  "detail": "input $0.1/M \u2192 $0.2/M (+100%) \u2014 also on 2 other listings"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:kilo/cognitivecomputations/dolphin-mistral-24b-venice-edition",
-  "source": "models.dev",
-  "model": "kilo/cognitivecomputations/dolphin-mistral-24b-venice-edition",
-  "name": "Venice: Uncensored",
-  "detail": "output $0.45/M \u2192 $0.9/M (+100%) \u2014 also on 2 other listings"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:llmgateway-providers/canopywave/deepseek-v4.1-flash-1214",
-  "source": "models.dev",
-  "model": "llmgateway-providers/canopywave/deepseek-v4.1-flash-1214",
-  "name": "DeepSeek V4.1 Flash 1214 (CanopyWave)",
-  "detail": "input $0.3/M \u2192 $0.09/M (-70%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:llmgateway-providers/canopywave/deepseek-v4.1-flash-1214",
-  "source": "models.dev",
-  "model": "llmgateway-providers/canopywave/deepseek-v4.1-flash-1214",
-  "name": "DeepSeek V4.1 Flash 1214 (CanopyWave)",
-  "detail": "output $1.2/M \u2192 $0.35/M (-71%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:llmgateway-providers/canopywave/deepseek-v4.1-flash-latest",
-  "source": "models.dev",
-  "model": "llmgateway-providers/canopywave/deepseek-v4.1-flash-latest",
-  "name": "DeepSeek V4.1 Flash Latest (CanopyWave)",
-  "detail": "input $0.3/M \u2192 $0.09/M (-70%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:llmgateway-providers/canopywave/deepseek-v4.1-flash-latest",
-  "source": "models.dev",
-  "model": "llmgateway-providers/canopywave/deepseek-v4.1-flash-latest",
-  "name": "DeepSeek V4.1 Flash Latest (CanopyWave)",
-  "detail": "output $1.2/M \u2192 $0.35/M (-71%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:llmgateway/deepseek-v4.1-flash-1214",
-  "source": "models.dev",
-  "model": "llmgateway/deepseek-v4.1-flash-1214",
-  "name": "DeepSeek V4.1 Flash 1214",
-  "detail": "input $0.1/M \u2192 $0.09/M (-10%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:llmgateway/deepseek-v4.1-flash-1214",
-  "source": "models.dev",
-  "model": "llmgateway/deepseek-v4.1-flash-1214",
-  "name": "DeepSeek V4.1 Flash 1214",
-  "detail": "output $0.4/M \u2192 $0.35/M (-13%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:llmgateway/deepseek-v4.1-flash-latest",
-  "source": "models.dev",
-  "model": "llmgateway/deepseek-v4.1-flash-latest",
-  "name": "deepseek-v4.1-flash-latest",
-  "detail": "input $0.1/M \u2192 $0.09/M (-10%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:llmgateway/deepseek-v4.1-flash-latest",
-  "source": "models.dev",
-  "model": "llmgateway/deepseek-v4.1-flash-latest",
-  "name": "deepseek-v4.1-flash-latest",
-  "detail": "output $0.4/M \u2192 $0.35/M (-13%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:nano-gpt/deepseek/deepseek-v4.1-flash-1017-abliterated",
-  "source": "models.dev",
-  "model": "nano-gpt/deepseek/deepseek-v4.1-flash-1017-abliterated",
-  "name": "DeepSeek V4.1 Flash 1017 Abliterated",
-  "detail": "input $0.1875/M \u2192 $0.375/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:nano-gpt/deepseek/deepseek-v4.1-flash-1017-abliterated",
-  "source": "models.dev",
-  "model": "nano-gpt/deepseek/deepseek-v4.1-flash-1017-abliterated",
-  "name": "DeepSeek V4.1 Flash 1017 Abliterated",
-  "detail": "output $0.75/M \u2192 $1.5/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:nano-gpt/deepseek/deepseek-v4.1-flash-1017-abliterated:thinking",
-  "source": "models.dev",
-  "model": "nano-gpt/deepseek/deepseek-v4.1-flash-1017-abliterated:thinking",
-  "name": "DeepSeek V4.1 Flash 1017 Abliterated Thinking",
-  "detail": "input $0.1875/M \u2192 $0.375/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:nano-gpt/deepseek/deepseek-v4.1-flash-1017-abliterated:thinking",
-  "source": "models.dev",
-  "model": "nano-gpt/deepseek/deepseek-v4.1-flash-1017-abliterated:thinking",
-  "name": "DeepSeek V4.1 Flash 1017 Abliterated Thinking",
-  "detail": "output $0.75/M \u2192 $1.5/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:nano-gpt/google/gemma-4-26b-a4b-it:thinking",
-  "source": "models.dev",
-  "model": "nano-gpt/google/gemma-4-26b-a4b-it:thinking",
-  "name": "Gemma 4 26B A4B Thinking",
-  "detail": "input $0.05625/M \u2192 $0.075/M (+33%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:nano-gpt/google/gemma-4-26b-a4b-it:thinking",
-  "source": "models.dev",
-  "model": "nano-gpt/google/gemma-4-26b-a4b-it:thinking",
-  "name": "Gemma 4 26B A4B Thinking",
-  "detail": "output $0.16875/M \u2192 $0.225/M (+33%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:obscurify/qwen/qwen3.8-27b",
-  "source": "models.dev",
-  "model": "obscurify/qwen/qwen3.8-27b",
-  "name": "Qwen3.8 27B",
-  "detail": "output $1.82/M \u2192 $1.755/M (-4%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:openrouter/google/gemma-4-26b-a4b-it",
-  "source": "models.dev",
-  "model": "openrouter/google/gemma-4-26b-a4b-it",
-  "name": "Gemma 4 26B A4B IT",
-  "detail": "input $0.05625/M \u2192 $0.075/M (+33%) \u2014 also on 1 other listing"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:openrouter/google/gemma-4-26b-a4b-it",
-  "source": "models.dev",
-  "model": "openrouter/google/gemma-4-26b-a4b-it",
-  "name": "Gemma 4 26B A4B IT",
-  "detail": "output $0.16875/M \u2192 $0.225/M (+33%) \u2014 also on 1 other listing"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:openrouter/google/gemma-4-31b-it",
-  "source": "models.dev",
-  "model": "openrouter/google/gemma-4-31b-it",
-  "name": "Gemma 4 31B IT",
-  "detail": "input $0.069/M \u2192 $0.085/M (+23%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:openrouter/google/gemma-4-31b-it",
-  "source": "models.dev",
-  "model": "openrouter/google/gemma-4-31b-it",
-  "name": "Gemma 4 31B IT",
-  "detail": "output $0.116/M \u2192 $0.142/M (+22%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:openrouter/inclusionai/ling-3.1-flash",
-  "source": "models.dev",
-  "model": "openrouter/inclusionai/ling-3.1-flash",
-  "name": "Ling 3.1 Flash",
-  "detail": "input $0.075/M \u2192 $0.4/M (+433%) \u2014 also on 1 other listing"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:openrouter/inclusionai/ling-3.1-flash",
-  "source": "models.dev",
-  "model": "openrouter/inclusionai/ling-3.1-flash",
-  "name": "Ling 3.1 Flash",
-  "detail": "output $0.225/M \u2192 $1.2/M (+433%) \u2014 also on 1 other listing"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:openrouter/meta/muse-glimmer-1.5",
-  "source": "models.dev",
-  "model": "openrouter/meta/muse-glimmer-1.5",
-  "name": "Muse Glimmer 1.5",
-  "detail": "input $0.29/M \u2192 $0.3/M (+3%) \u2014 also on 1 other listing"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:openrouter/nvidia/nemotron-3.5-lightning",
-  "source": "models.dev",
-  "model": "openrouter/nvidia/nemotron-3.5-lightning",
-  "name": "Nemotron 3.5 Lightning 30B A3B",
-  "detail": "input $0.025/M \u2192 $0.05/M (+100%) \u2014 also on 1 other listing"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:openrouter/nvidia/nemotron-3.5-lightning",
-  "source": "models.dev",
-  "model": "openrouter/nvidia/nemotron-3.5-lightning",
-  "name": "Nemotron 3.5 Lightning 30B A3B",
-  "detail": "output $0.1/M \u2192 $0.16/M (+60%) \u2014 also on 1 other listing"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:openrouter/qwen/qwen3.8-27b",
-  "source": "models.dev",
-  "model": "openrouter/qwen/qwen3.8-27b",
-  "name": "Qwen3.8 27B",
-  "detail": "input $0.035/M \u2192 $0.06/M (+71%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:openrouter/qwen/qwen3.8-27b",
-  "source": "models.dev",
-  "model": "openrouter/qwen/qwen3.8-27b",
-  "name": "Qwen3.8 27B",
-  "detail": "output $1.5/M \u2192 $1.96/M (+31%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/deepseek-v4.1-flash",
-  "source": "models.dev",
-  "model": "saygm/deepseek-v4.1-flash",
-  "name": "DeepSeek V4.1 Flash",
-  "detail": "input $0.2781/M \u2192 $0.24411/M (-12%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/deepseek-v4.1-flash",
-  "source": "models.dev",
-  "model": "saygm/deepseek-v4.1-flash",
-  "name": "DeepSeek V4.1 Flash",
-  "detail": "output $1.1124/M \u2192 $0.97644/M (-12%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-3-pro-image",
-  "source": "models.dev",
-  "model": "saygm/gemini-3-pro-image",
-  "name": "Nano Banana Pro",
-  "detail": "input $1.648/M \u2192 $1.545/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-3-pro-image",
-  "source": "models.dev",
-  "model": "saygm/gemini-3-pro-image",
-  "name": "Nano Banana Pro",
-  "detail": "output $9.888/M \u2192 $9.27/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-3.1-pro-preview",
-  "source": "models.dev",
-  "model": "saygm/gemini-3.1-pro-preview",
-  "name": "Gemini 3.1 Pro Preview",
-  "detail": "input $1.648/M \u2192 $1.545/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-3.1-pro-preview",
-  "source": "models.dev",
-  "model": "saygm/gemini-3.1-pro-preview",
-  "name": "Gemini 3.1 Pro Preview",
-  "detail": "output $9.888/M \u2192 $9.27/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-3.5-flash-lite",
-  "source": "models.dev",
-  "model": "saygm/gemini-3.5-flash-lite",
-  "name": "Gemini 3.5 Flash Lite",
-  "detail": "input $0.2472/M \u2192 $0.23175/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-3.5-flash-lite",
-  "source": "models.dev",
-  "model": "saygm/gemini-3.5-flash-lite",
-  "name": "Gemini 3.5 Flash Lite",
-  "detail": "output $2.06/M \u2192 $1.93125/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-3.6-flash",
-  "source": "models.dev",
-  "model": "saygm/gemini-3.6-flash",
-  "name": "Gemini 3.6 Flash",
-  "detail": "input $0.618/M \u2192 $0.579375/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-3.6-flash",
-  "source": "models.dev",
-  "model": "saygm/gemini-3.6-flash",
-  "name": "Gemini 3.6 Flash",
-  "detail": "output $3.09/M \u2192 $2.896875/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-3.8-flash",
-  "source": "models.dev",
-  "model": "saygm/gemini-3.8-flash",
-  "name": "Gemini 3.8 Flash",
-  "detail": "input $0.618/M \u2192 $0.579375/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-3.8-flash",
-  "source": "models.dev",
-  "model": "saygm/gemini-3.8-flash",
-  "name": "Gemini 3.8 Flash",
-  "detail": "output $3.09/M \u2192 $2.896875/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-4-carbon",
-  "source": "models.dev",
-  "model": "saygm/gemini-4-carbon",
-  "name": "Gemini 4 Carbon",
-  "detail": "input $3.296/M \u2192 $3.09/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-4-carbon",
-  "source": "models.dev",
-  "model": "saygm/gemini-4-carbon",
-  "name": "Gemini 4 Carbon",
-  "detail": "output $16.48/M \u2192 $15.45/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-4-hydrogen",
-  "source": "models.dev",
-  "model": "saygm/gemini-4-hydrogen",
-  "name": "Gemini 4 Hydrogen",
-  "detail": "input $1.236/M \u2192 $1.15875/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-4-hydrogen",
-  "source": "models.dev",
-  "model": "saygm/gemini-4-hydrogen",
-  "name": "Gemini 4 Hydrogen",
-  "detail": "output $6.18/M \u2192 $5.79375/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-4-neon",
-  "source": "models.dev",
-  "model": "saygm/gemini-4-neon",
-  "name": "Gemini 4 Neon",
-  "detail": "input $2.472/M \u2192 $2.3175/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-4-neon",
-  "source": "models.dev",
-  "model": "saygm/gemini-4-neon",
-  "name": "Gemini 4 Neon",
-  "detail": "output $12.36/M \u2192 $11.5875/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-nano-banana-2.1",
-  "source": "models.dev",
-  "model": "saygm/gemini-nano-banana-2.1",
-  "name": "Nano Banana 2.1",
-  "detail": "input $1.236/M \u2192 $1.15875/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gemini-nano-banana-2.1",
-  "source": "models.dev",
-  "model": "saygm/gemini-nano-banana-2.1",
-  "name": "Nano Banana 2.1",
-  "detail": "output $6.18/M \u2192 $5.79375/M (-6%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-5.4",
-  "source": "models.dev",
-  "model": "saygm/gpt-5.4",
-  "name": "GPT-5.4",
-  "detail": "input $2.06/M \u2192 $1.2875/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-5.4",
-  "source": "models.dev",
-  "model": "saygm/gpt-5.4",
-  "name": "GPT-5.4",
-  "detail": "output $12.36/M \u2192 $7.725/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-5.5",
-  "source": "models.dev",
-  "model": "saygm/gpt-5.5",
-  "name": "GPT-5.5",
-  "detail": "input $4.12/M \u2192 $2.575/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-5.5",
-  "source": "models.dev",
-  "model": "saygm/gpt-5.5",
-  "name": "GPT-5.5",
-  "detail": "output $24.72/M \u2192 $15.45/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-5.6-sol",
-  "source": "models.dev",
-  "model": "saygm/gpt-5.6-sol",
-  "name": "GPT-5.6 Sol",
-  "detail": "input $4.12/M \u2192 $2.575/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-5.6-sol",
-  "source": "models.dev",
-  "model": "saygm/gpt-5.6-sol",
-  "name": "GPT-5.6 Sol",
-  "detail": "output $24.72/M \u2192 $15.45/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-5.6-terra",
-  "source": "models.dev",
-  "model": "saygm/gpt-5.6-terra",
-  "name": "GPT-5.6 Terra",
-  "detail": "input $1.648/M \u2192 $1.03/M (-37%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-5.6-terra",
-  "source": "models.dev",
-  "model": "saygm/gpt-5.6-terra",
-  "name": "GPT-5.6 Terra",
-  "detail": "output $9.888/M \u2192 $6.18/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6-astra",
-  "source": "models.dev",
-  "model": "saygm/gpt-6-astra",
-  "name": "GPT-6 Astra",
-  "detail": "input $8.24/M \u2192 $5.15/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6-astra",
-  "source": "models.dev",
-  "model": "saygm/gpt-6-astra",
-  "name": "GPT-6 Astra",
-  "detail": "output $41.2/M \u2192 $25.75/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6-sol",
-  "source": "models.dev",
-  "model": "saygm/gpt-6-sol",
-  "name": "GPT-6 Sol",
-  "detail": "input $1.648/M \u2192 $1.03/M (-37%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6-sol",
-  "source": "models.dev",
-  "model": "saygm/gpt-6-sol",
-  "name": "GPT-6 Sol",
-  "detail": "output $8.24/M \u2192 $5.15/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6.1-sol",
-  "source": "models.dev",
-  "model": "saygm/gpt-6.1-sol",
-  "name": "GPT-6.1 Sol",
-  "detail": "input $1.648/M \u2192 $1.03/M (-37%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6.1-sol",
-  "source": "models.dev",
-  "model": "saygm/gpt-6.1-sol",
-  "name": "GPT-6.1 Sol",
-  "detail": "output $8.24/M \u2192 $5.15/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6.1-terra",
-  "source": "models.dev",
-  "model": "saygm/gpt-6.1-terra",
-  "name": "GPT-6.1 Terra",
-  "detail": "input $0.824/M \u2192 $0.515/M (-37%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6.1-terra",
-  "source": "models.dev",
-  "model": "saygm/gpt-6.1-terra",
-  "name": "GPT-6.1 Terra",
-  "detail": "output $4.12/M \u2192 $2.575/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6.2-astra",
-  "source": "models.dev",
-  "model": "saygm/gpt-6.2-astra",
-  "name": "GPT-6.2 Astra",
-  "detail": "input $6.592/M \u2192 $4.12/M (-37%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6.2-astra",
-  "source": "models.dev",
-  "model": "saygm/gpt-6.2-astra",
-  "name": "GPT-6.2 Astra",
-  "detail": "output $32.96/M \u2192 $20.6/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6.2-sol",
-  "source": "models.dev",
-  "model": "saygm/gpt-6.2-sol",
-  "name": "GPT-6.2 Sol",
-  "detail": "input $1.648/M \u2192 $1.03/M (-37%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6.2-sol",
-  "source": "models.dev",
-  "model": "saygm/gpt-6.2-sol",
-  "name": "GPT-6.2 Sol",
-  "detail": "output $8.24/M \u2192 $5.15/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6.3-astra",
-  "source": "models.dev",
-  "model": "saygm/gpt-6.3-astra",
-  "name": "GPT-6.3 Astra",
-  "detail": "input $6.592/M \u2192 $4.12/M (-37%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:saygm/gpt-6.3-astra",
-  "source": "models.dev",
-  "model": "saygm/gpt-6.3-astra",
-  "name": "GPT-6.3 Astra",
-  "detail": "output $32.96/M \u2192 $20.6/M (-38%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
-  "source": "models.dev",
-  "model": "togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
-  "name": "DeepSeek V4.1 Flash 1214 Spot",
-  "detail": "input $0.06/M \u2192 $0.075/M (+25%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
-  "source": "models.dev",
-  "model": "togetherai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
-  "name": "DeepSeek V4.1 Flash 1214 Spot",
-  "detail": "output $0.24/M \u2192 $0.3/M (+25%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:trustedrouter/deepseek/deepseek-v4.1-flash-1214",
-  "source": "models.dev",
-  "model": "trustedrouter/deepseek/deepseek-v4.1-flash-1214",
-  "name": "DeepSeek V4.1 Flash 1214",
-  "detail": "input $0.0422/M \u2192 $0.030595/M (-28%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:trustedrouter/deepseek/deepseek-v4.1-flash-1214",
-  "source": "models.dev",
-  "model": "trustedrouter/deepseek/deepseek-v4.1-flash-1214",
-  "name": "DeepSeek V4.1 Flash 1214",
-  "detail": "output $0.250035/M \u2192 $0.180405/M (-28%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:trustedrouter/z-ai/glm-5.3-flash",
-  "source": "models.dev",
-  "model": "trustedrouter/z-ai/glm-5.3-flash",
-  "name": "GLM 5.3 Flash",
-  "detail": "input $0.026375/M \u2192 $0.05275/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:trustedrouter/z-ai/glm-5.3-flash",
-  "source": "models.dev",
-  "model": "trustedrouter/z-ai/glm-5.3-flash",
-  "name": "GLM 5.3 Flash",
-  "detail": "output $0.07385/M \u2192 $0.211/M (+186%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/abliteration-abliterated-model-large-flash",
-  "source": "models.dev",
-  "model": "venice/abliteration-abliterated-model-large-flash",
-  "name": "Abliterated Large Flash",
-  "detail": "input $0.625/M \u2192 $1.25/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/abliteration-abliterated-model-large-flash",
-  "source": "models.dev",
-  "model": "venice/abliteration-abliterated-model-large-flash",
-  "name": "Abliterated Large Flash",
-  "detail": "output $1.25/M \u2192 $2.5/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/abliteration-abliterated-model-large-flash-v2",
-  "source": "models.dev",
-  "model": "venice/abliteration-abliterated-model-large-flash-v2",
-  "name": "Abliterated Large Flash v2",
-  "detail": "input $0.625/M \u2192 $1.25/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/abliteration-abliterated-model-large-flash-v2",
-  "source": "models.dev",
-  "model": "venice/abliteration-abliterated-model-large-flash-v2",
-  "name": "Abliterated Large Flash v2",
-  "detail": "output $1.25/M \u2192 $2.5/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/abliteration-abliterated-model-large-v2",
-  "source": "models.dev",
-  "model": "venice/abliteration-abliterated-model-large-v2",
-  "name": "Abliterated Large V2",
-  "detail": "input $1.5/M \u2192 $3/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/abliteration-abliterated-model-large-v2",
-  "source": "models.dev",
-  "model": "venice/abliteration-abliterated-model-large-v2",
-  "name": "Abliterated Large V2",
-  "detail": "output $2.5/M \u2192 $5/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/aion-labs-aion-3-0",
-  "source": "models.dev",
-  "model": "venice/aion-labs-aion-3-0",
-  "name": "Aion 3.0",
-  "detail": "input $1.875/M \u2192 $3.75/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/aion-labs-aion-3-0",
-  "source": "models.dev",
-  "model": "venice/aion-labs-aion-3-0",
-  "name": "Aion 3.0",
-  "detail": "output $3.75/M \u2192 $7.5/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/aion-labs-aion-3-0-mini",
-  "source": "models.dev",
-  "model": "venice/aion-labs-aion-3-0-mini",
-  "name": "Aion 3.0 Mini",
-  "detail": "input $0.4375/M \u2192 $0.875/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/aion-labs-aion-3-0-mini",
-  "source": "models.dev",
-  "model": "venice/aion-labs-aion-3-0-mini",
-  "name": "Aion 3.0 Mini",
-  "detail": "output $0.875/M \u2192 $1.75/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/aion-labs-aion-3-5",
-  "source": "models.dev",
-  "model": "venice/aion-labs-aion-3-5",
-  "name": "Aion 3.5",
-  "detail": "input $1.875/M \u2192 $3.75/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/aion-labs-aion-3-5",
-  "source": "models.dev",
-  "model": "venice/aion-labs-aion-3-5",
-  "name": "Aion 3.5",
-  "detail": "output $3.75/M \u2192 $7.5/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/aion-labs-aion-3-5-mini",
-  "source": "models.dev",
-  "model": "venice/aion-labs-aion-3-5-mini",
-  "name": "Aion 3.5 Mini",
-  "detail": "input $0.4375/M \u2192 $0.875/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/aion-labs-aion-3-5-mini",
-  "source": "models.dev",
-  "model": "venice/aion-labs-aion-3-5-mini",
-  "name": "Aion 3.5 Mini",
-  "detail": "output $0.875/M \u2192 $1.75/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/arlen-1",
-  "source": "models.dev",
-  "model": "venice/arlen-1",
-  "name": "Arlen",
-  "detail": "input $1.875/M \u2192 $3.75/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/arlen-1",
-  "source": "models.dev",
-  "model": "venice/arlen-1",
-  "name": "Arlen",
-  "detail": "output $6.25/M \u2192 $12.5/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/deepseek-v4-1-flash-1017-uncensored",
-  "source": "models.dev",
-  "model": "venice/deepseek-v4-1-flash-1017-uncensored",
-  "name": "DeepSeek V4.1 Flash 1017 Uncensored",
-  "detail": "input $0.165/M \u2192 $0.33/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/deepseek-v4-1-flash-1017-uncensored",
-  "source": "models.dev",
-  "model": "venice/deepseek-v4-1-flash-1017-uncensored",
-  "name": "DeepSeek V4.1 Flash 1017 Uncensored",
-  "detail": "output $0.66/M \u2192 $1.32/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/deepseek-v4-1-flash-1214-unrestricted",
-  "source": "models.dev",
-  "model": "venice/deepseek-v4-1-flash-1214-unrestricted",
-  "name": "DeepSeek V4.1 Flash 1214 Unrestricted",
-  "detail": "input $0.075/M \u2192 $0.15/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/deepseek-v4-1-flash-1214-unrestricted",
-  "source": "models.dev",
-  "model": "venice/deepseek-v4-1-flash-1214-unrestricted",
-  "name": "DeepSeek V4.1 Flash 1214 Unrestricted",
-  "detail": "output $0.3/M \u2192 $0.6/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/deepseek-v4-1-flash-uncensored",
-  "source": "models.dev",
-  "model": "venice/deepseek-v4-1-flash-uncensored",
-  "name": "DeepSeek V4.1 Flash Uncensored",
-  "detail": "input $0.165/M \u2192 $0.33/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/deepseek-v4-1-flash-uncensored",
-  "source": "models.dev",
-  "model": "venice/deepseek-v4-1-flash-uncensored",
-  "name": "DeepSeek V4.1 Flash Uncensored",
-  "detail": "output $0.66/M \u2192 $1.32/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/glm-5-3-flash-uncensored",
-  "source": "models.dev",
-  "model": "venice/glm-5-3-flash-uncensored",
-  "name": "GLM 5.3 Flash Uncensored",
-  "detail": "input $0.0825/M \u2192 $0.165/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/glm-5-3-flash-uncensored",
-  "source": "models.dev",
-  "model": "venice/glm-5-3-flash-uncensored",
-  "name": "GLM 5.3 Flash Uncensored",
-  "detail": "output $0.275/M \u2192 $0.55/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/obliteratus-kimi-k3-1-pro",
-  "source": "models.dev",
-  "model": "venice/obliteratus-kimi-k3-1-pro",
-  "name": "Obliteratus Kimi K3.1 Pro",
-  "detail": "input $1/M \u2192 $2/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/obliteratus-kimi-k3-1-pro",
-  "source": "models.dev",
-  "model": "venice/obliteratus-kimi-k3-1-pro",
-  "name": "Obliteratus Kimi K3.1 Pro",
-  "detail": "output $5/M \u2192 $10/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/olafangensan-glm-4.7-flash-heretic",
-  "source": "models.dev",
-  "model": "venice/olafangensan-glm-4.7-flash-heretic",
-  "name": "GLM 4.7 Flash Heretic",
-  "detail": "input $0.035/M \u2192 $0.07/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/olafangensan-glm-4.7-flash-heretic",
-  "source": "models.dev",
-  "model": "venice/olafangensan-glm-4.7-flash-heretic",
-  "name": "GLM 4.7 Flash Heretic",
-  "detail": "output $0.2/M \u2192 $0.4/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/qwen-3-6-plus",
-  "source": "models.dev",
-  "model": "venice/qwen-3-6-plus",
-  "name": "Qwen 3.6 Plus Uncensored",
-  "detail": "input $0.3125/M \u2192 $0.625/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/qwen-3-6-plus",
-  "source": "models.dev",
-  "model": "venice/qwen-3-6-plus",
-  "name": "Qwen 3.6 Plus Uncensored",
-  "detail": "output $1.875/M \u2192 $3.75/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/qwen-3-8-27b",
-  "source": "models.dev",
-  "model": "venice/qwen-3-8-27b",
-  "name": "Qwen 3.8 27B",
-  "detail": "input $0.225/M \u2192 $0.45/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/qwen-3-8-27b",
-  "source": "models.dev",
-  "model": "venice/qwen-3-8-27b",
-  "name": "Qwen 3.8 27B",
-  "detail": "output $1.6/M \u2192 $3.2/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/venice-uncensored-1-2",
-  "source": "models.dev",
-  "model": "venice/venice-uncensored-1-2",
-  "name": "Venice Uncensored 1.2",
-  "detail": "input $0.1/M \u2192 $0.2/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/venice-uncensored-1-2",
-  "source": "models.dev",
-  "model": "venice/venice-uncensored-1-2",
-  "name": "Venice Uncensored 1.2",
-  "detail": "output $0.45/M \u2192 $0.9/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/venice-uncensored-role-play",
-  "source": "models.dev",
-  "model": "venice/venice-uncensored-role-play",
-  "name": "Venice Role Play Uncensored",
-  "detail": "input $0.25/M \u2192 $0.5/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:venice/venice-uncensored-role-play",
-  "source": "models.dev",
-  "model": "venice/venice-uncensored-role-play",
-  "name": "Venice Role Play Uncensored",
-  "detail": "output $1/M \u2192 $2/M (+100%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:amazon/ergo-1.0:batch",
-  "source": "openrouter",
-  "model": "amazon/ergo-1.0:batch",
-  "name": "Amazon Ergo (batch)",
-  "detail": "input $0.485/M \u2192 $0.5/M (+3%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:amazon/ergo-1.0:batch",
-  "source": "openrouter",
-  "model": "amazon/ergo-1.0:batch",
-  "name": "Amazon Ergo (batch)",
-  "detail": "output $1.466/M \u2192 $1.337/M (-9%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:deepseek/deepseek-v4.1-flash-1214",
-  "source": "openrouter",
-  "model": "deepseek/deepseek-v4.1-flash-1214",
-  "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-  "detail": "input $0.15/M \u2192 $0.02/M (-87%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:deepseek/deepseek-v4.1-flash-1214",
-  "source": "openrouter",
-  "model": "deepseek/deepseek-v4.1-flash-1214",
-  "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-  "detail": "output $0.6/M \u2192 $0.1/M (-83%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
-  "source": "openrouter",
-  "model": "deepseek/deepseek-v4.1-flash-1214:batch",
-  "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-  "detail": "input $0.015/M \u2192 $0.023/M (+53%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:deepseek/deepseek-v4.1-flash-1214:batch",
-  "source": "openrouter",
-  "model": "deepseek/deepseek-v4.1-flash-1214:batch",
-  "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-  "detail": "output $0.086/M \u2192 $0.135/M (+57%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:google/gemma-4-31b-it",
-  "source": "openrouter",
-  "model": "google/gemma-4-31b-it",
-  "name": "Google: Gemma 4 31B",
-  "detail": "input $0.069/M \u2192 $0.08/M (+16%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:google/gemma-4-31b-it",
-  "source": "openrouter",
-  "model": "google/gemma-4-31b-it",
-  "name": "Google: Gemma 4 31B",
-  "detail": "output $0.116/M \u2192 $0.133/M (+15%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:qwen/qwen3-coder-30b-a3b-instruct",
-  "source": "openrouter",
-  "model": "qwen/qwen3-coder-30b-a3b-instruct",
-  "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-  "detail": "input $0.15/M \u2192 $0.07/M (-53%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:qwen/qwen3-coder-30b-a3b-instruct",
-  "source": "openrouter",
-  "model": "qwen/qwen3-coder-30b-a3b-instruct",
-  "name": "Qwen: Qwen3 Coder 30B A3B Instruct",
-  "detail": "output $0.6/M \u2192 $0.28/M (-53%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:qwen/qwen3.8-27b",
-  "source": "openrouter",
-  "model": "qwen/qwen3.8-27b",
-  "name": "Qwen: Qwen3.8 27B",
-  "detail": "input $0.04/M \u2192 $0.06/M (+50%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:qwen/qwen3.8-27b",
-  "source": "openrouter",
-  "model": "qwen/qwen3.8-27b",
-  "name": "Qwen: Qwen3.8 27B",
-  "detail": "output $2.3/M \u2192 $1.96/M (-15%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:~deepseek/deepseek-flash-latest",
-  "source": "openrouter",
-  "model": "~deepseek/deepseek-flash-latest",
-  "name": "DeepSeek: DeepSeek Flash Latest",
-  "detail": "input $0.15/M \u2192 $0.02/M (-87%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "openrouter:~deepseek/deepseek-flash-latest",
-  "source": "openrouter",
-  "model": "~deepseek/deepseek-flash-latest",
-  "name": "DeepSeek: DeepSeek Flash Latest",
-  "detail": "output $0.6/M \u2192 $0.1/M (-83%)"
- },
- {
-  "date": "2026-12-29",
-  "kind": "added",
-  "weight": 1,
-  "key": "modelsdev:aihubmix/gemini-helium",
-  "source": "models.dev",
-  "model": "aihubmix/gemini-helium",
-  "name": "Gemini Helium",
-  "detail": "appeared in the catalog"
- },
- {
-  "date": "2026-12-29",
-  "kind": "added",
-  "weight": 1,
-  "key": "modelsdev:fireworks-ai/accounts/fireworks/routers/glm-5p4-spot",
-  "source": "models.dev",
-  "model": "fireworks-ai/accounts/fireworks/routers/glm-5p4-spot",
-  "name": "GLM-5.4 Spot",
-  "detail": "appeared in the catalog"
- },
- {
-  "date": "2026-12-29",
-  "kind": "added",
-  "weight": 1,
-  "key": "modelsdev:llmgateway-providers/deepinfra/ling-3.3-flash",
-  "source": "models.dev",
-  "model": "llmgateway-providers/deepinfra/ling-3.3-flash",
-  "name": "Ling 3.3 Flash (DeepInfra)",
-  "detail": "appeared in the catalog"
- },
- {
-  "date": "2026-12-29",
-  "kind": "added",
-  "weight": 1,
-  "key": "modelsdev:llmgateway/kimi-k3.2-flash",
-  "source": "models.dev",
-  "model": "llmgateway/kimi-k3.2-flash",
-  "name": "Kimi K3.2 Flash",
-  "detail": "appeared in the catalog"
- },
- {
-  "date": "2026-12-29",
-  "kind": "added",
-  "weight": 1,
-  "key": "modelsdev:llmgateway/ling-3.3-flash",
-  "source": "models.dev",
-  "model": "llmgateway/ling-3.3-flash",
-  "name": "Ling 3.3 Flash",
-  "detail": "appeared in the catalog"
- },
- {
-  "date": "2026-12-29",
-  "kind": "added",
-  "weight": 1,
-  "key": "modelsdev:moonshotai-cn/kimi-k3.2-flash",
-  "source": "models.dev",
-  "model": "moonshotai-cn/kimi-k3.2-flash",
-  "name": "Kimi K3.2 Flash",
-  "detail": "appeared in the catalog"
- },
- {
-  "date": "2026-12-29",
-  "kind": "added",
-  "weight": 1,
-  "key": "modelsdev:moonshotai/kimi-k3.2-flash",
-  "source": "models.dev",
-  "model": "moonshotai/kimi-k3.2-flash",
-  "name": "Kimi K3.2 Flash",
-  "detail": "appeared in the catalog"
- },
- {
-  "date": "2026-12-29",
-  "kind": "added",
-  "weight": 1,
-  "key": "modelsdev:nano-gpt/deepseek/deepseek-v4.1-flash-abliterated-fast",
-  "source": "models.dev",
-  "model": "nano-gpt/deepseek/deepseek-v4.1-flash-abliterated-fast",
-  "name": "DeepSeek V4.1 Flash Abliterated Fast",
-  "detail": "appeared in the catalog"
- },
- {
-  "date": "2026-12-29",
-  "kind": "added",
-  "weight": 1,
-  "key": "modelsdev:novita-ai/inclusionai/ling-3.3-flash",
-  "source": "models.dev",
-  "model": "novita-ai/inclusionai/ling-3.3-flash",
-  "name": "Ling 3.3 Flash",
-  "detail": "appeared in the catalog"
- },
- {
-  "date": "2026-12-29",
-  "kind": "added",
-  "weight": 1,
-  "key": "modelsdev:ofox/google/gemini-4-carbon",
-  "source": "models.dev",
-  "model": "ofox/google/gemini-4-carbon",
-  "name": "Gemini 4 Carbon",
-  "detail": "appeared in the catalog"
- },
- {
-  "date": "2026-12-29",
-  "kind": "added",
-  "weight": 1,
-  "key": "modelsdev:ofox/google/gemini-4-neon",
-  "source": "models.dev",
-  "model": "ofox/google/gemini-4-neon",
-  "name": "Gemini 4 Neon",
-  "detail": "appeared in the catalog"
- },
- {
-  "date": "2026-12-28",
-  "kind": "expiring_soon",
-  "weight": 3,
-  "key": "openrouter:anthropic/claude-opus-4.1",
-  "source": "openrouter",
-  "model": "anthropic/claude-opus-4.1",
-  "name": "Anthropic: Claude Opus 4.1",
-  "detail": "retires in 11 days (2027-01-08)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "expiring_soon",
-  "weight": 3,
-  "key": "openrouter:anthropic/claude-opus-4.1:batch",
-  "source": "openrouter",
-  "model": "anthropic/claude-opus-4.1:batch",
-  "name": "Anthropic: Claude Opus 4.1 (batch)",
-  "detail": "retires in 0 days (2026-12-28)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "expiring_soon",
-  "weight": 3,
-  "key": "openrouter:google/gemini-2.5-pro-preview",
-  "source": "openrouter",
-  "model": "google/gemini-2.5-pro-preview",
-  "name": "Google: Gemini 2.5 Pro Preview 06-05",
-  "detail": "retires in 0 days (2026-12-28)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "expiring_soon",
-  "weight": 3,
-  "key": "openrouter:google/gemini-3-pro-image-preview",
-  "source": "openrouter",
-  "model": "google/gemini-3-pro-image-preview",
-  "name": "Google: Nano Banana Pro (Gemini 3 Pro Image Preview)",
-  "detail": "retires in 0 days (2026-12-28)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "expiring_soon",
-  "weight": 3,
-  "key": "openrouter:google/gemini-3.1-flash-image-preview",
-  "source": "openrouter",
-  "model": "google/gemini-3.1-flash-image-preview",
-  "name": "Google: Nano Banana 2 (Gemini 3.1 Flash Image Preview)",
-  "detail": "retires in 0 days (2026-12-28)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "expiring_soon",
-  "weight": 3,
-  "key": "openrouter:google/gemini-3.1-flash-lite-preview",
-  "source": "openrouter",
-  "model": "google/gemini-3.1-flash-lite-preview",
-  "name": "Google: Gemini 3.1 Flash Lite Preview",
-  "detail": "retires in 0 days (2026-12-28)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "expiring_soon",
-  "weight": 3,
-  "key": "openrouter:inclusionai/lingsante-3.1-air-vl",
-  "source": "openrouter",
-  "model": "inclusionai/lingsante-3.1-air-vl",
-  "name": "inclusionAI: LingSante 3.1 Air VL",
-  "detail": "retires in 13 days (2027-01-10)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "expiring_soon",
-  "weight": 3,
-  "key": "openrouter:microsoft/phi-4",
-  "source": "openrouter",
-  "model": "microsoft/phi-4",
-  "name": "Microsoft: Phi 4",
-  "detail": "retires in 3 days (2026-12-31)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "expiring_soon",
-  "weight": 3,
-  "key": "openrouter:mistralai/codestral-2508",
-  "source": "openrouter",
-  "model": "mistralai/codestral-2508",
-  "name": "Mistral: Codestral 2508",
-  "detail": "retires in 3 days (2026-12-31)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "expiring_soon",
-  "weight": 3,
-  "key": "openrouter:mistralai/codestral-2508:batch",
-  "source": "openrouter",
-  "model": "mistralai/codestral-2508:batch",
-  "name": "Mistral: Codestral 2508 (batch)",
-  "detail": "retires in 3 days (2026-12-31)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "expiring_soon",
-  "weight": 3,
-  "key": "openrouter:openai/gpt-4.1-mini",
-  "source": "openrouter",
-  "model": "openai/gpt-4.1-mini",
-  "name": "OpenAI: GPT-4.1 Mini",
-  "detail": "retires in 17 days (2027-01-14)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "expiring_soon",
-  "weight": 3,
-  "key": "openrouter:openai/gpt-4.1-mini:batch",
-  "source": "openrouter",
-  "model": "openai/gpt-4.1-mini:batch",
-  "name": "OpenAI: GPT-4.1 Mini (batch)",
-  "detail": "retires in 17 days (2027-01-14)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "expiring_soon",
-  "weight": 3,
-  "key": "openrouter:openai/gpt-4o-2024-05-13",
-  "source": "openrouter",
-  "model": "openai/gpt-4o-2024-05-13",
-  "name": "OpenAI: GPT-4o (2024-05-13)",
-  "detail": "retires in 16 days (2027-01-13)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "removed",
-  "weight": 3,
-  "key": "modelsdev:kilo/moonshotai/kimi-k3:tee",
-  "source": "models.dev",
-  "model": "kilo/moonshotai/kimi-k3:tee",
-  "name": "MoonshotAI: Kimi K3 (TEE)",
-  "detail": "dropped out of the catalog \u2014 calls to it will 404 \u2014 also on 2 other listings"
- },
- {
-  "date": "2026-12-28",
-  "kind": "removed",
-  "weight": 3,
-  "key": "modelsdev:kilo/~moonshotai/kimi-latest:tee",
-  "source": "models.dev",
-  "model": "kilo/~moonshotai/kimi-latest:tee",
-  "name": "MoonshotAI: Kimi Latest (TEE)",
-  "detail": "dropped out of the catalog \u2014 calls to it will 404 \u2014 also on 2 other listings"
- },
- {
-  "date": "2026-12-28",
-  "kind": "removed",
-  "weight": 3,
-  "key": "modelsdev:llmgateway-providers/flexai/glm-5.2",
-  "source": "models.dev",
-  "model": "llmgateway-providers/flexai/glm-5.2",
-  "name": "GLM-5.2 (flexai)",
-  "detail": "dropped out of the catalog \u2014 calls to it will 404"
- },
- {
-  "date": "2026-12-28",
-  "kind": "removed",
-  "weight": 3,
-  "key": "modelsdev:modelscope/Qwen/Qwen3.5-122B-A10B",
-  "source": "models.dev",
-  "model": "modelscope/Qwen/Qwen3.5-122B-A10B",
-  "name": "Qwen3.5 122B-A10B",
-  "detail": "dropped out of the catalog \u2014 calls to it will 404"
- },
- {
-  "date": "2026-12-28",
-  "kind": "removed",
-  "weight": 3,
-  "key": "modelsdev:modelscope/Qwen/Qwen3.5-27B",
-  "source": "models.dev",
-  "model": "modelscope/Qwen/Qwen3.5-27B",
-  "name": "Qwen3.5 27B",
-  "detail": "dropped out of the catalog \u2014 calls to it will 404"
- },
- {
-  "date": "2026-12-28",
-  "kind": "removed",
-  "weight": 3,
-  "key": "modelsdev:modelscope/Qwen/Qwen3.5-35B-A3B",
-  "source": "models.dev",
-  "model": "modelscope/Qwen/Qwen3.5-35B-A3B",
-  "name": "Qwen3.5 35B-A3B",
-  "detail": "dropped out of the catalog \u2014 calls to it will 404"
- },
- {
-  "date": "2026-12-28",
-  "kind": "removed",
-  "weight": 3,
-  "key": "modelsdev:modelscope/Qwen/Qwen3.5-397B-A17B",
-  "source": "models.dev",
-  "model": "modelscope/Qwen/Qwen3.5-397B-A17B",
-  "name": "Qwen3.5 397B-A17B",
-  "detail": "dropped out of the catalog \u2014 calls to it will 404"
- },
- {
-  "date": "2026-12-28",
-  "kind": "removed",
-  "weight": 3,
-  "key": "modelsdev:modelscope/ZhipuAI/GLM-5.2",
-  "source": "models.dev",
-  "model": "modelscope/ZhipuAI/GLM-5.2",
-  "name": "GLM-5.2",
-  "detail": "dropped out of the catalog \u2014 calls to it will 404"
- },
- {
-  "date": "2026-12-28",
-  "kind": "removed",
-  "weight": 3,
-  "key": "modelsdev:modelscope/deepseek-ai/DeepSeek-V4-Pro-0813",
-  "source": "models.dev",
-  "model": "modelscope/deepseek-ai/DeepSeek-V4-Pro-0813",
-  "name": "DeepSeek V4 Pro 0813",
-  "detail": "dropped out of the catalog \u2014 calls to it will 404"
- },
- {
-  "date": "2026-12-28",
-  "kind": "removed",
-  "weight": 3,
-  "key": "modelsdev:nano-gpt/deepseek/deepseek-v4.1-flash-abliterated",
-  "source": "models.dev",
-  "model": "nano-gpt/deepseek/deepseek-v4.1-flash-abliterated",
-  "name": "DeepSeek V4.1 Flash Abliterated",
-  "detail": "dropped out of the catalog \u2014 calls to it will 404"
- },
- {
-  "date": "2026-12-28",
-  "kind": "removed",
-  "weight": 3,
-  "key": "modelsdev:vercel/anthropic/claude-opus-4.8-fast",
-  "source": "models.dev",
-  "model": "vercel/anthropic/claude-opus-4.8-fast",
-  "name": "Claude Opus 4.8 (Fast)",
-  "detail": "dropped out of the catalog \u2014 calls to it will 404"
- },
- {
-  "date": "2026-12-28",
-  "kind": "context_change",
-  "weight": 2,
-  "key": "modelsdev:modelscope/Qwen/Qwen4-35B-A3B",
-  "source": "models.dev",
-  "model": "modelscope/Qwen/Qwen4-35B-A3B",
-  "name": "Qwen4 35B-A3B",
-  "detail": "context 1,048,576 \u2192 1,000,000 tokens"
- },
- {
-  "date": "2026-12-28",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:aimlapi/zhipu/glm-5.2",
-  "source": "models.dev",
-  "model": "aimlapi/zhipu/glm-5.2",
-  "name": "GLM 5.2",
-  "detail": "input $0.31/M \u2192 $0.19/M (-39%)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:aimlapi/zhipu/glm-5.2",
-  "source": "models.dev",
-  "model": "aimlapi/zhipu/glm-5.2",
-  "name": "GLM 5.2",
-  "detail": "output $2.4/M \u2192 $4.4/M (+83%)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:chutes/Amazon-FMR/Ergo-TEE",
-  "source": "models.dev",
-  "model": "chutes/Amazon-FMR/Ergo-TEE",
-  "name": "Ergo TEE",
-  "detail": "input $0.85/M \u2192 $1.6/M (+88%)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:chutes/Amazon-FMR/Ergo-TEE",
-  "source": "models.dev",
-  "model": "chutes/Amazon-FMR/Ergo-TEE",
-  "name": "Ergo TEE",
-  "detail": "output $2.65/M \u2192 $5.05/M (+91%)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:chutes/Qwen/Qwen4-35B-A3B-TEE",
-  "source": "models.dev",
-  "model": "chutes/Qwen/Qwen4-35B-A3B-TEE",
-  "name": "Qwen4 35B A3B TEE",
-  "detail": "input $0.036/M \u2192 $0.06/M (+67%)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:chutes/Qwen/Qwen4-35B-A3B-TEE",
-  "source": "models.dev",
-  "model": "chutes/Qwen/Qwen4-35B-A3B-TEE",
-  "name": "Qwen4 35B A3B TEE",
-  "detail": "output $0.22/M \u2192 $0.37/M (+68%)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:chutes/dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
-  "source": "models.dev",
-  "model": "chutes/dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
-  "name": "GLM 5.3 Flash UNCENSORED TEE",
-  "detail": "input $0.165/M \u2192 $0.7/M (+324%)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:chutes/dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
-  "source": "models.dev",
-  "model": "chutes/dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
-  "name": "GLM 5.3 Flash UNCENSORED TEE",
-  "detail": "output $0.55/M \u2192 $2.4/M (+336%)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:chutes/deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
-  "source": "models.dev",
-  "model": "chutes/deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
-  "name": "DeepSeek V4.1 Flash 1214 TEE",
-  "detail": "input $0.55/M \u2192 $0.65/M (+18%)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:chutes/deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
-  "source": "models.dev",
-  "model": "chutes/deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
-  "name": "DeepSeek V4.1 Flash 1214 TEE",
-  "detail": "output $1.4/M \u2192 $3.35/M (+139%)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:chutes/google/gemma-4-31B-turbo-TEE",
-  "source": "models.dev",
-  "model": "chutes/google/gemma-4-31B-turbo-TEE",
-  "name": "gemma 4 31B turbo TEE",
-  "detail": "input $0.12/M \u2192 $0.095/M (-21%)"
- },
- {
-  "date": "2026-12-28",
-  "kind": "price_change",
-  "weight": 2,
-  "key": "modelsdev:chutes/google/gemma-4-31B-turbo-TEE",
-  "source": "models.dev",
-  "model": "chutes/google/gemma-4-31B-turbo-TEE",
-  "name": "gemma 4 31B turbo TEE",
-  "detail": "output $0.37/M \u2192 $0.29/M (-22%)"
  }
 ]
